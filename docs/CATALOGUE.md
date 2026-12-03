@@ -63,7 +63,7 @@ local attribution, GitHub authentication and push authority remain distinct.
 
 ### ClipFarm - current twenty-skill family
 
-Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the default11-entry install reports19additional copies as skipped.
+Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the default12-entry install reports19additional copies as skipped.
 
 | # | Skill | Purpose |
 |---|---|---|
@@ -101,7 +101,7 @@ The Copilot Speak plugin skill that routes requests for spoken output to a local
 An explicitly opted-in local speaking face for the current agent session, with
 session-owned heads, offline voices and shared-manager ownership boundaries.
 This repository holds the skill copy and its setup guide, not the Verona
-application, models or runtime environment. It is not part of the 11-entry bulk
+application, models or runtime environment. It is not part of the 12-entry bulk
 installation inventory. See [the copy and setup guide](../skills/verona/README.md).
 Reading or installing it does not activate narration or recording.
 
@@ -121,3 +121,14 @@ No deletion or upload controls. See
 ### nse-advisor
 
 An NSE-only paper-trading research workflow that combines sector analysis, fundamental and technical screening, risk-bounded allocation math, entry/exit planning, and a fixed recommendation format.
+
+### stonks-sniper-report
+
+An [ELI5-first holding-review workflow](../skills/stonks-sniper-report/README.md)
+using actual Stonks Sniper experiments. The simple explanation opens first;
+complete detailed English starts collapsed. Ten offline diagram scaffolds and
+first-use jargon explanations connect existing capital, dates, risks and
+conditional keep/sell/add actions. Includes plain-English word helpers,
+cash-start versus inherited-holding boundaries and no guaranteed forecasts.
+Requires a separate verified StonksSniper checkout; no personal reports or
+application runtime are bundled.
