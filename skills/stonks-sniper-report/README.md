@@ -1,16 +1,18 @@
 # Stonks Sniper: ELI5 holding reports
 
 Turn actual Stonks Sniper experiments into a private, beginner-readable review
-of already-invested capital. The simple explanation opens first and can be
-collapsed. Complete detailed English starts collapsed in its own independent
-section. Ten useful diagram scaffolds cover money, dates, rules, risk and actions.
+of already-invested capital. Its three independent collapsible sections are
+**ELI5**, **Simple**, **Technical**, in that order. Add the child story without
+replacing the existing Simple explanation. ELI5 opens first; Technical starts
+collapsed. Ten picture-story scaffolds use coins, toys, bags and small next steps.
 
 **Contract:** [SKILL.md](SKILL.md). **Usage:** [RUNBOOK.md](RUNBOOK.md).
 **Offline scaffold:** [report-template.html](report-template.html).
 
-Every specialist term needs an immediate plain-English explanation, not just
-an expanded acronym. EMA and SMA, trading costs, simulated fills and inherited
-holdings must not require an external lookup. Reports include word helpers too.
+The front story contains **no market jargon at all**, even with definitions.
+An acronym glossary is not an explanation for a five-year-old. Preserve Simple's
+existing definitions and Technical's full evidence and glossary. The front
+story stands alone; neither of the other sections is rewritten to make it.
 
 This is a generic skill mirror from `Zanark/StonksSniper`, not an application
 bundle or a profitable trading system. It requires a verified separate

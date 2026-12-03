@@ -19,8 +19,8 @@
     },
     {
       "path": "docs\\CATALOGUE.md",
-      "bytes": 9940,
-      "sha256": "f6a1bf720352aac01247b1bb9abe968e36f35739f965bc71ce15e4d46126b03f"
+      "bytes": 10016,
+      "sha256": "fa619966cc89920b159a47a85208dda6355dcc29bed7946156e90fd1312a20f4"
     },
     {
       "path": "docs\\CLIPFARM-SKILLS.md",
@@ -1899,23 +1899,23 @@
     },
     {
       "path": "skills\\stonks-sniper-report\\README.md",
-      "bytes": 1359,
-      "sha256": "d6574949b8c44564940ee11d73b7e64ac160b9ce71b491a7ea2e82aac1762d31"
+      "bytes": 1515,
+      "sha256": "a3d666ebc074fab08398f2ecc7beb7bb0dc6d7a2e52dcaa47bea9b1ce899f840"
     },
     {
       "path": "skills\\stonks-sniper-report\\RUNBOOK.md",
-      "bytes": 3659,
-      "sha256": "776775534204879c358e10eef030312cc75c569f8532d3e4e9aac93ababb17fc"
+      "bytes": 4162,
+      "sha256": "9591ea65a6a7c19cf00df9c773a2f259a43bb80807dc4767660a75e1d88135bd"
     },
     {
       "path": "skills\\stonks-sniper-report\\SKILL.md",
-      "bytes": 11551,
-      "sha256": "ec55ad7d49a4f06017011e8791c641e1574b21d3675f9acbfd668800dadc10c5"
+      "bytes": 13565,
+      "sha256": "147f6187fd70941b2e8baa216cb2b5ec86a079f4c76a0f4dac4843a12eca6491"
     },
     {
       "path": "skills\\stonks-sniper-report\\report-template.html",
-      "bytes": 5861,
-      "sha256": "c8927867e9dd7916b874bca900b89a556f82436102fbe4f19ba9bd2bc8c1b810"
+      "bytes": 13575,
+      "sha256": "6a495bbd365e267f816d9a1b81b24cb79e1707f4c2918a5a13ff63af90abe14c"
     },
     {
       "path": "skills\\verona\\README.md",
@@ -1930,7 +1930,7 @@
     {
       "path": "source-inventory.json",
       "bytes": 13339,
-      "sha256": "981c17e2ff250b3fc5d7b03ddba3f78fc534c75a47ceab6cd46e74413aea9819"
+      "sha256": "6ec9c373ca73316fe8c2c02bc874acdb7d1293fe93d716cbfed33477eaa629b6"
     },
     {
       "path": "support-provenance.json",

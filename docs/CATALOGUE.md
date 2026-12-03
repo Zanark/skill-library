@@ -125,10 +125,11 @@ An NSE-only paper-trading research workflow that combines sector analysis, funda
 ### stonks-sniper-report
 
 An [ELI5-first holding-review workflow](../skills/stonks-sniper-report/README.md)
-using actual Stonks Sniper experiments. The simple explanation opens first;
-complete detailed English starts collapsed. Ten offline diagram scaffolds and
-first-use jargon explanations connect existing capital, dates, risks and
-conditional keep/sell/add actions. Includes plain-English word helpers,
+using actual Stonks Sniper experiments. Three independent sections are named
+ELI5, Simple and Technical. Ten jargon-free child picture stories are added
+without replacing the existing Simple explanation; complete Technical evidence
+starts collapsed. First-use definitions and word helpers remain in the
+appropriate later sections. Explains conditional keep/sell/add actions,
 cash-start versus inherited-holding boundaries and no guaranteed forecasts.
 Requires a separate verified StonksSniper checkout; no personal reports or
 application runtime are bundled.

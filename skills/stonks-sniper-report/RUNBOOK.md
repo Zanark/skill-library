@@ -25,8 +25,10 @@ screenshots, datasets or reports. Put those in a private session artifact folder
 Example request:
 
 > Review the holding I supply using actual Stonks Sniper history. Explain it
-> like I am new to markets, define every specialist word and use many labelled
-> diagrams. Give conditional next actions, not a promised recovery date.
+> like I am five, using familiar picture stories and no market jargon at all.
+> Add this as ELI5 without replacing the existing Simple explanation or full
+> Technical report. Use exactly those three headers, in that order.
+> Give small next steps, not a promised recovery date.
 
 ## Optional personal installation
 
@@ -42,13 +44,18 @@ application checkout. It never silently installs the application's dependencies.
 
 ## Visual and evidence checks
 
-- ELI5 is first, open initially and collapsible; detailed English is separate,
-  initially closed and independently collapsible.
-- Critical data-date/freshness warnings are outside both sections.
-- Explain each term when first used and include ELI5/full word helpers.
-  An expansion such as "exponential moving average" needs its meaning too.
+- Exact headers are ELI5, Simple, Technical, in that order. All three are
+  independently collapsible. ELI5 starts open; Technical starts closed.
+- Preserve the existing Simple body, diagrams, definitions and initial state;
+  adding a child explanation does not replace or rewrite it.
+- Critical data-date/freshness warnings are outside all three sections.
+- The front story has no market jargon, even with definitions, and no glossary.
+  Read its prose, captions and picture descriptions without the detailed report.
+- Explain technical terms at first use in Simple and Technical; retain Simple's
+  word helper and Technical's complete glossary. Neither belongs in ELI5.
 - At least eight distinct diagrams explain real concepts rather than repeat
-  arrows. Mark analogies as schematic; real charts need dates, units and scales.
+  arrows. Label toy stories as made-up, not real prices. Real charts belong in
+  detail and need dates, units and scales.
 - Include losing and no-entry cases, biggest falls, costs and unsold units.
 - Existing units are not cash, and a cash-start no-trade result did not sell them.
 - Verify actual keyboard/mouse toggling, narrow screens and local screenshots

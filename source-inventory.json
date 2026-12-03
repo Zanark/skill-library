@@ -259,11 +259,11 @@
   },
   {
     "name": "stonks-sniper-report",
-    "source": "git:Zanark/StonksSniper@a0142d8df94d3fc2b5c76538a8fdcefa61a3bd17:.github/skills/stonks-sniper-report/SKILL.md",
+    "source": "git:Zanark/StonksSniper@552b03548907cf541d83a6f96037e05b20b38878:.github/skills/stonks-sniper-report/SKILL.md",
     "destination": "skills\\stonks-sniper-report\\SKILL.md",
-    "sha256": "ec55ad7d49a4f06017011e8791c641e1574b21d3675f9acbfd668800dadc10c5",
+    "sha256": "147f6187fd70941b2e8baa216cb2b5ec86a079f4c76a0f4dac4843a12eca6491",
     "sourceRepository": "Zanark/StonksSniper",
     "documentationProfile": "runbook",
-    "sourceCommit": "a0142d8df94d3fc2b5c76538a8fdcefa61a3bd17"
+    "sourceCommit": "552b03548907cf541d83a6f96037e05b20b38878"
   }
 ]
