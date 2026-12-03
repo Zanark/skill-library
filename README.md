@@ -37,11 +37,12 @@ A living library of authored Copilot skills, source snapshots, and operating doc
 | [documentation-mesh](skills/documentation-mesh/README.md) | Documentation intelligence |
 | [folder-heatmap](skills/folder-heatmap/README.md) | Offline folder-size heatmaps and sortable space-review tables |
 | [nse-advisor](skills/nse-advisor/README.md) | NSE paper-trading research |
+| [stonks-sniper-report](skills/stonks-sniper-report/README.md) | Diagram-rich ELI5 holding reviews with explained terms and conditional next actions |
 | [speak](skills/speak/README.md) | Local Windows text-to-speech |
 | [verona](skills/verona/README.md) | Opt-in local speaking face; skill copy only, separate Verona application required |
 
-The inventory contains **30 definitions**. The default bulk install retains
-its11existing entries;19additional ClipFarm copies require an explicit current
+The inventory contains **31 definitions**. The default bulk install includes
+12 entries;19additional ClipFarm copies require an explicit current
 checkout. See [the complete20-skill ClipFarm family](skills/CLIPFARM.md) and
 [its runtime setup](docs/CLIPFARM-SKILLS.md). Verona is an additional separate
 skill copy; its application and models are not bundled.

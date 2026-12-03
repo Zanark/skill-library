@@ -256,5 +256,14 @@
     "source": "C:\\devdesk\\tools\\copilot-speak\\skills\\speak\\SKILL.md",
     "destination": "skills\\speak\\SKILL.md",
     "sha256": "add3bfafac4cb75a89e47bdcdb5e8d7c5cd919dec20dbef188c015c9ac586c02"
+  },
+  {
+    "name": "stonks-sniper-report",
+    "source": "git:Zanark/StonksSniper@a0142d8df94d3fc2b5c76538a8fdcefa61a3bd17:.github/skills/stonks-sniper-report/SKILL.md",
+    "destination": "skills\\stonks-sniper-report\\SKILL.md",
+    "sha256": "ec55ad7d49a4f06017011e8791c641e1574b21d3675f9acbfd668800dadc10c5",
+    "sourceRepository": "Zanark/StonksSniper",
+    "documentationProfile": "runbook",
+    "sourceCommit": "a0142d8df94d3fc2b5c76538a8fdcefa61a3bd17"
   }
 ]
