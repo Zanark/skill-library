@@ -1929,8 +1929,8 @@
     },
     {
       "path": "source-inventory.json",
-      "bytes": 13608,
-      "sha256": "4133878a5c83465e9ccb20e3ac06a34bca569e9674b5f2eeb5c2ef816eef99a9"
+      "bytes": 13339,
+      "sha256": "981c17e2ff250b3fc5d7b03ddba3f78fc534c75a47ceab6cd46e74413aea9819"
     },
     {
       "path": "support-provenance.json",
