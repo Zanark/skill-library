@@ -158,6 +158,17 @@ Connected context components occupy central anchors, while isolated contexts and
 out. Dragging and pinning a context relocates its family anchor and centers the viewport; unpin-all resets the
 custom anchors (`../SKILL.md:L81-L83`).
 
+The graph also maintains edge clearance during force simulation. A quadtree prunes node-to-segment
+checks; nearby nodes and the segment's movable endpoints receive opposing impulses. Angular repulsion
+spreads incident edges around shared nodes, favouring a rounded fan rather than overlapping spokes.
+Degree-weighted motion keeps busy hubs from being displaced by every leaf's adjustment. Fixed axes,
+family anchors, connection evidence and the saved graph remain unchanged.
+
+This is a soft layout preference, not planar routing: dense graphs, cycles and pinned nodes can still
+produce crossings or overlaps. Coincident nodes, zero-length edges and reciprocal relationships are
+handled without inventing or removing links. Link thickness initially defaults to **0.50x**, with the
+existing slider retaining manual control.
+
 ### 6.5 Stable context identity
 
 Context nodes use stable, distinct circumference colors and zoom-independent stroke widths so contexts remain

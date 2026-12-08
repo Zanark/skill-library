@@ -47,7 +47,7 @@ const physics = {
   friction: 0.4,
   cooling: 0.023,
   nodeSize: 1,
-  linkThickness: 1,
+  linkThickness: 0.5,
   textFade: 0
 };
 
@@ -857,6 +857,100 @@ function linkWidth(link) {
   );
 }
 
+function forceEdgeClearance(links) {
+  let nodes = [];
+  let segments = [];
+  let fans = [];
+  let degrees = new Map();
+  const push = (node, x, y) => {
+    const mass = degrees.get(node) || 1;
+    if (node.fx == null) node.vx += x / mass;
+    if (node.fy == null) node.vy += y / mass;
+  };
+  const force = alpha => {
+    const clearance = Math.max(24, physics.collision * 0.5);
+    const tree = d3.quadtree(nodes, node => node.x, node => node.y);
+    for (const [source, target] of segments) {
+      const dx = target.x - source.x;
+      const dy = target.y - source.y;
+      const squaredLength = dx * dx + dy * dy;
+      if (squaredLength < 1e-6) continue;
+      const length = Math.sqrt(squaredLength);
+      const left = Math.min(source.x, target.x) - clearance;
+      const right = Math.max(source.x, target.x) + clearance;
+      const top = Math.min(source.y, target.y) - clearance;
+      const bottom = Math.max(source.y, target.y) + clearance;
+      tree.visit((quad, x0, y0, x1, y1) => {
+        if (x0 > right || x1 < left || y0 > bottom || y1 < top) return true;
+        const normalDistance = (((x0 + x1) / 2 - source.x) * -dy +
+          ((y0 + y1) / 2 - source.y) * dx) / length;
+        const normalRadius = (Math.abs(dy) * (x1 - x0) + Math.abs(dx) * (y1 - y0)) / (2 * length);
+        if (Math.abs(normalDistance) > clearance + normalRadius) return true;
+        if (quad.length) return false;
+        // Coincident quadtree leaves form a linked list; inspect every node.
+        for (let leaf = quad; leaf; leaf = leaf.next) {
+          const node = leaf.data;
+          if (node === source || node === target) continue;
+          const t = ((node.x - source.x) * dx + (node.y - source.y) * dy) / squaredLength;
+          if (t <= 0 || t >= 1) continue;
+          const distance = ((node.x - source.x) * -dy + (node.y - source.y) * dx) / length;
+          if (Math.abs(distance) >= clearance) continue;
+          const side = Math.sign(distance) || (Math.cos(stableAngle(node.id)) >= 0 ? 1 : -1);
+          const impulse = side * Math.min(6, (clearance - Math.abs(distance)) * 0.25) * alpha;
+          const x = -dy / length * impulse;
+          const y = dx / length * impulse;
+          push(node, x, y);
+          push(source, -x * (1 - t), -y * (1 - t));
+          push(target, -x * t, -y * t);
+        }
+        return false;
+      });
+    }
+    // Spread neighboring spokes around their shared node, not along the same ray.
+    for (const [center, neighbors] of fans) {
+      const spokes = neighbors.map(node => ({
+        node,
+        angle: Math.atan2(node.y - center.y, node.x - center.x),
+        radius: Math.hypot(node.x - center.x, node.y - center.y)
+      })).filter(spoke => spoke.radius > 1)
+        .sort((a, b) => a.angle - b.angle || a.node.id.localeCompare(b.node.id));
+      const minimumGap = Math.min(Math.PI / 3, 2 * Math.PI / Math.max(spokes.length, 1) * 0.95);
+      for (let i = 0; i < spokes.length; i += 1) {
+        const a = spokes[i];
+        const b = spokes[(i + 1) % spokes.length];
+        if (a === b) continue;
+        const gap = b.angle - a.angle + (i === spokes.length - 1 ? 2 * Math.PI : 0);
+        if (gap >= minimumGap) continue;
+        const impulse = Math.min(24, (minimumGap - gap) * Math.min(a.radius, b.radius) * 2) * alpha;
+        push(a.node, Math.sin(a.angle) * impulse, -Math.cos(a.angle) * impulse);
+        push(b.node, -Math.sin(b.angle) * impulse, Math.cos(b.angle) * impulse);
+      }
+    }
+  };
+  force.initialize = allNodes => {
+    nodes = allNodes;
+    const byId = new Map(nodes.map(node => [node.id, node]));
+    const neighbors = new Map(nodes.map(node => [node, new Set()]));
+    const seen = new Set();
+    segments = [];
+    for (const link of links) {
+      const ids = [nodeId(link.source), nodeId(link.target)].sort();
+      const key = JSON.stringify(ids);
+      const source = byId.get(ids[0]);
+      const target = byId.get(ids[1]);
+      if (!source || !target || source === target || seen.has(key)) continue;
+      seen.add(key);
+      segments.push([source, target]);
+      neighbors.get(source).add(target);
+      neighbors.get(target).add(source);
+    }
+    fans = [...neighbors].filter(([, adjacent]) => adjacent.size > 1)
+      .map(([node, adjacent]) => [node, [...adjacent]]);
+    degrees = new Map([...neighbors].map(([node, adjacent]) => [node, adjacent.size]));
+  };
+  return force;
+}
+
 function configureForces() {
   if (!graph) {
     return;
@@ -878,6 +972,7 @@ function configureForces() {
         .forceCollide(node => Math.max(physics.collision, nodeRadius(node) + 8))
         .strength(0.5)
     )
+    .d3Force("edge-clearance", forceEdgeClearance(graph.graphData().links))
     .d3AlphaMin(0.001)
     .d3AlphaDecay(physics.cooling)
     .d3VelocityDecay(physics.friction);

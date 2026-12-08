@@ -8,6 +8,7 @@ import tempfile
 import unittest
 from contextlib import closing
 from pathlib import Path
+from unittest.mock import patch
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "build_context_mesh.py"
@@ -134,6 +135,64 @@ class ContextMeshTests(unittest.TestCase):
             store.mkdir(parents=True)
             (store / "STATE.md").write_text("# State\n", encoding="utf-8")
             self.assertEqual([], MODULE.discover_stores([root]))
+
+    def test_reference_only_store_keeps_context_and_links_without_loading_stale_persona(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            parent = root / "Home"
+            retained = parent / "Retained"
+            canonical = root / "Canonical"
+            for base in (parent, retained, canonical):
+                store = base / ".agent-context"
+                store.mkdir(parents=True)
+                for name in MODULE.STORE_FILES:
+                    (store / name).write_text("# Identity\n\nFixture context.\n", encoding="utf-8")
+            for base, text in ((canonical, "Current answer."), (retained, "Old answer.")):
+                social = base / ".agent-context" / "social"
+                social.mkdir()
+                (social / "persona.json").write_text(json.dumps({
+                    "personaId": "fixture-persona", "displayName": "Fixture",
+                    "messages": [{"id": "answer", "timestamp": "2026-11-24T12:00:00+05:30",
+                                  "kind": "chat", "text": text}],
+                }), encoding="utf-8")
+            retained_file = retained / ".agent-context" / "social" / "persona.json"
+            before = retained_file.read_bytes()
+            config = {
+                "_path": str(root / "config.json"), "roots": [str(canonical), str(parent)],
+                "outputDirectory": str(root / "output"), "memoryNodesPerContext": 14,
+                "zmemNodeLimit": 0, "freshDays": 7, "agingDays": 30,
+            }
+            with patch.object(MODULE, "PROJECT_ROOT", root), patch.object(
+                MODULE, "export_zmem", return_value=[]
+            ), patch.object(
+                MODULE, "build_artifact_index", return_value=({"recordCount": 0}, {})
+            ):
+                with self.assertRaisesRegex(ValueError, "Conflicting copies"):
+                    MODULE.build_index(config)
+                config["referenceOnlyStores"] = [str(retained / ".agent-context")]
+                index = MODULE.build_index(config)
+            self.assertEqual(3, len(index["contexts"]))
+            by_base = {c["basePath"]: c for c in index["contexts"]}
+            record = by_base[str(retained)]
+            self.assertEqual("reference-only", record["indexingMode"])
+            self.assertIn("Reference-only", record["identity"][0])
+            self.assertEqual([], record["social"])
+            self.assertEqual(["Current answer."], [m["text"] for m in index["social"]["messages"]])
+            self.assertEqual(1, len(index["social"]["personas"]))
+            self.assertTrue(any(
+                e["type"] == "cross-reference" and e["relationshipClass"] == "structural"
+                and {e["source"], e["target"]} == {record["id"], by_base[str(parent)]["id"]}
+                for e in index["graph"]["edges"]
+            ))
+            self.assertEqual(before, retained_file.read_bytes())
+
+    def test_reference_only_store_configuration_rejects_invalid_or_unmatched_paths(self):
+        with tempfile.TemporaryDirectory() as directory:
+            missing = str(Path(directory) / "missing" / ".agent-context")
+            for value in (None, {}, "store", [1], [""], ["relative"], [missing]):
+                with self.subTest(value=value), self.assertRaisesRegex(ValueError, "referenceOnlyStores"):
+                    MODULE.reference_only_store_paths({"referenceOnlyStores": value}, [])
+            self.assertEqual(set(), MODULE.reference_only_store_paths({}, []))
 
     def test_graph_has_no_dangling_edges(self):
         contexts = [

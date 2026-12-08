@@ -3,6 +3,7 @@
   "roots": [
     "C:\\context-mesh-inputs\\bases"
   ],
+  "referenceOnlyStores": [],
   "outputDirectory": "output",
   "memoryNodesPerContext": 14,
   "zmemNodeLimit": 60,

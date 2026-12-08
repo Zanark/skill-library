@@ -772,7 +772,9 @@ def freeze_social_archive(index: dict[str, Any], output_dir: Path) -> dict[str, 
     return archive
 
 
-def context_record(store: Store, config: dict[str, Any]) -> dict[str, Any]:
+def context_record(
+    store: Store, config: dict[str, Any], *, reference_only: bool = False
+) -> dict[str, Any]:
     state = store.files.get("STATE.md", "")
     readme = store.files.get("README.md", "")
     memory = store.files.get("MEMORY.md", "")
@@ -786,6 +788,8 @@ def context_record(store: Store, config: dict[str, Any]) -> dict[str, Any]:
     identity = select_sections(state + "\n" + readme, ("base / identity", "identity", "persona"), 5)
     if not identity:
         identity = first_substantive_lines(readme, 3)
+    if reference_only:
+        identity.insert(0, "Reference-only context: its social personas are excluded by explicit configuration; the retained store is unchanged.")
     threads = select_sections(state, ("threads", "workstream", "status"), 10)
     next_steps = select_sections(state, ("next", "required next", "remaining"), 10)
     open_questions = select_sections(state, ("open question", "re-verify", "watch-item"), 10)
@@ -794,6 +798,7 @@ def context_record(store: Store, config: dict[str, Any]) -> dict[str, Any]:
         "name": store.name,
         "basePath": str(store.base_path),
         "storePath": str(store.store_path),
+        "indexingMode": "reference-only" if reference_only else "active",
         "filesPresent": sorted(store.files),
         "lastUpdated": last_updated,
         "firstRecorded": first_recorded,
@@ -805,7 +810,7 @@ def context_record(store: Store, config: dict[str, Any]) -> dict[str, Any]:
         "openQuestions": open_questions,
         "timeline": events,
         "memory": memory_items(memory, int(config["memoryNodesPerContext"])),
-        "social": load_social_personas(store),
+        "social": [] if reference_only else load_social_personas(store),
         "_corpus": "\n".join(store.files.values()).lower(),
         "_files": store.files,
     }
@@ -1203,10 +1208,29 @@ def dedupe_edges(edges: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return unique
 
 
+def reference_only_store_paths(config: dict[str, Any], stores: list[Store]) -> set[Path]:
+    values = config.get("referenceOnlyStores", [])
+    if not isinstance(values, list) or any(
+        not isinstance(value, str) or not value.strip() or not Path(value).is_absolute()
+        for value in values
+    ):
+        raise ValueError("referenceOnlyStores must be an array of absolute context-store paths.")
+    paths = {Path(value).resolve() for value in values}
+    discovered = {store.store_path.resolve() for store in stores}
+    missing = paths - discovered
+    if missing:
+        raise ValueError("referenceOnlyStores contains undiscovered stores: " + ", ".join(sorted(map(str, missing))))
+    return paths
+
+
 def build_index(config: dict[str, Any]) -> dict[str, Any]:
     roots = [Path(value).expanduser() for value in config["roots"]]
     stores = discover_stores(roots)
-    contexts = [context_record(store, config) for store in stores]
+    reference_only = reference_only_store_paths(config, stores)
+    contexts = [
+        context_record(store, config, reference_only=store.store_path.resolve() in reference_only)
+        for store in stores
+    ]
     zmem = export_zmem()
     graph = build_graph(contexts, zmem, int(config["zmemNodeLimit"]))
     social = build_social_board(contexts, graph, resolve_output_dir(config) / PERSONA_COLOR_REGISTRY)
@@ -1543,7 +1567,7 @@ def render_html(index: dict[str, Any]) -> str:
         <label>Friction <output id="friction-value"></output><input id="friction" type="range" min="0.05" max="0.9" step="0.05" value="0.4"></label>
         <label>Cooling <output id="cooling-value"></output><input id="cooling" type="range" min="0.005" max="0.08" step="0.001" value="0.023"></label>
         <label>Node size <output id="node-size-value"></output><input id="node-size" type="range" min="0.5" max="2.5" step="0.1" value="1"></label>
-        <label>Link thickness <output id="link-thickness-value"></output><input id="link-thickness" type="range" min="0.25" max="3" step="0.25" value="1"></label>
+        <label>Link thickness <output id="link-thickness-value"></output><input id="link-thickness" type="range" min="0.25" max="3" step="0.25" value="0.5"></label>
         <label>Text fade <output id="text-fade-value"></output><input id="text-fade" type="range" min="-2" max="3" step="0.1" value="0"></label>
       </div>
     </details>

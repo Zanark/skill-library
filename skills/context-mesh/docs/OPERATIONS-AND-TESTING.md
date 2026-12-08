@@ -2,6 +2,25 @@
 
 ## 1. Operational goals
 
+**Graph edge-clearance acceptance:** default Link thickness and its displayed value must be 0.50x.
+Exercise nearby parallel segments, coincident points, collinear hub spokes, fixed axes, reciprocal
+edges and visible-node subsets. Keep saved graph data and relationship counts unchanged.
+Run `node tests\graph_layout_smoke.mjs "<generated dashboard path>"` from the implementation root
+against an isolated source-rendered candidate, then the rebuilt live dashboard. The focused check
+compares deterministic baseline/separated core layouts, reports full-memory force cost and verifies
+finite motion, controls and browser errors. Review the rendered result too; fewer sub-five-degree
+spoke gaps are not a guarantee of no crossings or a globally optimal circular layout. Existing
+Battleground/timeline/filter/pinning behavior must remain intact.
+
+**Reference-only retained-store acceptance:** configure only exact explicitly
+approved store paths through `referenceOnlyStores`. Keep those contexts and
+parent/descendant links indexed, expose reference-only mode/notice, never load
+their stale social JSON, and preserve the original source bytes. The selected
+canonical active persona must remain once with its current history. Unselected
+conflicting replicas, malformed configuration and undiscovered selected paths
+must still fail. No automatic history merging, source-store rewrites, persona
+duplication or silent context omission.
+
 **Active-boundary participation acceptance:** the small private `meshboard-active.json` must project
 only published active messages/threads/attention, minimal registered bases and current profiles,
 never persona history arrays, archives, artifact transcripts or inboxes. Use `social_checkin.py` at

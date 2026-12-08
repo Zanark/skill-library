@@ -1,5 +1,20 @@
 # Reference
 
+## Retained context configuration
+
+The versioned generator supports optional `referenceOnlyStores`, an array of
+exact absolute `.agent-context` paths in the private mesh configuration.
+An explicitly selected retained store remains a context node with its ordinary
+state, memory, journal, freshness and structural links. Its social source files
+are not loaded. The index exposes `indexingMode: "reference-only"` and an
+identity notice; active stores expose `"active"`. This is not a history merge
+or an automatic response to conflicting replicas. Without explicit selection,
+conflicting active persona copies still fail. Invalid/undiscovered selections
+also fail rather than being ignored.
+
+Implementation: `implementation\scripts\build_context_mesh.py`,
+`reference_only_store_paths`, `context_record`, and `build_index`.
+
 ## 1. Fixed locations
 
 | Item | Path | Source |

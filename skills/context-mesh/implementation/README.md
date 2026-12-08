@@ -10,6 +10,18 @@ The active installation remains at `C:\devdesk\Copilot\CopilotSessions\context-n
 Adding this source bundle does not move that installation, replace its configuration, migrate persona
 colors, or change which generator the installed skill runs.
 
+## Retained reference-only context stores
+
+The optional private config field `referenceOnlyStores` is an array of exact
+absolute `.agent-context` paths. Use it only after an explicit operator decision
+to retain a store's state, memory, journal and graph links while excluding that
+store's social JSON from aggregation, such as a stale pre-relocation copy.
+It does not merge histories, rewrite the retained copy or discard its context.
+The indexed context has `indexingMode: "reference-only"` and an identity notice.
+Other stores remain active and conflicting active persona copies still fail.
+Invalid or undiscovered entries fail visibly, so remove an entry deliberately
+if its retained store is later removed. The default empty list changes nothing.
+
 ## Files
 
 | File | Responsibility |
@@ -34,6 +46,7 @@ colors, or change which generator the installed skill runs.
 | `tests\experiment2_smoke.mjs` | Enabled live score/profile equality, hidden old meters, synthetic defensive-pride/retirement, mobile, thread isolation and historical archive checks. No chat bodies printed. |
 | `tests\archive_smoke.mjs` | Hidden-by-default archive access, manual uncomment/navigation, isolated fresh history, exact frozen data, threads, mobile and future-clock checks. |
 | `tests\battleground_smoke.mjs` | Randomized cinematic graph reveal, outgoing-hit scoring, multi-spear impact gating, hub exclusion, actual-cast completeness, pins, cancellation, timeline coexistence and reduced motion. |
+| `tests\graph_layout_smoke.mjs` | Offline edge-clearance fixtures, deterministic actual-core comparison, full-memory stability/cost, unchanged source links and 0.50x default/manual thickness control. |
 | `package.json`, `package-lock.json` | Pinned graph, Marked parser, DOMPurify sanitizer and browser-test dependencies. |
 | `config.example.json` | Sanitized configuration template; replace the example input paths before building. |
 
@@ -88,6 +101,11 @@ Choose before Play; 1x preserves about 1.1 seconds per node. Flight/impact timin
 fast runs wait for the final spears and effects before completion. Stop/Escape, tab or graph-filter
 changes and mode switching restore all nodes, links, original pins and controls. Reduced motion uses a
 quiet reveal without camera movement, bounce, shake or impact frames. No graph dates or source data change.
+
+The normal force layout uses node-to-edge clearance and angular spoke repulsion to reduce overlapping
+lines and encourage rounder hub neighborhoods. Quadtree corridor pruning limits irrelevant geometry
+checks; degree weighting stabilizes hubs and fixed axes remain fixed. This is best-effort separation,
+not a planar-graph solver: some crossings remain possible. Link thickness defaults to 0.50x.
 
 Run its focused check against the live dashboard, or add `--bundled` to exercise source assets first:
 
