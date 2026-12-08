@@ -1,6 +1,6 @@
 # Publish the skill library and updated README
 
-Status: In Progress
+Status: Done
 Milestone: Reviewed public library changes available on origin/main
 Dependencies: Completed workstreams01/03/04/05 and existing graph/Verona changes
 Purpose: Fulfill the explicit request to update the README and push the pending skill-library changes, without publishing private local state.
@@ -17,5 +17,11 @@ Acceptance criteria:
 - Intended files, metadata and public payload agree; no credentials, private context, generated private reports or local environments are staged.
 - Exact committed source, required commit identity/trailers and remote main are verified.
 - Final local workstream body, actual completed issue and actual Project Done agree.
-Completion evidence: Pending.
-Completion log: 2026-12-08 - explicit README/commit/push authority received; publication not yet claimed.
+Completion evidence:
+- README introduces all three new skills, mandatory paired project workflow, current34-definition/15-default inventory and truthful private-backup boundaries.
+- Context Mesh93, journal5 and retirement5 tests pass; graph browser fixtures/default0.50x pass against exact candidate/live source parity. Initial Context Mesh import failure was an invocation-directory error, resolved without a code or dependency change.
+- Reviewed91 changed public files and found zero strong credential-pattern matches; this is a scoped check, not an exhaustive secret guarantee. No private context, environment file, local venv, generated private report or migration archive entered the committed tree.
+- Verified Zanark author/committer and both required provenance trailers for coherent graph432cd4a, Verona597b793 and project-skills80ee6ed commits. Exact committed payload:451 files/42,919,824 bytes, independently read from Git blobs and matched to the catalogue.
+- Non-force push through the per-command approved credential helper succeeded; independent remote refs/heads/main readback exactly matched80ee6ed3bf9d98916c343454b1578a275f1b2b09.
+- Actual issue6/Project19 issue-item identity retained. Final exact-body/CLOSED/COMPLETED/Done readback and publication-closeout commit are separate delivery receipts, not human acceptance or an automatic all-project migration.
+Completion log: 2026-12-08 - README and reviewed pending library changes pushed and exact remote release verified; final tracking/publication receipt follows without publishing private local continuity.

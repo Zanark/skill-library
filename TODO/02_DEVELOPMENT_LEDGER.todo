@@ -9,6 +9,13 @@ Acceptance criteria: Entries distinguish implementation, technical checks, visua
 Completion evidence: See dated records below.
 Completion log:
 
+## 2026-12-08 - verified public release
+
+- Reviewed91 changed public files. Committed coherent graph/reference-indexing432cd4aaac9dcca47d410767ce86be4a27b532a4, shared-head Verona guidance597b79380791d4666bbaca5afb35d7dda45e436e, and project skills/manual/README80ee6ed3bf9d98916c343454b1578a275f1b2b09.
+- Each commit's actual Zanark author/committer and required Copilot/session trailers verified. Committed Git blobs independently match all451 payload entries/42,919,824 bytes; private context, credential files, venvs and migration state are absent. Strong credential-pattern matches were zero, not a claim of exhaustive secret detection.
+- Approved credential runner plus per-command gh Git credential helper used for a non-force push; no global auth/config mutation. Independent remote refs/heads/main exactly equals release80ee6ed3bf9d98916c343454b1578a275f1b2b09. This entry and workstream06 closeout are a subsequent evidence-only publication.
+- New skill source/support, manual2.0 paired-skill requirement, root README/catalogues, graph0.50x/clearance and Verona guidance are delivered. Existing journal/book/retirement installations were already verified; publication does not reload another session, rebuild project PDF editions, restore deleted private archives or establish human acceptance.
+
 ## 2026-12-08 - public library publication qualification
 
 - Explicit owner authority received to update the README and push pending skill-library changes. Root showcase now explains the mandatory paired book/story-journal workflow and recovery-first retirement, retains34 definitions/15 default entries and does not imply a deleted migration archive still exists.

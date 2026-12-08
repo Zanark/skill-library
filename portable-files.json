@@ -29,8 +29,8 @@
     },
     {
       "path": "TODO\\02_DEVELOPMENT_LEDGER.todo",
-      "bytes": 8692,
-      "sha256": "7eacf56ea8ff41cbf27a9e330bf57d68e2c7e2a2a87a7419bd94d02cb984d638"
+      "bytes": 10005,
+      "sha256": "7a368a09fde22f77772c5f516647d2b5158ae0987eaade56d159678c33320788"
     },
     {
       "path": "TODO\\03_TECHNICAL_BOOK_AUTHORING.todo",
@@ -49,8 +49,8 @@
     },
     {
       "path": "TODO\\06_PUBLIC_LIBRARY_PUBLICATION.todo",
-      "bytes": 1688,
-      "sha256": "dc377273478b1289fc80eadd502acba70d3ccbf0a14ce29fd830c0889a53fd33"
+      "bytes": 3132,
+      "sha256": "3fcd7375cb1bfb86e5fb5a7f334624a1c760fd51ff9d8e3881d9d37b811cdc78"
     },
     {
       "path": "TODO\\GITHUB-TRACKING.json",
