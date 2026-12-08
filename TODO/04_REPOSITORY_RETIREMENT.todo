@@ -1,0 +1,28 @@
+<!-- skill-library:workstream:04-repository-retirement -->
+# 04 - Repository retirement and recoverable handoff
+
+Status: Done
+Milestone: Recovery-first preservation skill and verified personal installation
+Dependencies: Existing library, context and documentation/tracking contracts
+Purpose: Prepare reviewed public-safe continuity and independently recoverable required state before a project loses its local checkout and original chat.
+Tasks:
+- Research source/history/LFS/key-custody boundaries and existing inventory/restore prior art.
+- Author the execution skill, detailed docs, preservation/resume/restore/report templates and metadata-only inventory helper.
+- Exercise focused synthetic cases, integrate catalogues and verify personal installation.
+- Persist actual tracking, evidence and owned continuity without retiring the current checkout.
+Acceptance criteria:
+- Account for hidden, ignored, tracked, Git-only and external state; unknown or inaccessible required material blocks preservation readiness.
+- Prepare reviewed public derivatives without overwriting unique originals; do not bypass restrictions or publish in-repo decryption secrets.
+- Require authorized independent original/key recovery, exact remote evidence and an isolated cold restore before cleanup recommendations.
+- No automatic redaction, encryption, upload, publication, native-session-resume or root deletion guarantee.
+- Focused tests, library/payload checks, documentation and enabled personal installation succeed.
+Completion evidence:
+- Authored 15 package files: execution skill, README, seven operating/research docs, four templates and a metadata-only inventory helper with focused tests.
+- Five synthetic tests pass, including actual symlink boundaries; the 34-definition library validator and whitespace check pass.
+- Final source, inventory and personally installed SKILL.md match SHA256 5410ec3c439a945dd76ca096d5fdc9c2355806c21abfd82a0fd655b6734db231; enabled personal discovery verified.
+- Existing installer rebases support paths to a synthetic D:\SkillClone without a bulk install. An actual package-only metadata inventory completed without errors or deletion authority.
+- Public context startup/fresh-clone discovery is a required workflow gate, informed by the attributed CompilerOTG correction. This is a skill contract, not an actual cold restore of this repository.
+- Actual issue4 and existing Project19 item identities are retained in GITHUB-TRACKING.json; final body/completed/Done readback is required at closeout.
+Completion log: 2026-12-08 - completed the commissioned skill, integration and personal installation. Same-public-repository hidden keys are explicitly rejected; separately protected key custody and permitted backups are required. No current-repository retirement, private publication, backup, encryption, code commit/push or deletion performed.
+GitHub issue: https://github.com/Zanark/skill-library/issues/4
+Project tracking: https://github.com/users/Zanark/projects/19 - Skill Library, actual issue-backed item; see GITHUB-TRACKING.json.

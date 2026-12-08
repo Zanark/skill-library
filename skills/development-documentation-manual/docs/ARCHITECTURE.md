@@ -30,6 +30,8 @@ Describing a technique does not implement its toolchain.
 
 | Skill/system | Owns | This manual contributes |
 |---|---|---|
+| technical-book-authoring | Chaptered teaching book, diagrams, real mechanisms/examples/quizzes/answers and reviewed editions | Mandatory documentation companion for every development project; lifecycle coordination, not duplicate authoring rules |
+| development-journal | Separate newest-first causal diary, evidence coverage, timeline-linked PDF and edition review | Mandatory story-journal companion for every development project; checkpoints and source/edition state, not a ledger substitute |
 | context-offload | Base hydration, persistence, personas and freshness | When continuity participates in the development loop |
 | context-mesh | Base discovery, evidence-backed portfolio graph and social projection | How to use portfolio evidence without treating it as implementation proof |
 | documentation-mesh | Documentation indexing/runtime, health and Git provenance | How indexed documents fit into an authored documentation system |
@@ -45,6 +47,10 @@ protocol into this package and create a stale competing source of truth.
 The manual is a synthesis, not a superior repository policy. Local source
 contracts remain authoritative for their project. A case becomes a proposed
 general technique only with an explicit transfer boundary.
+The paired-companion baseline is separately classified as an explicit
+cross-project owner requirement (PB-01), not inferred consensus. Apply it within
+current scope and safety/ownership rules while preserving compatible local
+artifact contracts and frozen editions.
 
 For example:
 

@@ -1,0 +1,16 @@
+# Skill Library workstreams
+
+Status: Active
+Milestone: Project skills, mandatory documentation/journal integration and public delivery
+Dependencies: Existing library conventions and explicit task authority
+Purpose: Navigate actual numbered workstreams without treating this index as a feature issue.
+Tasks:
+- 01_DEVELOPMENT_JOURNAL.todo - new story-first journal skill.
+- 02_DEVELOPMENT_LEDGER.todo - append-only engineering evidence.
+- 03_TECHNICAL_BOOK_AUTHORING.todo - researched chaptered documentation/bookmaking skill.
+- 04_REPOSITORY_RETIREMENT.todo - recovery-first preservation, public-safe handoff and cleanup gates.
+- 05_REQUIRED_PROJECT_DOCUMENTATION.todo - require both book and story-journal companions in every development project.
+- 06_PUBLIC_LIBRARY_PUBLICATION.todo - update the root README and publish the reviewed pending library changes.
+Acceptance criteria: Keep stable workstream IDs, evidence and issue backlinks.
+Completion evidence: See individual workstream; this index is not a completion claim.
+Completion log: 2026-12-08 - created the numbered navigation for this commissioned work.

@@ -8,6 +8,8 @@ Tasks:
   [ ] <bounded implementation/authoring action>
   [ ] <directly affected test or actual output inspection>
   [ ] <affected documentation/index/ledger update>
+  [ ] <technical-book-authoring: affected book sources/learning material and edition state>
+  [ ] <development-journal: actual story events, source cutoff and PDF edition state>
 
 Acceptance criteria:
   <observable behavior/output, including important failure or cancellation path>
@@ -18,6 +20,7 @@ Completion evidence:
   Source/revision: <actual changed files and revision if available>
   Commands/results: <actual commands, outcome and receipt location>
   Artifacts: <full paths, edition/hash where relevant>
+  Required companions: <book and story-journal source/output paths, current cutoffs/review state, pending refresh or blocker; not a claim that the ledger replaces them>
   Observed boundary: <fixture/local/target-qualified and actual observation>
   Human acceptance: <not requested/pending/explicit revision approval>
   Publication: <not requested/local only/actual verified remote state>

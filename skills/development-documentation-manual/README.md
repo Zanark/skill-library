@@ -23,8 +23,15 @@ completion boundaries. [SKILL.md](SKILL.md) is the executable instruction entry.
 
 ## Scope and first edition
 
-Current version **1.5**, updated 2026-11-10 with frequent, substantial commit
-checkpoints and mandatory verified Zanark identity within existing authority.
+Current version **2.0**, updated 2026-12-08: every development project must follow
+both [technical-book-authoring](../technical-book-authoring/README.md) and
+[development-journal](../development-journal/README.md). Maintain the chaptered
+teaching book and separate newest-first story journal throughout development,
+with reviewed editions at meaningful milestones/handoff rather than every edit.
+Existing projects adopt this on resumption; missing artifacts/refreshes remain
+explicit work, not assumed completion. See MANUAL section 1.4.
+Retains frequent, substantial commit checkpoints and verified Zanark identity
+within existing authority.
 Retains concurrent-use guidance: stable-use/development lanes, opt-in live
 preview, runtime/state ownership, coexistence acceptance and coordinated recovery.
 Retains the ignored local `.env` credential runner, Git/portable-payload

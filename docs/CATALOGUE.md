@@ -12,6 +12,18 @@ Combined scheduler that merges ADO and DRI inputs under an incident-first priori
 
 ## Persistent knowledge and continuity
 
+### repository-retirement
+
+Recovery-first audit for a project whose entire local checkout and original
+chat may disappear. Accounts for hidden/ignored, Git-only and external state,
+prepares separately reviewed public context/handoff derivatives, preserves
+required originals only through authorized routes, and requires exact remote
+evidence plus a cold restore before cleanup recommendations. Includes a private
+metadata-only inventory helper and practical ledgers/resume/drill/report
+templates. No hidden in-repo decryption keys, restriction bypass, automatic
+publication, exact native-session claim or repository-root deletion.
+See [the skill and recovery workflow](../skills/repository-retirement/README.md).
+
 ### context-offload
 
 Defines the per-base `.agent-context` four-file store, persona registry, hydration rules, continuous offload behavior, freshness threshold, and honesty invariants.
@@ -40,6 +52,27 @@ An evidence-first Engineering Career Operating System that maintains an append-o
 
 ## Content and documentation systems
 
+### technical-book-authoring
+
+A documentation owner and original technical-book author, researched against
+actual BowserBOY/BookMaker sources. Produces coherent chaptered explanation,
+grounded algorithms/design principles, captioned diagrams, worked examples,
+changed-condition retries and mixed-in reasoning quizzes with linked explained
+answers. Full-book work includes actual PDF/offline-reader production and
+separate semantic/native/visual/acceptance/publication gates, not just an outline.
+Includes detailed docs, templates and an independently fictional teaching chapter;
+no universal renderer or copied publisher artwork is bundled.
+See [the skill and complete teaching specimen](../skills/technical-book-authoring/README.md).
+
+### development-journal
+
+A story-first development diary for reading and later YouTube-script adaptation:
+actual requests, obstacles, failed attempts, changed decisions and application
+evolution. Produces a newest-first PDF with a clickable date/time timeline,
+frozen explicit source snapshots and separate coverage/review receipts. No
+ordinary index, raw-chat export, invented drama or automatic publication.
+See [the skill and runnable fictional example](../skills/development-journal/README.md).
+
 ### development-documentation-manual
 
 A repository-authored living manual of cross-project development and documentation
@@ -48,6 +81,9 @@ source atlases, curricula, visual/media production, operational reports, edition
 and handoffs. Includes source-scoped case studies, reusable templates and an
 explicit enrichment/supersession procedure. Local project contracts remain
 authoritative; discovery is not exhaustive semantic review.
+Version 2.0 requires both technical-book-authoring and development-journal for
+every development project: maintain both canonical artifacts, review new editions
+at meaningful milestones/handoff and expose missing or stale outputs.
 Also defines cross-repository TODO/issue/Project tracking, safe credential and
 visibility boundaries, adoption records and conflict/retry requirements. This
 includes default persistent credential discovery and authorized workflow-scope
@@ -63,7 +99,7 @@ local attribution, GitHub authentication and push authority remain distinct.
 
 ### ClipFarm - current twenty-skill family
 
-Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the default12-entry install reports19additional copies as skipped.
+Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the default15-entry install reports19additional copies as skipped.
 
 | # | Skill | Purpose |
 |---|---|---|
@@ -101,7 +137,7 @@ The Copilot Speak plugin skill that routes requests for spoken output to a local
 An explicitly opted-in local speaking face for the current agent session, with
 session-owned heads, offline voices and shared-manager ownership boundaries.
 This repository holds the skill copy and its setup guide, not the Verona
-application, models or runtime environment. It is not part of the 12-entry bulk
+application, models or runtime environment. It is not part of the 15-entry bulk
 installation inventory. See [the copy and setup guide](../skills/verona/README.md).
 Reading or installing it does not activate narration or recording.
 

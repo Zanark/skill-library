@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "title": "Seedling, day by day",
+  "subtitle": "A small notebook learning to remember",
+  "author": "The fictional Seedling development diary",
+  "edition": "seedling-demo-v1",
+  "audience": "fictional-demo",
+  "displayOffset": "+05:30",
+  "cutoff": "2026-01-09T12:00:00+05:30",
+  "scopeNote": "An independently fictional demonstration, not an actual project history. These pages follow a request, a misleading shortcut and a correction. Only the supplied fictional notes are covered. Exact times are shown only where the notes provide them.",
+  "sources": [
+    {"id": "notes", "path": "source-notes.md", "description": "Original fictional source written specifically for this example."}
+  ],
+  "coverage": [
+    {"sourceId": "notes", "locator": "2026-01-08 18:20 section", "entryIds": ["draft-survives"], "note": "Includes the request, serializer defect, correction and limited verification."},
+    {"sourceId": "notes", "locator": "2026-01-08 10:05 section", "entryIds": ["saved-was-not-saved"], "note": "Preserves the failed approach and withdrawn success claim."},
+    {"sourceId": "notes", "locator": "2026-01-07 section", "entryIds": ["a-quiet-place"], "note": "Time unknown; cloud sync deferred."},
+    {"sourceId": "notes", "locator": "Undated note", "entryIds": ["search-without-a-date"], "note": "No date inferred from source position or file modification time."},
+    {"sourceId": "notes", "locator": "Deliberate omission", "entryIds": [], "note": "Unrelated fictional lunch planning excluded; not silently declared covered."}
+  ],
+  "entries": [
+    {
+      "id": "a-quiet-place",
+      "when": "2026-01-07",
+      "heading": "A quiet place to type",
+      "paragraphs": [
+        "The brief was small: a notebook with no account and no feed. There was already a single pane that accepted typing. It looked like the beginning of a useful thing, but closing it still meant losing the words.",
+        "Cloud sync came up and was put aside. Remembering a draft on this computer had to come before moving it between computers. The notes preserve the date of that choice, but not the time."
+      ],
+      "evidence": [{"sourceId": "notes", "locator": "2026-01-07 section"}],
+      "capabilities": [
+        {"state": "implemented", "text": "A one-pane editor accepts typing."},
+        {"state": "planned", "text": "Local persistence; cloud sync deliberately deferred."}
+      ]
+    },
+    {
+      "id": "draft-survives",
+      "when": "2026-01-08T18:20+05:30",
+      "heading": "This time, the draft came back",
+      "paragraphs": [
+        "A notebook with no account and no feed still had to do one ordinary thing: remember a draft after closing. The first file-backed version found another way to lose part of it. It left out empty paragraphs. The words survived reopening, but the spaces between them did not. The serializer now keeps those empty strings instead of deciding they are disposable.",
+        "A local close-and-reopen comparison finally returned the same draft. That is a narrower result than saying the notebook is reliable everywhere. Crash recovery and another device remain untested, and the user has not accepted the application.",
+        "What changed today is concrete: closing the prototype no longer has to erase the draft in the scenario checked. That is the useful progress, rather than a percentage on a roadmap."
+      ],
+      "evidence": [{"sourceId": "notes", "locator": "2026-01-08 18:20 section"}],
+      "capabilities": [
+        {"state": "verified", "text": "One local close/reopen scenario preserves empty paragraphs."},
+        {"state": "planned", "text": "Broader recovery checks; no cross-device or human acceptance claim."}
+      ]
+    },
+    {
+      "id": "search-without-a-date",
+      "when": null,
+      "heading": "A loose page about search",
+      "paragraphs": [
+        "There is also a sketch of a search box. It has no trustworthy date, so it stays on this loose page instead of being fitted into a more convenient story. The notes do not show search being built."
+      ],
+      "evidence": [{"sourceId": "notes", "locator": "Undated note"}],
+      "capabilities": [{"state": "planned", "text": "Search is a sketch, not a working feature."}]
+    },
+    {
+      "id": "saved-was-not-saved",
+      "when": "2026-01-08T10:05+05:30",
+      "heading": "The button said Saved. It was not.",
+      "paragraphs": [
+        "The shortcut was an in-memory draft and a reassuring button label. The button changed to Saved, but closing the prototype threw the draft away. A label had been mistaken for a capability.",
+        "That success claim was withdrawn. The next step was real local file persistence, not a more convincing label. For now, the editor could take words but could not yet keep its promise to remember them."
+      ],
+      "evidence": [{"sourceId": "notes", "locator": "2026-01-08 10:05 section"}],
+      "capabilities": [
+        {"state": "withdrawn", "text": "The Saved label did not establish persistence."},
+        {"state": "planned", "text": "A real local file-backed save and reopen check."}
+      ]
+    }
+  ]
+}

@@ -25,6 +25,12 @@
       "prompt": "Document durable context, portfolio indexing, and evidence-backed career knowledge using skills/context-offload/SKILL.md:7, skills/context-mesh/SKILL.md:7, and skills/career-forensics/SKILL.md:7.",
       "children": [
         {
+          "title": "repository-retirement",
+          "name": "Recovery-first Repository Retirement",
+          "prompt": "Use skills/repository-retirement/SKILL.md, its detailed docs and templates to account for every required local/Git-only/external object before losing the checkout and original chat. Prepare separate reviewed public continuity derivatives without overwriting originals; require authorized independent private-original/key recovery, exact remote payload evidence and a cold restore before cleanup recommendations. The bundled metadata helper never reads bodies or grants clearance. No exclusion bypass, hidden in-repo decryption secrets, automatic publication, exact native-session claim or repository-root deletion.",
+          "children": []
+        },
+        {
           "title": "context-offload",
           "name": "Context Offload",
           "prompt": "Explain the four-file store, persona contract, hydration, continuous offload and freshness requirements, plus character-led rich messages, compact source-linked reply previews, theme-matched owner-selected fonts, fictional gender/pronoun awareness and grounded GIF/conversation guidance from skills/context-offload/SKILL.md. Include the active-boundary read-only briefing, content-aware delta, attendance-versus-participation distinction and explicit evidence-backed peer-credit consideration without automatic votes or wakeups. Cover mandatory proactive knowledge capture in matching open threads: new findings, lessons and evidenced user choices without reminders, full-thread reading, deduplication, scope and preference/proposal boundaries.",
@@ -50,15 +56,27 @@
       "prompt": "Document the reviewed media workflow, evidence-backed documentation graph, and local voice output using skills/clipfarm-leetcode/SKILL.md:19, skills/documentation-mesh/SKILL.md:8, and skills/speak/SKILL.md:6.",
       "children": [
         {
+          "title": "technical-book-authoring",
+          "name": "Chaptered Technical Book Authoring",
+          "prompt": "Use skills/technical-book-authoring/SKILL.md and its docs/templates to own proper project documentation: prerequisite-aware chapter folders, actual mechanisms and sources, grounded algorithms/design principles, captioned diagrams, worked examples, changed-condition retries and reasoning quizzes with explained reciprocal answers. For full-book work produce reviewed native PDF/offline HTML through the target's supported local pipeline; preserve editions, explicit privacy and separate semantic/mechanical/visual/acceptance/publication boundaries. Do not substitute an outline, page quotas or copied publisher artwork for teaching quality.",
+          "children": []
+        },
+        {
+          "title": "development-journal",
+          "name": "Story-first Development Journal",
+          "prompt": "Use skills/development-journal/SKILL.md and its docs to create a proper causal project story for reading and later YouTube-script development, not a status report or automatically generated screenplay. Preserve source-backed requests, obstacles, failed attempts, corrections and capability evolution. Render newest-first diary entries with a clickable date/time timeline, honest precision, explicit frozen source/coverage receipts and separate native, semantic, visual, human acceptance and publication gates.",
+          "children": []
+        },
+        {
           "title": "development-documentation-manual",
           "name": "Living Development and Documentation Manual",
-          "prompt": "Explain and apply the source-scoped development/documentation techniques in skills/development-documentation-manual/MANUAL.md:1, the execution procedure in docs/WORKFLOW.md under that skill, and its reusable templates. Use manual section 4.5 for frequent coherent verified commit checkpoints, anti-spam/staged-scope safeguards and required Zanark author/committer identity; local Git attribution, existing PAT authentication/transport and push authority are distinct. Use manual section 4.6 and templates/15_RUNTIME_OWNERSHIP.md for concurrent desktop/web use, protected stable instances, opt-in live preview, runtime/state/resource isolation, coexistence acceptance and coordinated promotion/recovery; this is guidance, not a runtime manager. Use docs/GITHUB-TRACKING.md for cross-repository TODO/issue/Project adoption, the ignored-local-.env credential runner, Git/payload exclusion gates, default credential discovery, authorized workflow-scope maintenance, trusted refs, secret isolation, exact-run gates, status/conflict/retry rules and automation limits. Preserve local exceptions and follow docs/EVOLUTION.md for enrichment.",
+          "prompt": "Explain and apply the source-scoped development/documentation techniques in skills/development-documentation-manual/MANUAL.md:1, the execution procedure in docs/WORKFLOW.md under that skill, and its reusable templates. Manual 1.4 requires both technical-book-authoring and development-journal for every development project, including resumption: maintain canonical book/teaching material and a separate newest-first story journal, review actual editions at meaningful milestones/handoff and expose missing/stale output. Use manual section 4.5 for frequent coherent verified commit checkpoints, anti-spam/staged-scope safeguards and required Zanark author/committer identity; local Git attribution, existing PAT authentication/transport and push authority are distinct. Use manual section 4.6 and templates/15_RUNTIME_OWNERSHIP.md for concurrent desktop/web use, protected stable instances, opt-in live preview, runtime/state/resource isolation, coexistence acceptance and coordinated promotion/recovery; this is guidance, not a runtime manager. Use docs/GITHUB-TRACKING.md for cross-repository TODO/issue/Project adoption, the ignored-local-.env credential runner, Git/payload exclusion gates, default credential discovery, authorized workflow-scope maintenance, trusted refs, secret isolation, exact-run gates, status/conflict/retry rules and automation limits. Preserve local exceptions and follow docs/EVOLUTION.md for enrichment.",
           "children": []
         },
         {
           "title": "clipfarm-leetcode",
           "name": "ClipFarm Editorial Core and Twenty-Skill Family",
-          "prompt": "Explain the current20source-pinned ClipFarm skills using skills/CLIPFARM.md, docs/CLIPFARM-SKILLS.md and docs/clipfarm-source-manifest.json. Preserve the explicit compatible external-checkout prerequisite, default11 versus 19additional installation boundary, full/draft evidence differences and normative-snapshot versus public-operator-derivative provenance. Do not claim the older bundled engine implements every current route.",
+          "prompt": "Explain the current20source-pinned ClipFarm skills using skills/CLIPFARM.md, docs/CLIPFARM-SKILLS.md and docs/clipfarm-source-manifest.json. Preserve the explicit compatible external-checkout prerequisite, default14 versus 19additional installation boundary, full/draft evidence differences and normative-snapshot versus public-operator-derivative provenance. Do not claim the older bundled engine implements every current route.",
           "children": [
             {
               "title": "clipfarm-color-grading",

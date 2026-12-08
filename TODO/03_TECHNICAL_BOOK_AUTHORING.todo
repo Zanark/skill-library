@@ -1,0 +1,29 @@
+<!-- skill-library:workstream:03-technical-book-authoring -->
+# 03 - Technical book authoring
+
+Status: Done
+Milestone: Detailed documentation/bookmaking skill and verified personal installation
+Dependencies: Existing development/documentation manual; read-only BowserBOY and BookMaker references
+Purpose: Turn verified project knowledge into an original, readable engineering book with chapter folders, purposeful diagrams, worked examples, integrated quizzes and explained answers.
+Tasks:
+- Research actual reference manuscripts, rendered pages and learning guidance; separate preferences from project-specific contracts.
+- Author the executable skill, detailed operating docs, reusable production/assessment templates and an independently fictional teaching chapter.
+- Integrate catalogues, source identity, portability and tracking without changing sibling projects.
+- Validate the package and example; install only the new personal skill and verify discovery and bytes.
+Acceptance criteria:
+- Teach first principles, real mechanisms, algorithms/data structures and design decisions rather than listing files.
+- Define beginner/maintainer routes, stable learning IDs, source boundaries, changed-condition retries and explanatory answers.
+- Preserve original editions and local contracts; distinguish editorial, mechanical, native-PDF, visual, human acceptance and publication gates.
+- Require a proper rendered book for full-book work, with explicit blockers rather than pretending Markdown is a PDF.
+- Library validation, public-payload verification and exact personal installation succeed.
+Completion evidence:
+- Actual BowserBOY manuscripts, production/review records and six native PDF pages inspected read-only; BookMaker reference and official IES/Diataxis guidance inform an original bounded synthesis.
+- Authored executable skill, seven detailed support docs, four templates and an independently fictional complete teaching chapter with editable original SVG.
+- Library validator passes for33definitions; public working-tree payload verifies433files. No new renderer, actual full project book or source-book rebuild is claimed.
+- Spotlight model passes normal overlapping-hold trace, duplicate release, source-specific cleanup and empty-final-state checks; all three exercise/answer pairs link reciprocally and seven anchors are unique.
+- JSON/SVG structure and ASCII/LF checks pass; actual isolated-browser SVG raster inspected. These are specimen checks, not native-PDF, hardware or learning-efficacy qualification.
+- Installed only the new personal skill; enabled personal-copilot discovery and exact installed/source SHA256 08ea408f09913613e5b2e6ac38d0f89cbc450c0f34ccd0e35d54af57872262c9 verified.
+- No human acceptance, already-open Agency reload, commit/push or book publication is implied.
+Completion log: 2026-12-08 - researched, authored, integrated, qualified and personally installed. Initial formatting assertion caught Windows CRLF; normalized authored package and own new installation to LF, renewed exact inventory hash and reran checks successfully.
+GitHub issue: https://github.com/Zanark/skill-library/issues/3
+Project tracking: https://github.com/users/Zanark/projects/19 - Skill Library, actual repository-linked issue item; status and exact mirrored body are verified separately. See GITHUB-TRACKING.json.

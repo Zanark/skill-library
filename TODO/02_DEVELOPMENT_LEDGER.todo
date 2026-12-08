@@ -1,0 +1,57 @@
+# Development ledger
+
+Status: Living record
+Milestone: Evidence for coherent skill-library changes
+Dependencies: Actual workstream receipts
+Purpose: Preserve failures, decisions and qualification without inventing user acceptance.
+Tasks: Append significant engineering milestones; do not generate a perpetual feature issue for this ledger.
+Acceptance criteria: Entries distinguish implementation, technical checks, visual review, acceptance and publication.
+Completion evidence: See dated records below.
+Completion log:
+
+## 2026-12-08 - public library publication qualification
+
+- Explicit owner authority received to update the README and push pending skill-library changes. Root showcase now explains the mandatory paired book/story-journal workflow and recovery-first retirement, retains34 definitions/15 default entries and does not imply a deleted migration archive still exists.
+- Actual Zanark account ID32354314 and public Zanark/skill-library ADMIN access verified; scoped credential-helper fetch finds local main and origin/main equal before new commits. No global authentication/identity change or workflow addition.
+- Existing Context Mesh93 tests, journal5 tests and retirement5 tests pass. Initial Context Mesh invocation from the library root failed package imports; rerunning from the documented implementation root passes without a code/dependency change.
+- Graph browser qualification passes against exact candidate/live generator and dashboard source parity: edge-clearance fixtures, pin/filter/duplicate stability, finite detailed layout and default0.50x line thickness. No guarantee of zero edge crossings or new human acceptance.
+-34-definition validator and public payload pass. Actual issue6 and existing Project19 item created/verified Open/In Progress; final publication remains gated on staged public-scope review, coherent commits, non-force push and exact remote readback.
+
+## 2026-12-08 - mandatory book and story-journal companions
+
+- Owner explicitly requires every project to always follow both the documentation and journal skills. Manual2.0 treats this as a user-directed cross-project baseline, not a claim inferred from reference projects.
+- Required entry reads, section1.4, development/checkpoint/handoff workflow, routing, architecture, example21, PB-01/PB-02 source receipts and affected templates now agree. Books explain current mechanisms; the separate newest-first diary tells the evidence-backed development story. Ledger/context files do not replace either.
+- Both canonical sources are maintained throughout development; actual reviewed editions belong at meaningful documentation milestones/handoff. Missing/stale artifacts and render/support blockers stay explicit. This policy-only update does not rebuild every existing project or automatically reload another session.
+- Updated only this manual's personal entry after confirming its previous source/installed bytes. Final exact hash is in workstream05; all three companion/manual personal entries are enabled and all three checkout paths rebase through the existing installer.
+-34-definition validation passes. LF formatting exposed six pre-existing hard-break whitespace lines as changed; replaced them with paragraph spacing, then whitespace passes. No runtime, credential or PDF-renderer behavior changed; unrelated suites were not run.
+- Actual issue5 and issue-backed existing Project19 item created/verified In Progress; exact completion/body/Done readback gates delivery. No duplicate Project, scheduler, code commit/push, sibling migration or private-source publication.
+
+## 2026-12-08 - repository-retirement skill
+
+- Researched Git bundle/ref boundaries, separate LFS payloads, sensitive-history removal and age recipient/secret-identity custody. A hidden same-public-repository decryption key offers no confidentiality; the skill requires independently protected keys and an authorized backup destination instead.
+- Authored a recovery-first workflow, detailed docs, four templates and standard-library metadata inventory. Physical/Git/external state join into an initially blocked private ledger; a public derivative never silently discharges required-original recovery.
+- Public context is exported separately from live originals, preserving causal decisions/failures and honest omissions. An attributed CompilerOTG peer correction added normal contributor-entry fallback and fresh-clone discovery of a reviewed public edition without unignoring the private live store.
+- Five focused tests pass, including actual symlink no-traversal, hidden/ignored entries, explicit enumeration errors, reparse detection and out-of-tree/exclusive output. The 34-definition validator and whitespace check pass; exact source/inventory/personal installation match the workstream04 hash. No real project retirement or cold restore was performed.
+- Created actual issue4 once. GitHub project owner resolution failed explicitly; saved issue identity first, then recovered through known-ID GraphQL membership/status operations and verified the same issue/item. Final completed/body/Done readback gates closeout; no duplicate issue or board.
+- Existing Verona membership later became reachable, but its passive waiter rejected a stale lifecycle event. No rejoin, restart, substitute head, stale acknowledgement or speech replay.
+- No code commit/push, current-project private export, encryption, deletion, user acceptance or automatic adoption by already-open Agency sessions.
+
+## 2026-12-08 - technical-book-authoring skill
+
+- Researched actual BowserBOY GBA/modeling/DS documentation and BookMaker reference rather than inferring quality from page totals. Six actual GBA PDF pages received bounded visual inspection; no sibling book changed or rebuilt.
+- Authored the book/documentation-owner skill with first principles, real mechanisms and algorithm/design decisions, diagram/example/retry sequences, integrated reasoning quizzes and explained reciprocal answers. Full-book work explicitly requires actual PDF/reader production; the skill package itself is not a new renderer or a produced project book.
+- Added seven operating docs, four templates and original Spotlight teaching specimen. Its executable model/three reciprocal assessment pairs/JSON/SVG pass checks; actual SVG browser raster inspected. No user-learning, physical-device or PDF qualification inferred.
+- Initial ASCII/LF check caught CRLF produced on Windows. Formatted only the new package and its own just-created personal entry, renewed the exact inventory SHA and reran successfully.
+-33-skill library validation and433-file public working-tree payload verification pass. New personal discovery enabled and exact source/installed bytes verified; checksum and limits in workstream03.
+- Created actual public-safe issue3 and its issue-backed item in existing Skill Library Project19; completion/body/status readback follow. No new board, scheduler, historical import, broad skill reinstall or code commit/push.
+
+## 2026-12-08 - development-journal implementation
+
+- Chose reviewed authored input and explicit local-file allowlists instead of recursive raw-chat export.
+- User clarified the diary must be a proper story to inform later YouTube scripting. Removed repeating capability-status blocks from the PDF; retained the evidence metadata separately.
+- First native audit falsely rejected ReportLab /Fit destinations surfaced by MuPDF as named links with one-based page strings. Added exact target-page interpretation rather than skipping link checks.
+- Multi-page long-token audit exposed footer text inserted into reconstructed prose; excluded only the known footer band from narrative reconstruction while retaining native page-bound checks.
+- Focused five-case suite now passes. Final PDF/visual/inventory/payload/installation receipts follow; no human acceptance or remote code publication claimed.
+- Final local qualification:32-skill validation,416-file public-payload verification and whitespace checks pass. Six-page fictional PDF passes exact native links/text/bounds/frozen-source checks; all six actual pages visually inspected. Exact PDF/installed-skill hashes are in workstream01.
+- Installed only the new personal skill, read back enabled personal discovery and exact bytes, and prepared its dedicated checkout-local venv. Preserved all concurrent Context Mesh/Verona changes.
+- Initial Project configuration blocker resolved through a new repository-specific Skill Library Project19 linked to actual issue2; real field/option/item IDs are persisted, with local authority/manual milestone updates and no scheduler or automatic bidirectional claims.

@@ -1,0 +1,45 @@
+{
+  "templateOnly": true,
+  "editionId": "replace-with-unique-edition",
+  "title": "Replace with the actual book title",
+  "sourceCutoff": null,
+  "sourceRevision": null,
+  "dirtySourceLimits": "Record actual worktree boundaries; do not infer a clean commit.",
+  "canonicalRoot": "docs/book",
+  "orderedInputs": [
+    {
+      "id": "CH01",
+      "path": "chapters/01-orientation/README.md",
+      "sha256": null,
+      "role": "chapter"
+    }
+  ],
+  "assets": [],
+  "toolchain": {
+    "renderer": null,
+    "dependencyLockHash": null,
+    "browserVersion": null,
+    "fonts": []
+  },
+  "artifacts": {
+    "pdf": {"path": null, "sha256": null, "nativePageCount": null},
+    "offlineReader": {"path": null, "sha256": null},
+    "pageMap": {"path": null, "sha256": null}
+  },
+  "learningInventory": {
+    "coverageMap": null,
+    "stableIds": [],
+    "questionAnswerPairs": []
+  },
+  "review": {
+    "receipt": null,
+    "editorial": "pending",
+    "mechanical": "pending",
+    "nativePdf": "pending",
+    "visual": "pending",
+    "humanAcceptance": "not requested",
+    "publication": "not performed"
+  },
+  "preservedPriorEditions": [],
+  "publicationAllowlist": []
+}

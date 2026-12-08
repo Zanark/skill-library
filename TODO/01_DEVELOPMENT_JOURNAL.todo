@@ -1,0 +1,28 @@
+<!-- skill-library:workstream:01-development-journal -->
+# 01 - Story-first development journal
+
+Status: Done
+Milestone: Reusable skill, documented renderer and verified personal installation
+Dependencies: Explicit source corpus; ReportLab5.1.2; optional PyMuPDF1.28.0 for native QA
+Purpose: Produce a proper project story for reading and later YouTube-script development, with a newest-first dated diary and clickable timeline rather than a status report.
+Tasks:
+- Author evidence/uncertainty/privacy and causal storytelling contracts.
+- Supply local PDF production, frozen-source manifests and independent fictional example.
+- Verify ordering, exact native navigation, full prose survival, page bounds and actual page appearance.
+- Update inventory/catalogues/install documentation and verify only the new personal skill installation.
+Acceptance criteria:
+- Preserve requests, obstacles, failed/abandoned attempts, corrections and changing application capabilities without invented drama.
+- Date-only and undated records stay explicitly uncertain.
+- Old editions remain intact; rendering/QA/human acceptance/publication stay distinct.
+- Focused tests, library validator and portable-payload verification pass.
+- Personal discovery and installed bytes match the source; already-open host adoption is not assumed.
+Completion evidence:
+- Five focused compound tests pass, including multi-page/long-token/image/native-navigation cases and invalid-input/overwrite/tamper failures.
+- Library validation passes for32skills; current public payload verifies416files. The manifest describes the current working tree, not a pushed commit.
+- Independently fictional six-page PDF has four exact timeline targets/return links, complete native story text and valid bounds/hashes; all six actual raster pages inspected.
+- PDF SHA256 ea34864d116b152b08de44f2c28600c4d3d7c6434cb4b4e19d2bcab5490fcf70; local demo path skills/development-journal/output/seedling-demo-v2/journal.pdf.
+- Personal enabled discovery verified; installed/source SKILL SHA256 fa6b9edd61f265aceafe9639e4ab3551363f27db789f898fc747685c13afe4e5.
+- Complete source-backed docs and persistent isolated Python runtime prepared. No human acceptance, private project-history production, automatic already-open-host reload or code commit/push is claimed.
+Completion log: 2026-12-08 - commissioned, researched, implemented and locally qualified; corrected native link/footer/precision cases and applied explicit proper-story/video-source clarification.
+GitHub issue: https://github.com/Zanark/skill-library/issues/2
+Project tracking: https://github.com/users/Zanark/projects/19 - Skill Library, repository-linked issue item; local completion requires Issue Closed/completed and actual Project Status Done. See GITHUB-TRACKING.json. The initial missing-board blocker was resolved by creating this repository-specific board under the standing cross-repository tracking requirement.

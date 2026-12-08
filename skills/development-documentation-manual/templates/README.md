@@ -25,3 +25,10 @@ For a new project, copy index/workstream/ledger to its authorized `TODO` folder
 using suitable stable numbers/names. Do not copy this README or Markdown forms
 into a TODO folder whose local rule permits only `.todo` files.
 Do not automatically create all templates: select the smallest useful set.
+
+Every development project still follows both mandatory companions (manual 1.4).
+Use technical-book-authoring's book/chapter/learning templates and
+development-journal's reviewed manuscript/coverage/edition procedure for their
+actual artifacts. Templates 03/04 supply development evidence; they are not a
+finished story PDF. Template 06 is a supporting chapter form, not a replacement
+for the book's complete teaching and review contract.

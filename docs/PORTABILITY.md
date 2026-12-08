@@ -1,6 +1,6 @@
 # Portable skills and private migration
 
-The public repository contains 30 inventory-listed definitions: 11 default bulk
+The public repository contains 34 inventory-listed definitions: 15 default bulk
 entries and 19 additional current-checkout ClipFarm skills, with operating docs,
 and the implementation projects behind Context Mesh, ClipFarm, Documentation
 Mesh and Speak. It does **not** contain private conversations, recordings, career
@@ -34,8 +34,8 @@ python .\scripts\install_skill_library.py --clipfarm-root "D:\Work\ClipFarm"
 ```
 
 See [the twenty-skill setup and source boundary](CLIPFARM-SKILLS.md).
-Without that flag the existing 11-entry default remains unchanged and the
-19 additional definitions are reported as skipped. With it, 30 inventory
+Without that flag the 15-entry default is installed and the
+19 additional definitions are reported as skipped. With it, 34 inventory
 definitions are installed. The external checkout and its dependencies are
 never copied, installed or modified by this option.
 
@@ -66,8 +66,12 @@ This copy-only template does not enable tools by itself.
 | Additional ClipFarm family | Nineteen exact source skill snapshots, per-skill README/runbooks/examples, shared contracts and generic lyric-clock helper | Explicit current ClipFarm checkout for grading/current composition capabilities; no additional private application code is published |
 | context-mesh | Generator, graph/chat/avatar renderers, tests, npm lockfile, config example, fictional offline snapshot | Context stores, stable color registry, archives, session-history inputs and optional private zmem |
 | context-offload | Complete continuity/persona/social protocols and docs | Each base's own private context store; external zmem if used |
+| repository-retirement | Recovery-first workflow, metadata-only inventory helper, private-ledger/public-resume/restore/report templates | Authorized target content review, permitted independent backups/key custody and actual target-specific restore; no encryption/upload/deletion runtime |
 | dayplan | Skill and operating docs | Authenticated ADO/IcM/WorkIQ providers |
 | development-documentation-manual | Detailed Markdown manual, workflow/reference, source-scoped cases, enrichment protocol and thirteen templates | The checkout supplies support files; no runtime or private portfolio data is bundled |
+| development-journal | Story-first instructions, PDF renderer/native auditor, dependency manifests, fictional manuscript and tests | Checkout-backed support; dedicated Python venv; actual project sources/output remain private |
+| technical-book-authoring | Detailed book-authoring/production instructions, chapter/assessment/edition templates and original fictional teaching specimen | Checkout-backed support; target project's own local renderer/prerequisites; no universal book runtime or private manuscripts bundled |
+| stonks-sniper-report | Authored ELI5/Simple/Technical holding-review instructions and operating docs | Separate Stonks Sniper checkout and actual market evidence |
 | documentation-mesh | .NET/Python source, templates, schemas, tests, build packaging, notices and checksum-verified Windows x64 executable | Source documentation, private workspace and optional Agency host |
 | folder-heatmap | Python standard-library scanner, self-contained HTML renderer, docs and synthetic tests | Python 3.10+ and a browser; generated reports contain private local paths |
 | nse-advisor | Complete research/paper-trading instructions | Live research tools and user-provided data; no market-data service is bundled |
@@ -124,6 +128,14 @@ archives or real session transcripts. These examples demonstrate features;
 they are not a substitute for restoring actual identity/state.
 
 ## Private backup and exact duplicate mapping
+
+For a new project retirement, use
+[repository-retirement](../skills/repository-retirement/README.md).
+Keep reviewed public context derivatives separate from live originals, hold
+any private decryption identity outside public Git, and prove recovery from
+approved remote inputs before recommending cleanup. This procedure does not
+recreate a previously deleted archive or establish that a historical backup
+described below still exists. Do not copy private data into this public library.
 
 The migration directory is deliberately Git-ignored. Transfer it separately
 using an appropriately protected local drive or authorized private storage.

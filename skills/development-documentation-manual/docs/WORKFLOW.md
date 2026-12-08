@@ -9,7 +9,9 @@ If the task asks for enrichment, also identify the new technique and source.
 
 ## Phase A - establish authority and evidence
 
-1. Read the skill entry, manual and this workflow.
+1. Read the skill entry, manual and this workflow. For every development project,
+   load and follow both technical-book-authoring and development-journal
+   (manual 1.4); this baseline is mandatory, including on project resumption.
 2. Resolve and hydrate the designated base through the installed context skills.
    Do not assume the initial terminal directory grants ownership of its siblings.
 3. Inspect local instructions and current worktree. Preserve unrelated work.
@@ -18,7 +20,9 @@ If the task asks for enrichment, also identify the new technique and source.
 5. Classify source roles: canonical, generated, frozen, fixture, context-only,
    worktree duplicate or private. Mark stale/unknown evidence.
 6. Make a small change-impact map. Use the mode table in REFERENCE to select
-   only relevant chapters. Do not require all modes on every project.
+   affected chapters. Book and story-journal maintenance are always included for
+   development projects; atlas/media/report modes remain conditional.
+   Locate both canonical sources and current editions, or record their absence.
 7. If the tool may be in active use, establish stable-use versus explicitly chosen
    live-preview mode and identify the protected instance before touching runtime
    files. Read manual section 4.6; record ownership/shared dependencies using
@@ -37,6 +41,9 @@ ambiguity raised rather than guessed.
 4. Decide which evidence is needed: focused tests, source review, actual GUI/
    browser behavior, native PDF pages, output ASR, encoded video or target-machine
    execution. Avoid testing only a convenient proxy.
+   Record the book/journal source and output paths, approved input scope, edition
+   cutoffs and next production checkpoint. Missing artifacts need bounded
+   authoring/production work; missing support or render prerequisites are blockers.
 5. Identify which approvals are required and which are not part of this task.
    For concurrent use, define separate build/output/profile/data/resource
    boundaries and coexistence acceptance. Ports/worktrees alone are insufficient;
@@ -102,7 +109,12 @@ guessing from a checkbox count.
 ## Phase E - reconcile the documentation system
 
 1. Update affected workstream, index and development ledger.
-2. Update relevant guides/book/source atlas/visual references and navigation.
+2. Follow technical-book-authoring for affected chapters/diagrams/examples/
+   quizzes/answers and development-journal for actual narrative events. Maintain
+   both canonical artifacts; update atlas/visual references only where affected.
+   Preserve existing book structure and keep the story distinct from the ledger.
+   Produce/review new editions at the planned documentation milestone/handoff,
+   not after every edit; explicitly record stale outputs or pending production.
 3. Preserve failed hypotheses, original sources and superseded decisions.
 4. Update owned private context without exporting it to public docs.
 5. If the project adds a technique, follow EVOLUTION; routine feature progress
@@ -121,6 +133,9 @@ State the actual outcome and full absolute entry paths. Identify consequential
 limitations plainly. Commit/push/upload/deploy only with existing explicit
 authority. Do not schedule work, enable tools or wake other agents as a hidden
 side effect of documentation.
+For project handoffs include both book and story-journal paths, source cutoffs,
+edition/review state and missing/blocked refreshes. Source-only work is not a
+completed full-book or journal-PDF edition.
 
 For applications in concurrent use, hand off stable/candidate paths or URLs,
 build and process ownership, data boundary, known limitations and the authorized

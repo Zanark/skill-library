@@ -1,6 +1,6 @@
 ---
 name: development-documentation-manual
-description: Apply or enrich the living cross-project development and documentation manual. Covers numbered TODO workstreams, evidence, development journals, engineering books, source atlases, curricula, visual/media production, reports, publishing, context handoffs and using desktop/web apps while agents develop them. Use for "follow my development workflow", "documentation manual", "document this project like my other projects", "update the development manual", "capture this project's documentation techniques", or "keep using the app while you edit it". Not an authorization to publish, commit, deploy, collect private data or rewrite other projects.
+description: Apply or enrich the living cross-project development and documentation manual. Requires technical-book-authoring and development-journal for every development project. Covers numbered TODO workstreams, evidence, engineering books, source atlases, curricula, visual/media production, reports, publishing, context handoffs and using desktop/web apps while agents develop them. Use for "follow my development workflow", "documentation manual", "document this project like my other projects", "update the development manual", "capture this project's documentation techniques", or "keep using the app while you edit it". Not an authorization to publish, commit, deploy, collect private data or rewrite other projects.
 ---
 
 # Development and Documentation Manual
@@ -22,6 +22,14 @@ Supporting files remain in the checkout; they are not copied beside an installed
    `docs\SOURCES.md`. Read `docs\OPERATIONS-AND-TESTING.md` before closing work.
 4. Hydrate context through the installed `context-offload`/`context-mesh` protocols
    when applicable. This manual does not replace them or authorize a new store.
+5. For every development project, load and follow both required companion skills:
+   `technical-book-authoring` for the chaptered teaching documentation and
+   `development-journal` for the newest-first story journal/PDF. Their canonical
+   entries are `C:\devdesk\homedesk\skill-library\skills\technical-book-authoring\SKILL.md`
+   and `C:\devdesk\homedesk\skill-library\skills\development-journal\SKILL.md`.
+   If discovery is unavailable, read these verified checkout entries directly.
+   Missing instructions/support are a visible blocker, not permission to skip
+   either companion. See MANUAL section 1.4.
 
 ## Authority and honesty
 
@@ -40,8 +48,14 @@ Supporting files remain in the checkout; they are not copied beside an installed
 
 1. Establish target, desired outcome, authority, existing dirty work and allowed
    write/output boundaries. Inspect before editing.
-2. Select the smallest applicable modes. Do not generate a book, atlas, PDF,
-   report, TODO system or new tooling solely because this manual describes one.
+2. Always apply both companion contracts to development projects. Establish or
+   maintain the project's canonical technical book and separate story journal;
+   preserve existing sources/editions and record missing deliverables. Update
+   affected chapters and actual journal events at meaningful checkpoints.
+   Render/review new editions at planned documentation milestones and project
+   handoff, not after every tool call. Other modes remain conditional; a
+   standalone question/audit or this policy update is not a bulk book-generation
+   task, permission to read private inputs or authority to rewrite other projects.
 3. For an authorized planning/workstream system, retain `TODO\00_INDEX.todo`,
    stable numbered `.todo` files and a development ledger. Include Status,
    Milestone, Dependencies, Purpose, Tasks, Acceptance criteria, Completion
@@ -52,7 +66,10 @@ Supporting files remain in the checkout; they are not copied beside an installed
    verification, environmental qualification, human acceptance and publication
    separate. A fixture is not a live system; a local file is not a sent message.
 6. Update affected TODO/index, public docs/journal and owned private continuity
-   according to their different audiences. Use full artifact paths in handoffs.
+   according to their different audiences. Record both companion artifact paths,
+   source cutoffs, actual edition/review state and any pending refresh/blocker.
+   A ledger, README or private JOURNAL is not a substitute for either deliverable.
+   Use full artifact paths in handoffs.
 7. Do not commit, push, upload, publish, schedule, deploy, enable tools or change
    permissions merely because documentation is ready. Follow explicit authority.
 

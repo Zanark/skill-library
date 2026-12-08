@@ -2,6 +2,13 @@
 
 ## Mode routing
 
+**Mandatory baseline for every development project:** load and follow both
+[technical-book-authoring](../../technical-book-authoring/SKILL.md) and
+[development-journal](../../development-journal/SKILL.md), including on
+resumption. Manual 1.4 defines ongoing maintenance, milestone edition review
+and explicit missing/stale-output handling. The table routes additional work;
+it does not make either companion optional.
+
 | Request/artifact | Read manual section | Required evidence emphasis | Dedicated procedure |
 |---|---|---|---|
 | New workstream/planning package | 2-4 | Eight fields, stable IDs, actual dependencies | Local TODO contract |
@@ -10,8 +17,8 @@
 | Bug/feature implementation | 4-6 | Real affected path plus focused tests | Repository build/test commands |
 | Frequent substantial commits / Zanark identity | 4.5 | Coherent verified outcome, staged-diff ownership, confirmed author/committer, credential login and actual transport; separate push authority | [GitHub tracking](GITHUB-TRACKING.md#zanark-identity-for-commits-and-github-operations) |
 | Use desktop app/website while an agent develops it | 4.6, 14.5 | Protected instance, actual runtime/state/resource isolation, concurrent save/rebuild/failure evidence, coordinated switch and compatible recovery | [Runtime ownership](../templates/15_RUNTIME_OWNERSHIP.md) |
-| Development journal | 5 | Causal narrative, dated actual events | Local ledger rules |
-| Architecture/engineering book | 6 | Source-backed ownership and behavior | Local documentation builder |
+| Development journal (required project baseline) | 1.4, 5, 9 | Causal newest-first story, actual requests/failures/capabilities, reviewed timeline-linked PDF | development-journal; ledger is evidence, not the finished diary |
+| Architecture/engineering book (required project baseline) | 1.4, 6-9 | Grounded chapters/diagrams/algorithms, worked retries, linked quizzes/explained answers and actual reviewed editions | technical-book-authoring; existing local production pipeline |
 | Research/design rationale or static-site handoff | 6, 14 | Source scope/limits, actual design consequence, preview/public/deployed identity | Project research and deployment contract |
 | Beginner curriculum | 7 | Prerequisites, distinct examples, demonstrated learning | Teaching contract |
 | Exhaustive source explanation | 8 | Explicit scope, full range coverage and reviewed meaning | Source-atlas tooling |

@@ -32,8 +32,11 @@ A living library of authored Copilot skills, source snapshots, and operating doc
 | [clipfarm-cinematic-music-draft](skills/clipfarm-cinematic-music-draft/README.md) | Early full-song cinematic drafts |
 | [context-mesh](skills/context-mesh/README.md) | Cross-session context graph |
 | [context-offload](skills/context-offload/README.md) | Durable context and personas |
+| [repository-retirement](skills/repository-retirement/README.md) | Recovery-first repo audit, reviewed public context, independent restore and cleanup gates |
 | [dayplan](skills/dayplan/README.md) | Combined daily planning |
-| [development-documentation-manual](skills/development-documentation-manual/README.md) | Living cross-project development and documentation manual |
+| [development-documentation-manual](skills/development-documentation-manual/README.md) | Cross-project workflow; requires both the technical book and story journal |
+| [development-journal](skills/development-journal/README.md) | Story-first project diary PDF, clickable timeline and evidence for later video scripting |
+| [technical-book-authoring](skills/technical-book-authoring/README.md) | Proper chaptered engineering books, diagrams, worked retries, integrated quizzes and explained answers |
 | [documentation-mesh](skills/documentation-mesh/README.md) | Documentation intelligence |
 | [folder-heatmap](skills/folder-heatmap/README.md) | Offline folder-size heatmaps and sortable space-review tables |
 | [nse-advisor](skills/nse-advisor/README.md) | NSE paper-trading research |
@@ -41,17 +44,35 @@ A living library of authored Copilot skills, source snapshots, and operating doc
 | [speak](skills/speak/README.md) | Local Windows text-to-speech |
 | [verona](skills/verona/README.md) | Opt-in local speaking face; skill copy only, separate Verona application required |
 
-The inventory contains **31 definitions**. The default bulk install includes
-12 entries;19additional ClipFarm copies require an explicit current
-checkout. See [the complete20-skill ClipFarm family](skills/CLIPFARM.md) and
+The inventory contains **34 definitions**. The default bulk install includes
+**15 entries**; **19 additional ClipFarm copies** require an explicit current
+checkout. See [the complete 20-skill ClipFarm family](skills/CLIPFARM.md) and
 [its runtime setup](docs/CLIPFARM-SKILLS.md). Verona is an additional separate
 skill copy; its application and models are not bundled.
 
 **[Documentation](docs/README.md)** · **[Source inventory](source-inventory.json)**
 
-Read the [development and documentation manual](skills/development-documentation-manual/MANUAL.md)
-for the portfolio's TODO, journal, book, visual/media, report and publishing
-techniques, with source limits, project-specific exceptions and reusable templates.
+## Project workflow
+
+The [development and documentation manual v2.0](skills/development-documentation-manual/MANUAL.md)
+requires **both** [technical-book-authoring](skills/technical-book-authoring/README.md)
+and [development-journal](skills/development-journal/README.md) for every
+development project. The book explains the system through chapters, diagrams,
+worked examples and quizzes with explained answers. The separate newest-first
+story journal records the real requests, setbacks, decisions and changing
+capabilities, with a clickable PDF timeline.
+
+Load both at project entry or resumption, maintain their canonical sources at
+meaningful checkpoints, and review new editions at documentation milestones
+and handoff. Report missing or stale outputs explicitly; a README, TODO ledger
+or private context file is not a substitute. Existing sessions must load the
+updated instructions; installing a skill does not migrate other projects.
+
+Use [repository-retirement](skills/repository-retirement/README.md) before
+deleting a checkout: review what belongs in public Git, preserve required
+private originals separately, and prove independent recovery before cleanup.
+Public-safe handoff derivatives do not preserve removed private knowledge;
+decryption secrets belong outside public Git.
 
 ## Install on another Windows machine
 
@@ -73,8 +94,10 @@ python .\scripts\install_skill_library.py --clipfarm-root "D:\Work\ClipFarm"
 
 See **[portability and private restoration](docs/PORTABILITY.md)** for setup,
 authentication boundaries and preserving identity/history. Private state,
-recordings and internal zmem stay in a separate Git-ignored migration archive.
-A clone alone does not restore accounts or private conversations.
+recordings and internal zmem require a separate, appropriately protected backup;
+they are not bundled in this repository. A clone alone does not restore
+accounts or private conversations, and these instructions do not establish
+that a previously created migration archive still exists.
 
 Try the [fictional offline Context Mesh demo](examples/context-mesh/context-mesh.html)
 for graph animation, Battleground, MeshBoard, avatars and threads.

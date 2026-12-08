@@ -14,18 +14,58 @@
     },
     {
       "path": "README.md",
-      "bytes": 5652,
-      "sha256": "53ce9dd4bd8be7a4eb2d018c77e2cf7e491e2dae705b86e413013fa83a964aac"
+      "bytes": 7368,
+      "sha256": "5a642e713d871856f009c5bdc1e0996494ea16d487f787753495d07304c568dd"
+    },
+    {
+      "path": "TODO\\00_INDEX.todo",
+      "bytes": 1129,
+      "sha256": "b0cba7cdfc78e121c49fcc4c1109ef505bafb6c4b7db9b69656e179d3693ca72"
+    },
+    {
+      "path": "TODO\\01_DEVELOPMENT_JOURNAL.todo",
+      "bytes": 2955,
+      "sha256": "8c6aca1b3e622ff426fa834fd76834df245e1ca95290fe0b3b45b6c963a6c39b"
+    },
+    {
+      "path": "TODO\\02_DEVELOPMENT_LEDGER.todo",
+      "bytes": 8692,
+      "sha256": "7eacf56ea8ff41cbf27a9e330bf57d68e2c7e2a2a87a7419bd94d02cb984d638"
+    },
+    {
+      "path": "TODO\\03_TECHNICAL_BOOK_AUTHORING.todo",
+      "bytes": 3368,
+      "sha256": "dd25292bf6fa75706ddc1863ac81924ebf1c67f6f6f96f816423e8e93abeca64"
+    },
+    {
+      "path": "TODO\\04_REPOSITORY_RETIREMENT.todo",
+      "bytes": 3094,
+      "sha256": "ba74064fae96bbe8237a601c4372047921f14c4b78ea78513476681bb62656bd"
+    },
+    {
+      "path": "TODO\\05_REQUIRED_PROJECT_DOCUMENTATION.todo",
+      "bytes": 2657,
+      "sha256": "a17e6cc637fbe5483b072d61c00b43ab6c0f71bb3adeef6344738f4a802d5142"
+    },
+    {
+      "path": "TODO\\06_PUBLIC_LIBRARY_PUBLICATION.todo",
+      "bytes": 1688,
+      "sha256": "dc377273478b1289fc80eadd502acba70d3ccbf0a14ce29fd830c0889a53fd33"
+    },
+    {
+      "path": "TODO\\GITHUB-TRACKING.json",
+      "bytes": 3082,
+      "sha256": "b9036666b2723fcb83df876f4a17dc2514d3f9dc74a1af4f57be30bbb0a71a1a"
     },
     {
       "path": "docs\\CATALOGUE.md",
-      "bytes": 10016,
-      "sha256": "fa619966cc89920b159a47a85208dda6355dcc29bed7946156e90fd1312a20f4"
+      "bytes": 12197,
+      "sha256": "8597343886016493b151256ad5a516277bd9c1bb954175bf9fed6c855080e798"
     },
     {
       "path": "docs\\CLIPFARM-SKILLS.md",
-      "bytes": 5045,
-      "sha256": "3a632b6c8bc14f9bdd1616317a50f14926bf34651eb41348edd14b4b07a2b9e3"
+      "bytes": 5059,
+      "sha256": "72931305777860d6b4c58481439117a166f0cb10a02f1029f42c6e2225dbda80"
     },
     {
       "path": "docs\\CONTEXT-MESH-DISCOVERY.md",
@@ -39,8 +79,8 @@
     },
     {
       "path": "docs\\GLOSSARY.md",
-      "bytes": 3371,
-      "sha256": "1c04346e65e68ec1aa90fb13531edc6c470d53d5ac3eb46adcd8ae39079880d4"
+      "bytes": 4322,
+      "sha256": "34ba9fcb0cd3376e7725550f446686eabf6de76a9f0f4838c0b5634588aa7a4d"
     },
     {
       "path": "docs\\MAINTENANCE-PLAYBOOK.md",
@@ -49,23 +89,23 @@
     },
     {
       "path": "docs\\PORTABILITY.md",
-      "bytes": 15223,
-      "sha256": "1263aca60ffbdcb0019c828a0a865934f2371a32295b400189968f2254cb28bc"
+      "bytes": 16688,
+      "sha256": "3b02ead57508e7a580fde224fe685bb038c834c67ed4d29b4970508b1c745f4c"
     },
     {
       "path": "docs\\PROVENANCE.md",
-      "bytes": 7823,
-      "sha256": "d6c31727c4b988516993ace2cb577ca0d7adaddad31d1de2a4222641a01606af"
+      "bytes": 8933,
+      "sha256": "d55fdd81af17af954eaee9ca969b4c63efbfb4d3f09e22c6b91f709e8d83f3cf"
     },
     {
       "path": "docs\\README.md",
-      "bytes": 1714,
-      "sha256": "beef0501d7087b52246e91a002913a42f724750e282c42d2ed204ecb82c87469"
+      "bytes": 2282,
+      "sha256": "ddd5b966af47feea4968c8fc319b486a7be5eee10a0cee2e0c9b67edcced2085"
     },
     {
       "path": "docs\\SKILL-RELATIONSHIPS.md",
-      "bytes": 7347,
-      "sha256": "b6aa24146c3b70961102e263defa5ac09abf6f3644fe8d4ff4edc14a6262a849"
+      "bytes": 9568,
+      "sha256": "313ec755dceb390d7489d4f2bf90302770bb8e58660dc214524fd21f1ef45522"
     },
     {
       "path": "docs\\assets\\skill-library-hero.svg",
@@ -74,8 +114,8 @@
     },
     {
       "path": "docs\\catalogue.json",
-      "bytes": 15936,
-      "sha256": "6f94dd4d06399b507d48a0f36b51df36be964f99f7826548075d46f04be682cf"
+      "bytes": 18528,
+      "sha256": "84811ae494265ec4a9b6e6b5d99998918395b21a71185b62666a8ff580fd5bcd"
     },
     {
       "path": "docs\\clipfarm-source-manifest.json",
@@ -1094,8 +1134,8 @@
     },
     {
       "path": "skills\\context-mesh\\docs\\ARCHITECTURE.md",
-      "bytes": 15276,
-      "sha256": "dfa657dc0d17d32a3a3e7bff2b2f01356b6a15d4ea1507f39bef94600c47ca07"
+      "bytes": 16099,
+      "sha256": "f289aa0a405caed8047ca20bd7ed67b0bcb0970dec8dcf8ba173c2ac7652f102"
     },
     {
       "path": "skills\\context-mesh\\docs\\AVATAR-ALGORITHM.md",
@@ -1114,13 +1154,13 @@
     },
     {
       "path": "skills\\context-mesh\\docs\\OPERATIONS-AND-TESTING.md",
-      "bytes": 43141,
-      "sha256": "52f883dc51f59bf61c87f063bd5233fd0bbc059f5bf1e82ebc2a49b2dcf2753d"
+      "bytes": 44571,
+      "sha256": "289b75d66af491842cc2e9ea02dd8ed0b2aa1c7c5d0224a7c1257db3f0e870a4"
     },
     {
       "path": "skills\\context-mesh\\docs\\REFERENCE.md",
-      "bytes": 7139,
-      "sha256": "758400b640a315b6582418681e1192ceb8b033244a05e43ec5c6bc14beb99a25"
+      "bytes": 7976,
+      "sha256": "a3592f0927ceb1a500cd6baec2e62028303c7a0f2a56c7564362d0991260caf8"
     },
     {
       "path": "skills\\context-mesh\\docs\\REMOTE-MEDIA.md",
@@ -1179,8 +1219,8 @@
     },
     {
       "path": "skills\\context-mesh\\implementation\\README.md",
-      "bytes": 42531,
-      "sha256": "88f330c07b88dd715d562ba42bfc204f250157be631200e3d34c73afc652ab6e"
+      "bytes": 43884,
+      "sha256": "d0a7661abde85d6e368541ea549b84fc91f1a20d59946f4867e4a66eb84102a7"
     },
     {
       "path": "skills\\context-mesh\\implementation\\assets\\avatar-studies.js",
@@ -1194,13 +1234,13 @@
     },
     {
       "path": "skills\\context-mesh\\implementation\\assets\\dashboard.js",
-      "bytes": 136700,
-      "sha256": "a93304de7f8db550b7af54dc4f2acde4f1e400e8cc52eb04c4c12278c1f7fe32"
+      "bytes": 141173,
+      "sha256": "7e9e9b6507dd8f7e765a89542db44a13da3112aa98ddb7450f8bf4bbd945820c"
     },
     {
       "path": "skills\\context-mesh\\implementation\\config.example.json",
-      "bytes": 336,
-      "sha256": "c903c6c84525e49beec3003e05a832ed07c505519564c7c9127189b0d96c0636"
+      "bytes": 366,
+      "sha256": "f0612edfbf971e075787f3317906ecdac9c4f42e67cf4857fedbdd1549c857b7"
     },
     {
       "path": "skills\\context-mesh\\implementation\\experiment2.example.json",
@@ -1224,8 +1264,8 @@
     },
     {
       "path": "skills\\context-mesh\\implementation\\scripts\\build_context_mesh.py",
-      "bytes": 84956,
-      "sha256": "50d7f62ddbc54fed753d1779dc002fb5c78b3c6060ea58ebde22ec1c494833ef"
+      "bytes": 86129,
+      "sha256": "00eaee79ecff01d07a83bc5e825981ff4d0250d19d4c8eaf79338404458d49f4"
     },
     {
       "path": "skills\\context-mesh\\implementation\\scripts\\social_checkin.py",
@@ -1278,6 +1318,11 @@
       "sha256": "75fedb00ceb99ea55a821921a2588f4c1f79b37a215c5482b2df4c7980b552aa"
     },
     {
+      "path": "skills\\context-mesh\\implementation\\tests\\graph_layout_smoke.mjs",
+      "bytes": 9843,
+      "sha256": "4b1e7627a584788cd0602606ef7c59dba90b67f409bec773ba07e268f5faf8c8"
+    },
+    {
       "path": "skills\\context-mesh\\implementation\\tests\\media_smoke.mjs",
       "bytes": 24177,
       "sha256": "62712dfb574d13c4c327ab974de6a785f3272e14e94711438b2a294d15d22953"
@@ -1299,8 +1344,8 @@
     },
     {
       "path": "skills\\context-mesh\\implementation\\tests\\test_build_context_mesh.py",
-      "bytes": 65338,
-      "sha256": "e25d966918d3f03536df8d2d6e009b7b2a9157f21c0e6b372835fdf37d37d9a8"
+      "bytes": 68878,
+      "sha256": "c0e7c968d76f70542fe72ade8c94e04181b42ef62755f56b91516148ce3f5b11"
     },
     {
       "path": "skills\\context-mesh\\implementation\\tests\\test_social_checkin.py",
@@ -1399,33 +1444,33 @@
     },
     {
       "path": "skills\\development-documentation-manual\\MANUAL.md",
-      "bytes": 64300,
-      "sha256": "fc6454c287fb1ca0ab62818823559dbe59bc7db510d4ffcab1c81181d5113f93"
+      "bytes": 69190,
+      "sha256": "2dd40821e61b71b715e55a78ebf680146693bf0806cd2bdae7a4d77f73b97ff0"
     },
     {
       "path": "skills\\development-documentation-manual\\README.md",
-      "bytes": 3585,
-      "sha256": "5853b334e2ba28d08e5161217034090f92d7f35ef1cedeb3787606ea19d05795"
+      "bytes": 4072,
+      "sha256": "5927df15e8304e8949232fd6f6423b7a6cf5c28c6e2009e2c8831fffde8dff87"
     },
     {
       "path": "skills\\development-documentation-manual\\SKILL.md",
-      "bytes": 8517,
-      "sha256": "6b0ad73e936893c618af2cdfa907fc59a7d7dd0e46b9f8cb3a23e603c58f8aef"
+      "bytes": 9868,
+      "sha256": "8f779870c933a688c295d960e7daae6cb4283cb823312170e1a3fe62db7b847f"
     },
     {
       "path": "skills\\development-documentation-manual\\docs\\ARCHITECTURE.md",
-      "bytes": 4270,
-      "sha256": "ae275f6ee5bac6c1752d09d4405f8cf01e7cb1886e2b6c071c6323ebb9509e99"
+      "bytes": 4944,
+      "sha256": "2202662d2c7133ac5dc483864d51ca9847dffd33a2ce10501ae7746b0e0875cd"
     },
     {
       "path": "skills\\development-documentation-manual\\docs\\EVOLUTION.md",
-      "bytes": 6228,
-      "sha256": "4915e85bd608624988dcc4096ffeb803598b8f389c91121947b843af48252f7d"
+      "bytes": 6708,
+      "sha256": "af57100d7ec1f13fa74b0a0a51f5afe941695b6dfbf64c8593cf08c51827407d"
     },
     {
       "path": "skills\\development-documentation-manual\\docs\\EXAMPLES.md",
-      "bytes": 15784,
-      "sha256": "d264e1291a2393db8b2bb848bb2d2f1a33be27b240ce85679f27f1930df65a79"
+      "bytes": 17182,
+      "sha256": "2a03b7644b29e44c13a692b110cebe4fe7f685b4b63ab067042fa5fa8e0542d7"
     },
     {
       "path": "skills\\development-documentation-manual\\docs\\GITHUB-TRACKING.md",
@@ -1434,23 +1479,23 @@
     },
     {
       "path": "skills\\development-documentation-manual\\docs\\OPERATIONS-AND-TESTING.md",
-      "bytes": 7697,
-      "sha256": "612f5f91bd8b0e94e06c31211c5292e441fbb66e675f0eba369f1dc64d4389b7"
+      "bytes": 8637,
+      "sha256": "bf137f22237fb7eca9078c117049052368d7daca4e8875ea9800b7b0c89de323"
     },
     {
       "path": "skills\\development-documentation-manual\\docs\\REFERENCE.md",
-      "bytes": 7814,
-      "sha256": "91ddda1fede8dd6d6e6d318eee9a1ea05fe5448760d73f541425ee61e72354c1"
+      "bytes": 8519,
+      "sha256": "ca61296a6f2e658cbdb552ee7f8afc29cbd01486391883668aa87f6bf2d64326"
     },
     {
       "path": "skills\\development-documentation-manual\\docs\\SOURCES.md",
-      "bytes": 13477,
-      "sha256": "aad98fb16747f02438221c4ad9c7be1377051e8fbfb0e3cf62f38512b6896d06"
+      "bytes": 14367,
+      "sha256": "d12d3731bf19f124f0170742526d6d0736e25923832b5ad059fc9b5aeaca8311"
     },
     {
       "path": "skills\\development-documentation-manual\\docs\\WORKFLOW.md",
-      "bytes": 7954,
-      "sha256": "0195fca05f9c9d7b53d8771e7ef54cffa067b5a2f8ad40332c80e4017a5fd077"
+      "bytes": 9139,
+      "sha256": "5a4d351eefdbb27bd9428ce72532e62b58dbeafb46157865c46326b636b3e91c"
     },
     {
       "path": "skills\\development-documentation-manual\\scripts\\with_github_token.py",
@@ -1464,8 +1509,8 @@
     },
     {
       "path": "skills\\development-documentation-manual\\templates\\02_WORKSTREAM.todo",
-      "bytes": 1400,
-      "sha256": "ed262df600454dbb1cc15e698b7022dfbfd622e24a214b5090fdd389b05dd017"
+      "bytes": 1719,
+      "sha256": "cf8335df58fd6b6bc46611452e1dfb01bd6ab3ad2049668208d874cd7b908603"
     },
     {
       "path": "skills\\development-documentation-manual\\templates\\03_DEVELOPMENT_LEDGER.todo",
@@ -1474,8 +1519,8 @@
     },
     {
       "path": "skills\\development-documentation-manual\\templates\\04_DEVELOPMENT_ENTRY.md",
-      "bytes": 868,
-      "sha256": "f3ede3372e0bf06b2a8587e9f98bd7bcc252365082cce7381729d2a53973f49a"
+      "bytes": 1138,
+      "sha256": "ac059fb7be76dc65bc3c5200ab94af405df14c75a3a96f3b55685019fdaf191c"
     },
     {
       "path": "skills\\development-documentation-manual\\templates\\05_DECISION_RECORD.md",
@@ -1504,8 +1549,8 @@
     },
     {
       "path": "skills\\development-documentation-manual\\templates\\10_CHANGE_IMPACT.md",
-      "bytes": 684,
-      "sha256": "031c5afeada4244853887b6f27e1bb32d5f7487bba879297d5bfb05a0665e07d"
+      "bytes": 902,
+      "sha256": "55f5f7146b8b6463f00f2beccd7ce857bcf6ec39d0c69b63dafcce348572592b"
     },
     {
       "path": "skills\\development-documentation-manual\\templates\\11_VISUAL_COVERAGE.md",
@@ -1534,8 +1579,88 @@
     },
     {
       "path": "skills\\development-documentation-manual\\templates\\README.md",
-      "bytes": 2084,
-      "sha256": "b7f9acf58eeae71498fd579eb116cbc0a772c65a287b804209fdf4cf88f7632c"
+      "bytes": 2523,
+      "sha256": "7a58aa78b71b8639312b478c3c87aac44c8b847ba0966090f7c29a21c7171b64"
+    },
+    {
+      "path": "skills\\development-journal\\README.md",
+      "bytes": 2585,
+      "sha256": "2ebe7520195c5294572675405c770051c495574ca55b4c63dc180e45373e12d3"
+    },
+    {
+      "path": "skills\\development-journal\\SKILL.md",
+      "bytes": 7588,
+      "sha256": "fa6b9edd61f265aceafe9639e4ab3551363f27db789f898fc747685c13afe4e5"
+    },
+    {
+      "path": "skills\\development-journal\\assets\\journal-preview.png",
+      "bytes": 200007,
+      "sha256": "4703145658b220a716f368e65dd179bcaa0cf4ac8a29276b342f91cbae61f7ab"
+    },
+    {
+      "path": "skills\\development-journal\\docs\\ARCHITECTURE.md",
+      "bytes": 2576,
+      "sha256": "8602b2cc51ee3b04a17dffeabc36393105211890a8518d62dda83c1b3d47d4b5"
+    },
+    {
+      "path": "skills\\development-journal\\docs\\EXAMPLES.md",
+      "bytes": 2772,
+      "sha256": "f559a49be8911a84796bb2606b7338620c1db907f739e5d255b2b53eed6ac599"
+    },
+    {
+      "path": "skills\\development-journal\\docs\\OPERATIONS-AND-TESTING.md",
+      "bytes": 3881,
+      "sha256": "1706f8239fdc1d7d1533a7ccdc26fe618f67e50ec791e3e63af4ff0ad99add30"
+    },
+    {
+      "path": "skills\\development-journal\\docs\\REFERENCE.md",
+      "bytes": 4919,
+      "sha256": "dbb517866f3312136f80ff0d35e02e53166d0bd82e74f0a4b371400848877ff8"
+    },
+    {
+      "path": "skills\\development-journal\\docs\\RESEARCH.md",
+      "bytes": 4094,
+      "sha256": "b715b42570effe0740e35f54b805484098da28f021b579af25ec4510055d7b14"
+    },
+    {
+      "path": "skills\\development-journal\\docs\\WORKFLOW.md",
+      "bytes": 5492,
+      "sha256": "eabe56e2c48ed07f8b5ca603961790a153578592ffdba1bafd91957fb328e57a"
+    },
+    {
+      "path": "skills\\development-journal\\examples\\manuscript.json",
+      "bytes": 5200,
+      "sha256": "2986fbccf8d086d2473958f550fedde5e5202f11d369f29d5f06c7b8d0b7c69a"
+    },
+    {
+      "path": "skills\\development-journal\\examples\\source-notes.md",
+      "bytes": 1390,
+      "sha256": "9ec1e336ebc0b6db1fe9c0026b1f3c44ba0566de2ac3d2ca0d2658c32b19a3b1"
+    },
+    {
+      "path": "skills\\development-journal\\requirements-qa.txt",
+      "bytes": 38,
+      "sha256": "fc473189a44bdc08f37ca39cd148572dcd9717d592fbe79e7f6ee3407cf90d44"
+    },
+    {
+      "path": "skills\\development-journal\\requirements.txt",
+      "bytes": 18,
+      "sha256": "9862b5fe693902838fbc87b3eedc5741d85f3588b45344d87c3cf205beb03cec"
+    },
+    {
+      "path": "skills\\development-journal\\scripts\\audit_journal.py",
+      "bytes": 6391,
+      "sha256": "9b69dcfe2d9e8de4a78a8ec847f58f315f78589343414aa384c288f70580dc3c"
+    },
+    {
+      "path": "skills\\development-journal\\scripts\\render_journal.py",
+      "bytes": 20051,
+      "sha256": "1f909ac46aa9c444a162bbd7c24dae1d1c5d4d58f51fd35739a3b7a233a82fcd"
+    },
+    {
+      "path": "skills\\development-journal\\tests\\test_journal.py",
+      "bytes": 5740,
+      "sha256": "bdb0e01b71371e6e169fce198ef518128ce81e896bc7bc9f576fb4475f17dacf"
     },
     {
       "path": "skills\\documentation-mesh\\README.md",
@@ -1833,6 +1958,81 @@
       "sha256": "fff575c98e0484ca62a437c3b2597e08676816d1dd90d084bcc12599a0801c49"
     },
     {
+      "path": "skills\\repository-retirement\\README.md",
+      "bytes": 3413,
+      "sha256": "6bb99748845fa4f24dd17b4eb5e88e39818f37828389b46cbd039e7cac3b6d7e"
+    },
+    {
+      "path": "skills\\repository-retirement\\SKILL.md",
+      "bytes": 8099,
+      "sha256": "5410ec3c439a945dd76ca096d5fdc9c2355806c21abfd82a0fd655b6734db231"
+    },
+    {
+      "path": "skills\\repository-retirement\\docs\\ARCHITECTURE.md",
+      "bytes": 3015,
+      "sha256": "34341f94e48bfac879a757409278e7e880d3943c8a581af07357ffb7a0ff5e2e"
+    },
+    {
+      "path": "skills\\repository-retirement\\docs\\EXAMPLES.md",
+      "bytes": 3370,
+      "sha256": "b3fd15412c56c910f449c2391c07f2af5dcc383ec7bd9e01c37d2f2be59dd717"
+    },
+    {
+      "path": "skills\\repository-retirement\\docs\\OPERATIONS-AND-TESTING.md",
+      "bytes": 3968,
+      "sha256": "fcca710ef3e26f075da9ca074ff0406e6a26e319b6d618fad0775d6d18789910"
+    },
+    {
+      "path": "skills\\repository-retirement\\docs\\REFERENCE.md",
+      "bytes": 4524,
+      "sha256": "0b19ede3824f1c60f00bf09203ca562be09617c57ea24b9ae97b986259c5961e"
+    },
+    {
+      "path": "skills\\repository-retirement\\docs\\RESEARCH.md",
+      "bytes": 3887,
+      "sha256": "5f0631903c5c4e05039ebb46b97733ad0f3c88cb498d31ff4a5496885af3bc03"
+    },
+    {
+      "path": "skills\\repository-retirement\\docs\\SECURITY.md",
+      "bytes": 4504,
+      "sha256": "ce62acf2734eab264939256733910609579c256316cc2d39ce35ce9ca3910255"
+    },
+    {
+      "path": "skills\\repository-retirement\\docs\\WORKFLOW.md",
+      "bytes": 8712,
+      "sha256": "054ab05aced61a5f9653f304163d08514bf6e20d4b437fdce77a135cc91250d3"
+    },
+    {
+      "path": "skills\\repository-retirement\\scripts\\inventory.py",
+      "bytes": 4383,
+      "sha256": "a63850aa39c7d6ddd8f3a2f517727bb42857e255546ee4893cc20e7f4b3a0298"
+    },
+    {
+      "path": "skills\\repository-retirement\\templates\\RESTORE-DRILL.md",
+      "bytes": 1696,
+      "sha256": "eccc88ec9a1d3009779a75bf41504a8cf785397944701063e5698411a8ab2323"
+    },
+    {
+      "path": "skills\\repository-retirement\\templates\\RESUME.md",
+      "bytes": 2087,
+      "sha256": "5c7219fbfdb6e03f4c27659f74231ab71a5daca4bc9060ef08b8023ca4ddd0d2"
+    },
+    {
+      "path": "skills\\repository-retirement\\templates\\RETIREMENT-REPORT.md",
+      "bytes": 1508,
+      "sha256": "6ad64d11d863990581ed67a42ac03d63c3c2b1e4d4331472501d75779e98889f"
+    },
+    {
+      "path": "skills\\repository-retirement\\templates\\preservation-ledger.example.json",
+      "bytes": 1366,
+      "sha256": "8320156cf6c8a0bf08271063bb47ecec903a34a4e0c64b9d1972fa22595edece"
+    },
+    {
+      "path": "skills\\repository-retirement\\tests\\test_inventory.py",
+      "bytes": 4434,
+      "sha256": "c224daa0e3a7d1c923074ded6b34f0774f8560885c15eb662186b42f9ab39487"
+    },
+    {
       "path": "skills\\speak\\README.md",
       "bytes": 9478,
       "sha256": "9e934fafc8366ed47ad59771bc11bd3bc8f22d9f6b3e227d7de9e31f5098c3cc"
@@ -1918,19 +2118,99 @@
       "sha256": "6a495bbd365e267f816d9a1b81b24cb79e1707f4c2918a5a13ff63af90abe14c"
     },
     {
+      "path": "skills\\technical-book-authoring\\README.md",
+      "bytes": 4900,
+      "sha256": "04ba07835fddc120a27ae9d8bac1d8d4bde9bd61c1d72704cac338593b623e1a"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\SKILL.md",
+      "bytes": 12168,
+      "sha256": "08ea408f09913613e5b2e6ac38d0f89cbc450c0f34ccd0e35d54af57872262c9"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\docs\\ARCHITECTURE.md",
+      "bytes": 3820,
+      "sha256": "4cd6e1705c4dad3bdd9bbbc165cc42db214322735dcfad691b830701764d4718"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\docs\\EXAMPLES.md",
+      "bytes": 3175,
+      "sha256": "eb5bf7cce975461ce6b2b50024b1e82e5ad4ca2514339313134f0a6bd5f23413"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\docs\\OPERATIONS-AND-TESTING.md",
+      "bytes": 3869,
+      "sha256": "945b0f35084ceec224939754c7e8ad500d175a23ca874cf64c26a76c8cacbb8e"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\docs\\PRODUCTION.md",
+      "bytes": 6186,
+      "sha256": "7c0a72656a0a14f59ceba5bc587554bf01528ab7ccdaf28efa2552f35ddcc094"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\docs\\REFERENCE.md",
+      "bytes": 7915,
+      "sha256": "6f465e2d06f2b2f324224b96bf09712b2b97e404dad5082b48b56b09b5e24b08"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\docs\\RESEARCH.md",
+      "bytes": 7872,
+      "sha256": "f5e416c72cbd27cf793cf2ee40a1c1719575832f733b7f3a9774688273f04115"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\docs\\WORKFLOW.md",
+      "bytes": 6310,
+      "sha256": "c567c1eaef8c3c2fb770aba7174d90f79dc0c026a13d1a0cb95eb467762865dd"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\examples\\README.md",
+      "bytes": 1986,
+      "sha256": "433c58d6d200ac1583a4c071367e51c3c03a80f70626912070fff94a5fc80034"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\examples\\assets\\ownership.svg",
+      "bytes": 1407,
+      "sha256": "3dc671e4b4ca4a6d8c07ad358d21bc73aad824d32114023339d3dc81b3fcd898"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\examples\\chapters\\01-shared-light\\README.md",
+      "bytes": 7757,
+      "sha256": "ad175d8ec49a0e9771194655b14b266c0efc82f38136f686bc48433c7a03bfed"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\templates\\BOOK-CONTRACT.md",
+      "bytes": 2861,
+      "sha256": "43b31a6a3cc46efa5df674745437266c3d092ad6c7d901c496d55fcab571dede"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\templates\\CHAPTER.md",
+      "bytes": 3127,
+      "sha256": "8e82374000d299396667566c6500b155f588b9f066072d988e292e1b9a438c90"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\templates\\REVIEW.md",
+      "bytes": 2231,
+      "sha256": "9c2a2815061bff540fc09619644868c7b663f51ca2ee7f81076bfbcbe7f25872"
+    },
+    {
+      "path": "skills\\technical-book-authoring\\templates\\edition.example.json",
+      "bytes": 1167,
+      "sha256": "779c00ab6002fa4458c33f42a8d8c3f853a597044e57108d209aeea0cd3a761a"
+    },
+    {
       "path": "skills\\verona\\README.md",
-      "bytes": 1787,
-      "sha256": "969d2e7ac5a1c2474923a0ff29d0ae8798721dfb3b3399f819f6a7f3e0c77393"
+      "bytes": 3760,
+      "sha256": "0009c55de3fa00cc112f0300c1814aef026bdd26caa67210a3a57b8e7d23b360"
     },
     {
       "path": "skills\\verona\\SKILL.md",
-      "bytes": 36096,
-      "sha256": "70050301ec977cc2ed685279b95e76ebd07d6d4c7cd1c4129b68dacd5f78af8c"
+      "bytes": 64485,
+      "sha256": "1db8a05f80c283a4f95a1bc462cc95875b9cc407d45b222b1d4564f78392abdb"
     },
     {
       "path": "source-inventory.json",
-      "bytes": 13339,
-      "sha256": "6ec9c373ca73316fe8c2c02bc874acdb7d1293fe93d716cbfed33477eaa629b6"
+      "bytes": 14194,
+      "sha256": "375796d2b3576c106742995b3142f71e2903aa5a3b7534284274912fbe402957"
     },
     {
       "path": "support-provenance.json",

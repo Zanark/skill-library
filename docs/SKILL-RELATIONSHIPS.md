@@ -23,6 +23,8 @@ flowchart TD
         CAREER[career-forensics]
         DOCS[documentation-mesh]
         MANUAL[development-documentation-manual]
+        JOURNAL[development-journal]
+        BOOK[technical-book-authoring]
     end
 
     subgraph Production
@@ -33,6 +35,7 @@ flowchart TD
 
     subgraph StorageReview
         HEAT[folder-heatmap]
+        RETIRE[repository-retirement]
     end
 
     subgraph Research
@@ -47,8 +50,11 @@ flowchart TD
     User --> SPEAK
     User --> VERONA
     User --> HEAT
+    User --> RETIRE
     User --> DOCS
     User --> MANUAL
+    User --> JOURNAL
+    User --> BOOK
     User --> NSE
 
     OFF -. continuity for registered bases .-> CLIP
@@ -58,6 +64,12 @@ flowchart TD
     DOCS -. documents Markdown collections .-> CAREER
     MANUAL -. authored practices, not runtime ownership .-> DOCS
     MANUAL -. development and evidence patterns .-> CLIP
+    MANUAL -. evidence and edition practices .-> JOURNAL
+    OFF -. explicitly selected journal evidence .-> JOURNAL
+    MANUAL -. broader development and evidence contracts .-> BOOK
+    MESH -. authorized reference discovery .-> BOOK
+    OFF -. reviewed continuity derivative, not raw export .-> RETIRE
+    HEAT -. optional size exploration, not clearance .-> RETIRE
 ```
 
 ## Routing relationships
@@ -88,14 +100,33 @@ two core routers, 16 layout/study/review procedures and two cinematic review
 modes. These share a selected compatible ClipFarm checkout; the 19 additional
 entries are not backed by a silently upgraded bundled application.
 
-The installer keeps the legacy 11-entry default and accepts an explicit
-`--clipfarm-root` for the complete 30-definition inventory. It validates/rebases
+The installer offers a 15-entry default and accepts an explicit
+`--clipfarm-root` for the complete 34-definition inventory. It validates/rebases
 references but does not modify that checkout or grant context-store ownership.
 Full cinematic review and early draft have different evidence gates; their
 common full-song rule does not turn them into two additional video formats.
 See [the complete family index](../skills/CLIPFARM.md).
 
 ### Documentation Mesh distinction
+
+`repository-retirement` owns end-of-project preservation decisions and independent
+restore gates. Its metadata-only helper is not a content classifier or deletion
+executor. It may author public-safe derivatives without changing the live context
+store; Context Offload still owns that store, and Context Mesh does not authorize
+private publication. Folder Heatmap supplies optional size exploration, not
+recovery proof. Independent key custody never becomes an in-repo hidden secret.
+
+`technical-book-authoring` owns chaptered technical explanation and its teaching/
+production contract: diagrams, real algorithm/design decisions, worked retries,
+quizzes and explained answers. It uses the broader manual, target source and
+authorized reference discovery; it supplies no universal renderer or private
+manuscript. Full books need actual reviewed PDF/reader production.
+
+`development-journal` is the story-first diary/PDF producer, not a technical-book
+generator, continuity store or documentation indexer. It may read explicitly
+authorized JOURNAL evidence without owning sibling context stores. Detailed
+capability/evidence checklists remain outside the narrative. Its local output
+is suitable source material for later video scripting, not automatic publication.
 
 `documentation-mesh` and `context-mesh` are separate systems:
 
@@ -116,6 +147,12 @@ books, source atlases, evidence, visual/media artifacts, reports and releases fi
 together. `context-offload` still owns continuity; `context-mesh` owns portfolio
 discovery; `documentation-mesh` owns its runtime; dedicated domain skills retain
 their actual execution procedures. Local contracts override proposed defaults.
+
+The explicit Version 2.0 owner requirement makes technical-book-authoring and
+development-journal mandatory companions for every development project.
+The first owns the teaching book; the second owns its separate causal diary/PDF.
+The manual coordinates checkpoint maintenance, edition review and honest gap
+reporting, not a duplicate renderer or automatic migration of other projects.
 
 New source-backed techniques can enrich the manual through its evolution
 procedure. This does not authorize rewriting sibling stores, copying private

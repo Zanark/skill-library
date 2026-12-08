@@ -333,3 +333,28 @@ authenticates as Zanark does not change a local commit's inherited author email.
 
 **Limit:** this is guidance, not an automatic committer, global identity change
 or permission to push. No new project commit or migration is implied.
+
+## 21. Required pair: a book explains the system; a journal tells its story
+
+**Sources:** PB-01, PB-02. **Authority:** explicit December8 cross-project owner
+requirement, not an inferred pattern.
+
+Every development project follows technical-book-authoring and
+development-journal. A persistence change may alter a book's ownership diagram,
+worked failure/retry and explained answers, while the separate diary tells the
+real request, failed attempt, discovery, decision and capability change.
+Existing chaptered books are maintained, not replaced with a duplicate.
+
+**Transfer:** load both companions on project entry/resumption, record canonical
+paths and edition cutoffs, keep both source artifacts current at meaningful
+checkpoints and review actual new editions at documentation milestones/handoff.
+Record missing artifacts or blocked/stale output explicitly; a raw context
+JOURNAL and a TODO completion log do not satisfy the reader-facing PDF contract.
+
+**Counterexample:** a passing renderer does not prove a readable causal story;
+an engaging story does not explain an algorithm's invariant or supply explained
+quiz answers. Calling both files JOURNAL does not make their audiences equal.
+
+**Limit:** this update changes the manual's contract. It does not generate
+books/PDFs for existing projects, wake sessions, permit private exports or make
+every small edit a complete-edition rebuild.

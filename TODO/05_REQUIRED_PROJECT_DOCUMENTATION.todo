@@ -1,0 +1,24 @@
+<!-- skill-library:workstream:05-required-project-documentation -->
+# 05 - Required project documentation and story journal
+
+Status: Done
+Milestone: Development manual2.0 and verified personal instruction update
+Dependencies: Existing technical-book-authoring and development-journal skills
+Purpose: Apply the owner's explicit requirement that every development project always follows both companion skills.
+GitHub issue: https://github.com/Zanark/skill-library/issues/5
+Tasks:
+- Require both companions at entry/resumption, during development and at project handoff.
+- Reconcile the manual, workflow, routing, examples/sources, templates, catalogue and installed entry.
+- Verify links, exact registered/installed bytes, portability and actual tracking; persist owned continuity.
+Acceptance criteria:
+- Both companions are mandatory, not alternatives; the teaching book, story diary, ledger and private context retain distinct roles.
+- Maintain affected content at meaningful checkpoints; review actual editions at planned documentation milestones/handoff without per-edit full rebuilds.
+- Missing/stale artifacts and render/support blockers stay explicit; existing editions, privacy, ownership and publication gates remain.
+- No bulk project migration, new project PDF, automatic already-open session adoption, code commit/push or private export is claimed.
+Completion evidence:
+- Manual2.0 section1.4 and the installed skill require both companions at project entry/resumption, checkpoints and handoff; workflow/reference/architecture, case21, source receipts PB-01/PB-02, templates and catalogue agree.
+- The 34-definition library validator and final whitespace check pass. Initial LF normalization exposed six existing Markdown hard-break whitespace lines; replaced them with paragraph spacing while preserving metadata separation.
+- Source/inventory/personal SKILL.md exactly match SHA256 8f779870c933a688c295d960e7daae6cb4283cb823312170e1a3fe62db7b847f. All three required personal entries are enabled; existing installer rebases the manual and both companion paths to D:\SkillClone.
+- Actual issue5 and existing Project19 item identities retained in GITHUB-TRACKING.json; final exact-body/completed/Done readback gates delivery.
+- This is a verified instruction/documentation change, not a newly generated target book/journal, executed all-project adoption or automatic reload of existing sessions.
+Completion log: 2026-12-08 - completed mandatory paired-skill policy and personal instruction update; no bulk project migration, code commit/push, private export or target PDF rebuild. Prior unrelated changes remain preserved.

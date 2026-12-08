@@ -1,6 +1,6 @@
 # The Living Development and Documentation Manual
 
-Version 1.5 - 2026-11-10
+Version 2.0 - 2026-12-08
 
 **Purpose:** make the portfolio's accumulated working techniques understandable
 and repeatable by a new agent without pretending that every project uses every
@@ -29,6 +29,11 @@ for a project's local contracts.
 Source IDs such as **TR-01** resolve in [the source register](docs/SOURCES.md).
 The case studies in [Examples](docs/EXAMPLES.md) explain what may and may not be
 transferred. Copyable forms live in [Templates](templates/README.md).
+
+**Required project baseline:** every development project follows both
+`technical-book-authoring` and `development-journal`. This is the owner's explicit
+December 8 requirement, not an inference from portfolio examples. See
+[section 1.4](#14-mandatory-documentation-and-story-journal).
 
 ## 1. Read the evidence before choosing a system
 
@@ -90,6 +95,56 @@ Traversal must be bounded and privacy-aware. Do not recursively ingest caches,
 raw media, dependency trees, private archives or entire chat histories merely
 to increase a file count. Restricted content must not be recovered through a
 different tool or inferred from neighboring files.
+
+### 1.4 Mandatory documentation and story journal
+
+Basis: **PB-01, PB-02**. This explicit cross-project requirement supersedes the
+earlier optional selection of book/journal modes. Other modes remain conditional.
+
+At the start of every development project, and on resuming an existing one,
+load and follow both canonical companion skills:
+
+| Required companion | Owns | Required project artifact |
+|---|---|---|
+| [technical-book-authoring](../technical-book-authoring/SKILL.md) | Source-backed, chaptered, diagram-first teaching documentation; actual algorithms/design decisions, worked examples/retries and integrated quizzes with explained answers | Canonical technical-book sources and navigable reading route; reviewed PDF/offline reader for the full book |
+| [development-journal](../development-journal/SKILL.md) | Evidence-backed causal project story: real requests, failed/abandoned attempts, corrections and evolving capabilities | Separate newest-first diary manuscript and reviewed PDF with clickable date/time timeline |
+
+These are mandatory companions, not alternatives or optional recommendations.
+The manual coordinates development/tracking; the companions own their detailed
+editorial, production and review procedures. Read their instructions and required
+support docs rather than copying a permanently drifting version here. If skill
+discovery is unavailable, use their verified checkout entries; missing support
+is a visible blocker, never silent omission.
+
+1. Locate and reuse the project's existing book and journal. Record canonical
+   paths, privacy/source allowlists, existing edition identities and review state
+   in its documentation contract or workstream. Preserve the existing layout and
+   frozen editions; do not start a competing book.
+2. Where either artifact is missing, record the gap and establish its authoring/
+   production work in the active project. Start from available evidence and a
+   bounded substantial slice, not empty chapter scaffolding or invented history.
+   Do not treat a README, TODO ledger or private `.agent-context\JOURNAL.md` as
+   the completed technical book or reader-facing story journal.
+3. During development, trace relevant changes into chapters, diagrams, examples,
+   quizzes/answers and guides. Add actual requests, attempts, failures, decisions
+   and capability changes to the separate narrative at meaningful checkpoints.
+   The book explains how/why the current system works; the journal tells how it
+   got there. Neither replaces owned private continuity.
+4. Plan edition production at meaningful documentation milestones and project
+   handoff. Follow both skills' native-output/editorial/visual/navigation gates,
+   preserve previous editions and report exact source cutoffs. Do not rebuild
+   whole PDFs after every edit or claim an old PDF covers newer source changes.
+5. At handoff, state both artifacts' paths and actual source/edition/review state.
+   Expose pending refreshes or missing production prerequisites with the next
+   bounded action. An explicitly source-only slice may be complete as that slice;
+   it is not completion of an outstanding full-book or journal-PDF deliverable.
+
+Scale the explanations to the real project, not a page or chapter quota. Reuse
+an existing supported renderer; do not install tools, access private sources,
+publish, migrate sibling projects or bypass review merely to satisfy the rule.
+A standalone answer/audit does not create a development project. Updating this
+manual establishes policy; it does not retroactively produce artifacts or make
+already-open sessions load the new instructions.
 
 ## 2. The artifact architecture
 
@@ -321,6 +376,10 @@ verified deployed bytes.
 
 ### 4.4 Update documentation as part of implementation
 
+Apply both mandatory companions from section 1.4 at every meaningful checkpoint.
+The impact map selects affected material within that baseline; it does not make
+the book or journal optional.
+
 Use a change-impact table:
 
 | Change | Typical documentation impact |
@@ -479,6 +538,11 @@ the switch; do not claim a recovery path was exercised unless it was.
 
 Basis: **ET-03, TR-02, CF-02, KC-04**.
 
+The required reader-facing diary follows
+[development-journal](../development-journal/SKILL.md): newest-first connected
+story, actual event precision, source coverage and a reviewed timeline-linked
+PDF. The logs below provide evidence and traceability, not substitutes for it.
+
 ### 5.1 Four different logs
 
 | Layer | Audience | Appropriate content |
@@ -530,6 +594,11 @@ Do not export a private journal into a book or release by default.
 ## 6. Living engineering documentation
 
 Basis: **SC-02, PF-02, KC-01, PF-03**.
+
+Every development project's teaching documentation follows
+[technical-book-authoring](../technical-book-authoring/SKILL.md). Maintain its
+chapter/diagram/example/quiz/answer chain as the implementation changes; use
+sections 6-9 as supporting guidance, not a competing production contract.
 
 ### 6.1 Reader questions, not file lists
 
@@ -1207,6 +1276,10 @@ For concurrent-use applications, include the stable and candidate paths/URLs,
 actual build identity, process ownership, data boundary, remaining isolation
 limits and coordinated switch/recovery plan from section 4.6. A ready candidate
 is not an updated user instance; updating this manual does not migrate any app.
+
+For development-project handoffs, include both the technical-book and story-
+journal entry/output paths, actual cutoffs/review state and any outstanding
+edition work under section 1.4. Missing or stale output stays explicit.
 
 ## 15. Growing the manual without inventing consensus
 

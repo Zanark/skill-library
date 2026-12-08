@@ -20,8 +20,9 @@ Repository history, plugin metadata, junction targets, and local source files we
 ## Inclusion decision
 
 The original nine archived skills are tied to personal or directly authored
-project workstreams. Two repository-authored additions bring the bulk
-installation inventory to eleven:
+project workstreams. The table retains those original decisions and directly
+authored additions; current installation totals are maintained in the root
+README and source inventory rather than inferred from this historical table.
 
 | Skill | Canonical source at inventory time | Basis |
 |---|---|---|
@@ -30,8 +31,11 @@ installation inventory to eleven:
 | `clipfarm-leetcode` | `C:\Users\mishrad\.copilot\skills\clipfarm-leetcode\SKILL.md` | Personal ClipFarm editorial workflow |
 | `context-mesh` | `C:\Users\mishrad\.copilot\skills\context-mesh\SKILL.md` | Personal cross-session context system |
 | `context-offload` | `C:\Users\mishrad\.copilot\skills\context-offload\SKILL.md` | Personal context and persona continuity protocol |
+| `repository-retirement` | `skills\repository-retirement\SKILL.md` in this repository | December8 commissioned recovery-first retirement procedure, original metadata-only helper, detailed docs and templates; no private exports, invented crypto or same-repo hidden-key scheme |
 | `dayplan` | `C:\devdesk\tools\copilot\skills\dayplan\SKILL.md` | Personal combined workday planner |
 | `development-documentation-manual` | `skills\development-documentation-manual\SKILL.md` in this repository | Newly authored living manual, requested explicitly; source-scoped synthesis rather than an external skill snapshot |
+| `development-journal` | `skills\development-journal\SKILL.md` in this repository | December8 commissioned story-first diary PDF workflow, original renderer/auditor and independently fictional example; researched references are attributed, private project journals are not bundled |
+| `technical-book-authoring` | `skills\technical-book-authoring\SKILL.md` in this repository | December8 commissioned original documentation/bookmaking procedure researched from actual BowserBOY/BookMaker references and official learning guidance; templates/fictional specimen, no copied private manuscripts or publisher artwork |
 | `documentation-mesh` | `C:\devdesk\Copilot\CopilotSessions\documentation-mesh-plugin\skills\documentation-mesh\SKILL.md` | Plugin metadata identifies Debashish Mishra as author |
 | `folder-heatmap` | `skills\folder-heatmap\SKILL.md` in this repository | Repository-owned metadata-only scanner, offline report renderer and supporting documentation |
 | `nse-advisor` | `C:\Users\mishrad\.copilot\skills\nse-advisor\SKILL.md` | Personal paper-trading research workflow |
@@ -106,8 +110,9 @@ Nineteen definitions are new around the existing editorial core. They use the
 substantive-runbook documentation profile and require an explicitly selected
 current ClipFarm checkout, instead of silently publishing additional private
 application code or claiming compatibility with the older bundled runtime.
-The inventory now has 30 definitions; default bulk remains 11, and Verona
-remains an additional separate copy.
+At that refresh the inventory had30 definitions and11default entries. Later
+authored additions bring current totals to34definitions and15default entries;
+Verona remains an additional separate copy.
 
 The original earlier ClipFarm snapshot is retained in the core skill's history
 folder. Its old explanatory edition is labelled historical; current operator

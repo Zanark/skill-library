@@ -83,6 +83,13 @@ implementation, output or historical claim was independently revalidated.
 |---|---|---|
 | CM-01 | Owner's explicit 2026-11-10 request for more frequent but substantial, non-spam commits across projects, always through Zanark using the already provisioned credential; reviewed manual 4.5, workflow and existing nonprinting credential runner | User-directed cross-project workflow requirement. Local author/committer attribution, API login and Git transport are distinct; documentation changes do not authorize unrelated commits, pushes or global authentication changes. No token, email or private source retained. |
 
+## Required-companion enrichment receipts
+
+| ID | Source and reviewed scope | Authority and limits |
+|---|---|---|
+| PB-01 | Owner's explicit 2026-12-08 direction: every project should always follow the documentation skill and journal skill; mapped to the two just-commissioned canonical library skills | Explicit cross-project requirement, superseding optional book/journal selection. Not evidence of adoption by existing sessions, target artifact production or permission to modify sibling projects. |
+| PB-02 | Skill Library `skills\technical-book-authoring\SKILL.md` and `skills\development-journal\SKILL.md`, full entries read 2026-12-08 | Companion roles, source/privacy/edition boundaries, incremental maintenance, story format and actual native/visual completion gates. Refer to their current supporting procedures when executing; no project book/PDF rebuilt by this enrichment. |
+
 ## Original portfolio coverage accounting
 
 The mesh had **33 entries**, not 33 independent products. The bounded structural

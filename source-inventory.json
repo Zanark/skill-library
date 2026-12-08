@@ -231,7 +231,13 @@
     "name": "development-documentation-manual",
     "source": "C:\\devdesk\\homedesk\\skill-library\\skills\\development-documentation-manual\\SKILL.md",
     "destination": "skills\\development-documentation-manual\\SKILL.md",
-    "sha256": "6b0ad73e936893c618af2cdfa907fc59a7d7dd0e46b9f8cb3a23e603c58f8aef"
+    "sha256": "8f779870c933a688c295d960e7daae6cb4283cb823312170e1a3fe62db7b847f"
+  },
+  {
+    "name": "development-journal",
+    "source": "C:\\devdesk\\homedesk\\skill-library\\skills\\development-journal\\SKILL.md",
+    "destination": "skills\\development-journal\\SKILL.md",
+    "sha256": "fa6b9edd61f265aceafe9639e4ab3551363f27db789f898fc747685c13afe4e5"
   },
   {
     "name": "documentation-mesh",
@@ -252,6 +258,12 @@
     "sha256": "8920d28aa1e2ebae2a93f3f9f354ded2b68e448b8db029fe8835ef1783a8af95"
   },
   {
+    "name": "repository-retirement",
+    "source": "C:\\devdesk\\homedesk\\skill-library\\skills\\repository-retirement\\SKILL.md",
+    "destination": "skills\\repository-retirement\\SKILL.md",
+    "sha256": "5410ec3c439a945dd76ca096d5fdc9c2355806c21abfd82a0fd655b6734db231"
+  },
+  {
     "name": "speak",
     "source": "C:\\devdesk\\tools\\copilot-speak\\skills\\speak\\SKILL.md",
     "destination": "skills\\speak\\SKILL.md",
@@ -265,5 +277,11 @@
     "sourceRepository": "Zanark/StonksSniper",
     "documentationProfile": "runbook",
     "sourceCommit": "552b03548907cf541d83a6f96037e05b20b38878"
+  },
+  {
+    "name": "technical-book-authoring",
+    "source": "C:\\devdesk\\homedesk\\skill-library\\skills\\technical-book-authoring\\SKILL.md",
+    "destination": "skills\\technical-book-authoring\\SKILL.md",
+    "sha256": "08ea408f09913613e5b2e6ac38d0f89cbc450c0f34ccd0e35d54af57872262c9"
   }
 ]

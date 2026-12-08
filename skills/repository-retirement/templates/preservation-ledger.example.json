@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "audience": "private audit template; not an enforced schema or ready-to-delete receipt",
+  "repository": "TODO resolved private location",
+  "inventoryReceipt": "TODO private out-of-tree report",
+  "externalAndGitOnlyReview": "pending",
+  "rows": [
+    {
+      "id": "context-source",
+      "paths": [".agent-context\\STATE.md"],
+      "role": "live continuity original",
+      "sensitivity": "unreviewed",
+      "irreplaceable": true,
+      "originalRequired": true,
+      "disposition": "blocked",
+      "reason": "Public derivative alone cannot preserve removed knowledge.",
+      "observationIdentity": null,
+      "destination": null,
+      "publicationAuthority": null,
+      "restoreEvidence": null,
+      "blockers": ["Semantic review and permitted independent original recovery pending."]
+    },
+    {
+      "id": "compiled-output",
+      "paths": ["build\\app.bin"],
+      "role": "candidate generated file; name alone proves nothing",
+      "sensitivity": "unreviewed",
+      "irreplaceable": null,
+      "originalRequired": null,
+      "disposition": "blocked",
+      "reason": "Review inputs, rights, tool availability and cold rebuild first.",
+      "rebuildRecipe": null,
+      "restoreEvidence": null,
+      "blockers": ["Not yet qualified rebuildable."]
+    }
+  ],
+  "readiness": "blocked",
+  "deletionAuthorized": false
+}

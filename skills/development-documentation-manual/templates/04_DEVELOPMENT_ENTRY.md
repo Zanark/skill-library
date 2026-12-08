@@ -1,7 +1,14 @@
 # <date> - <specific development event>
 
-Workstream: `<stable ID>`  
-Observed session interval: `<only if actually recorded>`  
+Authoring/evidence form only. Every development project also follows
+development-journal: weave the supported events into connected newest-first
+story prose and produce/review its timeline-linked PDF at the project milestone.
+Do not print these checklist headings repeatedly as the finished diary.
+
+Workstream: `<stable ID>`
+
+Observed session interval: `<only if actually recorded>`
+
 Audience/privacy: `<public-safe or authorized private location>`
 
 ## Action and immediate effect

@@ -1,0 +1,21 @@
+# Publish the skill library and updated README
+
+Status: In Progress
+Milestone: Reviewed public library changes available on origin/main
+Dependencies: Completed workstreams01/03/04/05 and existing graph/Verona changes
+Purpose: Fulfill the explicit request to update the README and push the pending skill-library changes, without publishing private local state.
+Tracking identity: skill-library:workstream:06-public-library-publication
+Issue: https://github.com/Zanark/skill-library/issues/6
+Tasks:
+- Reconcile the root showcase with the34-definition/15-default inventory and mandatory paired project workflow.
+- Review the intended public file scope, run relevant existing validation and preserve ignored private state.
+- Commit coherent reviewed groups with verified Zanark identity and required provenance trailers.
+- Push without force through the approved scoped credential path; independently read back the exact remote main commit.
+- Publish final release/tracking evidence and align the actual issue and existing Project item with completion.
+Acceptance criteria:
+- README introduces the story journal, technical book and recovery workflow without implying private backups or automatic session adoption.
+- Intended files, metadata and public payload agree; no credentials, private context, generated private reports or local environments are staged.
+- Exact committed source, required commit identity/trailers and remote main are verified.
+- Final local workstream body, actual completed issue and actual Project Done agree.
+Completion evidence: Pending.
+Completion log: 2026-12-08 - explicit README/commit/push authority received; publication not yet claimed.

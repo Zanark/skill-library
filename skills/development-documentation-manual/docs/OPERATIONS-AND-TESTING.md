@@ -14,6 +14,7 @@ anchor validity, editorial completeness or privacy clearance.
 | Gate | Check |
 |---|---|
 | Scope | Requested artifact and permitted edits are explicit |
+| Project baseline | Both companion skills followed; canonical book and story journal located, or missing artifacts explicitly tracked |
 | Authority | Local contracts and exceptions are preserved |
 | Source | Relevant text/implementation was actually read; source role/date clear |
 | Meaning | Mechanisms, failures, trade-offs and limits are explained accurately |
@@ -22,6 +23,12 @@ anchor validity, editorial completeness or privacy clearance.
 | Privacy | No secret/private body or unjustified public example is introduced |
 | Output | If rendered output was requested, inspect it rather than only its source |
 | Handoff | Full paths, exact achieved state and unresolved limitations |
+
+For development-project delivery, report both artifacts' source cutoffs,
+edition identities/review state and pending refreshes. At a full documentation/
+journal milestone, use the companions' actual PDF/reader checks; a README,
+private JOURNAL or passing source/link check cannot substitute. Policy-only
+manual changes do not require rebuilding every project's book or journal.
 
 Do not run unrelated runtime/media suites for a Markdown-only change. If a
 documentation builder/test exists and the change affects it, use that gate.
@@ -92,6 +99,12 @@ must not be staged or committed indiscriminately.
     login/transport authentication are separate checks; shared settings,
     unrelated staging and implicit push authority are prohibited. This manual
     update is not evidence that any project committed or adopted the policy.
+17. Every development project requires both technical-book-authoring and
+    development-journal. Required entry reads, workflow, routing, templates and
+    handoff agree; generic selective-mode advice does not silently exempt either.
+    Milestone rendering is distinct from per-edit rebuilds; gaps/stale editions
+    remain explicit. This policy update does not establish adoption or produce
+    any target project's PDF.
 
 ## Applying concurrent-use acceptance to an application
 

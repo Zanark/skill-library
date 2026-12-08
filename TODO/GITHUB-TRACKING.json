@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "repository": "Zanark/skill-library",
+  "todoDirectory": "TODO",
+  "authority": "Standing user requirement for cross-repository TODO/issue/Project tracking; new public-safe commissioned skill and explicit library-publication workstreams only, not a historical import.",
+  "project": {
+    "owner": "Zanark",
+    "number": 19,
+    "id": "PVT_kwHOAe2wCs4BvDMh",
+    "url": "https://github.com/users/Zanark/projects/19",
+    "createdFor": "Skill Library",
+    "statusFieldId": "PVTSSF_lAHOAe2wCs4BvDMhzhtE44o",
+    "options": {"Todo": "f75ad846", "In Progress": "47fc9ee4", "Done": "98236657"}
+  },
+  "sourceOfTruth": "Local numbered workstream owns its public-safe issue body and status; no automatic bidirectional sync.",
+  "statusMapping": {"pending": "Todo", "in_progress": "In Progress", "done": "Done"},
+  "blockedPolicy": "Keep the last actual Project stage; explain the blocker locally and in the issue.",
+  "triggers": "Explicit agent workstream milestones only; no scheduler or Actions activation.",
+  "permittedContent": "Reviewed public-safe workstream text, never private context, credentials or raw logs.",
+  "backlinkCommitPolicy": "Persist local backlink; commit/push only with applicable authority and verified intended scope.",
+  "conflictPolicy": "Read remote state before updating; stop on unexpected human edits, never overwrite unrelated comments.",
+  "excludedNavigationAndHistory": ["00_INDEX.todo", "02_DEVELOPMENT_LEDGER.todo"],
+  "workstreams": [
+    {
+      "id": "01-development-journal",
+      "file": "01_DEVELOPMENT_JOURNAL.todo",
+      "issueNumber": 2,
+      "issueNodeId": "I_kwDOU7Lwn88AAAABmTXafA",
+      "issueUrl": "https://github.com/Zanark/skill-library/issues/2",
+      "projectItemId": "PVTI_lAHOAe2wCs4BvDMhzhPbLxw"
+    },
+    {
+      "id": "03-technical-book-authoring",
+      "file": "03_TECHNICAL_BOOK_AUTHORING.todo",
+      "issueNumber": 3,
+      "issueNodeId": "I_kwDOU7Lwn88AAAABmT9yiQ",
+      "issueUrl": "https://github.com/Zanark/skill-library/issues/3",
+      "projectItemId": "PVTI_lAHOAe2wCs4BvDMhzhPbs5g"
+    },
+    {
+      "id": "04-repository-retirement",
+      "file": "04_REPOSITORY_RETIREMENT.todo",
+      "issueNumber": 4,
+      "issueNodeId": "I_kwDOU7Lwn88AAAABmUdCmA",
+      "issueUrl": "https://github.com/Zanark/skill-library/issues/4",
+      "projectItemId": "PVTI_lAHOAe2wCs4BvDMhzhPcN1E"
+    },
+    {
+      "id": "05-required-project-documentation",
+      "file": "05_REQUIRED_PROJECT_DOCUMENTATION.todo",
+      "issueNumber": 5,
+      "issueNodeId": "I_kwDOU7Lwn88AAAABmXlUYg",
+      "issueUrl": "https://github.com/Zanark/skill-library/issues/5",
+      "projectItemId": "PVTI_lAHOAe2wCs4BvDMhzhPfE-U"
+    },
+    {
+      "id": "06-public-library-publication",
+      "file": "06_PUBLIC_LIBRARY_PUBLICATION.todo",
+      "issueNumber": 6,
+      "issueNodeId": "I_kwDOU7Lwn88AAAABmX5S5w",
+      "issueUrl": "https://github.com/Zanark/skill-library/issues/6",
+      "projectItemId": "PVTI_lAHOAe2wCs4BvDMhzhPfWt0"
+    }
+  ]
+}
