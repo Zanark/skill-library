@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace">
+  <title id="title">Make the cut</title>
+  <desc id="desc">Original illustration of a code-and-camera editing monitor, a picture disc and colored timeline clips with audio waveforms.</desc>
+  <rect x="1" y="1" width="1198" height="238" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M700 52h460M700 196h460" stroke="#452e43" stroke-dasharray="5 8"/>
+  <rect x="32" y="32" width="4" height="176" rx="2" fill="#f08cbd"/>
+  <text x="56" y="53" fill="#f08cbd" font-size="14" letter-spacing="2">04 / PRODUCTION</text>
+  <text x="56" y="110" fill="#f0f6fc" font-size="42" font-weight="700">Make the cut</text>
+  <text x="58" y="148" fill="#a5b1c2" font-size="20">Code, conversation, cinema.</text>
+  <text x="58" y="177" fill="#a5b1c2" font-size="20">A deliberate edit, not just an export.</text>
+  <text x="58" y="210" fill="#f08cbd" font-size="12" letter-spacing="1">CAPTURE / COMPOSE / GRADE / REVIEW</text>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="738" y="33" width="224" height="119" rx="10" fill="#191e26" stroke="#a26689" stroke-width="2"/>
+    <path d="M738 53h224" stroke="#4b394a"/>
+    <circle cx="751" cy="43" r="2" fill="#f08cbd"/>
+    <circle cx="761" cy="43" r="2" fill="#9776bb"/>
+    <rect x="751" y="66" width="128" height="70" rx="4" fill="#0d1117"/>
+    <path d="m773 88-10 10 10 10m37-20 10 10-10 10m-13-24-11 29" fill="none" stroke="#86bde5" stroke-width="3"/>
+    <path d="M834 87h30M834 99h19M834 111h25" stroke="#4c637b" stroke-width="3"/>
+    <rect x="892" y="66" width="56" height="70" rx="4" fill="#373044"/>
+    <circle cx="920" cy="90" r="11" fill="#937899"/>
+    <path d="M901 126q2-24 19-24t19 24" fill="#705e7a"/>
+    <circle cx="1067" cy="96" r="62" fill="#191e26" stroke="#a26689" stroke-width="2"/>
+    <circle cx="1067" cy="96" r="50" fill="none" stroke="#4b394a"/>
+    <circle cx="1067" cy="96" r="40" fill="none" stroke="#4b394a"/>
+    <circle cx="1067" cy="96" r="27" fill="#75516d"/>
+    <path d="m1060 81 20 15-20 15Z" fill="#f9c7e2"/>
+    <circle cx="1067" cy="96" r="3" fill="#0d1117"/>
+    <rect x="738" y="170" width="397" height="39" rx="6" fill="#161b22" stroke="#4b394a"/>
+    <rect x="748" y="180" width="83" height="18" rx="3" fill="#54406b"/>
+    <rect x="836" y="180" width="128" height="18" rx="3" fill="#784c67"/>
+    <rect x="969" y="180" width="70" height="18" rx="3" fill="#385a77"/>
+    <rect x="1044" y="180" width="81" height="18" rx="3" fill="#54406b"/>
+    <path d="M762 189h4m4-4v8m5-12v15m5-10v7m5-11v14m5-11v8m5-5h7M851 189h6m4-6v12m5-8v4m5-12v17m5-11v8m5-4h52M1055 189h8m4-5v10m5-13v15m5-9v5m5-3h30" stroke="#ecc5dd" stroke-width="2"/>
+    <path d="M993 162v53m-5-53h10l-5 6Z" stroke="#f9c7e2" fill="#f9c7e2"/>
+  </g>
+</svg>

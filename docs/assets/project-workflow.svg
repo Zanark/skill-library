@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="810" viewBox="0 0 760 810" role="img" aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace">
+  <title id="title">One project, two living records</title>
+  <desc id="desc">Top-to-bottom project workflow. Plan the work, build and verify, then maintain both a technical book explaining the system and a story journal describing its development. Review new editions at milestones. Before cleanup, review preservation and verify independent recovery. Context offload supports continuity throughout; it never replaces the two documents.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="m1 1 7 4-7 4" fill="none" stroke="#8293a9" stroke-width="1.5"/></marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="808" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="380" y="46" fill="#f0f6fc" font-size="26" text-anchor="middle" font-weight="700">One project. Two living records.</text>
+  <text x="380" y="74" fill="#a5b1c2" font-size="15" text-anchor="middle">A route through the library, not an automatic pipeline.</text>
+  <g fill="#161b22" stroke="#53647b" stroke-width="1.5">
+    <rect x="185" y="105" width="390" height="80" rx="12"/>
+    <rect x="185" y="225" width="390" height="80" rx="12"/>
+    <rect x="65" y="366" width="295" height="132" rx="12" stroke="#b9a2ff"/>
+    <rect x="400" y="366" width="295" height="132" rx="12" stroke="#b9a2ff"/>
+    <rect x="145" y="552" width="470" height="89" rx="12"/>
+    <rect x="145" y="686" width="470" height="85" rx="12" stroke="#61d6e8"/>
+  </g>
+  <g fill="none" stroke="#8293a9" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M380 186v29"/>
+    <path d="M380 306v25H213v24"/>
+    <path d="M380 331h167v24"/>
+    <path d="M213 499v27h167v16"/>
+    <path d="M547 499v27H380"/>
+    <path d="M380 642v34"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="380" y="137" fill="#efbd69" font-size="22" font-weight="700">Plan the work</text>
+    <text x="380" y="164" fill="#b2becd" font-size="16">ado-workplan / dayplan</text>
+    <text x="380" y="257" fill="#f0f6fc" font-size="22" font-weight="700">Build, check, learn</text>
+    <text x="380" y="284" fill="#b2becd" font-size="16">Keep real evidence, including setbacks</text>
+    <text x="213" y="402" fill="#c6b5ff" font-size="22" font-weight="700">Technical book</text>
+    <text x="213" y="434" fill="#d2dbe5" font-size="18">How the system works</text>
+    <text x="213" y="462" fill="#a5b1c2" font-size="15">Chapters, diagrams, quizzes</text>
+    <text x="213" y="484" fill="#a5b1c2" font-size="15">Explained answers and retries</text>
+    <text x="547" y="402" fill="#c6b5ff" font-size="22" font-weight="700">Story journal</text>
+    <text x="547" y="434" fill="#d2dbe5" font-size="18">How the project got here</text>
+    <text x="547" y="462" fill="#a5b1c2" font-size="15">Requests, attempts, decisions</text>
+    <text x="547" y="484" fill="#a5b1c2" font-size="15">Newest first, linked timeline</text>
+    <text x="380" y="587" fill="#f0f6fc" font-size="22" font-weight="700">Review milestone editions</text>
+    <text x="380" y="617" fill="#b2becd" font-size="16">Maintain sources along the way; expose stale output</text>
+    <text x="380" y="720" fill="#a2e8f4" font-size="21" font-weight="700">Preserve before cleanup</text>
+    <text x="380" y="749" fill="#b2becd" font-size="16">repository-retirement / independent recovery</text>
+    <text x="380" y="796" fill="#a5b1c2" font-size="13">Context offload supports continuity. It replaces neither record.</text>
+  </g>
+</svg>

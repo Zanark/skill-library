@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace">
+  <title id="title">Document and teach</title>
+  <desc id="desc">Original illustration of an open technical book with a flow diagram and a separate dated story notebook.</desc>
+  <rect x="1" y="1" width="1198" height="238" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M680 1v238M720 1v238M760 1v238M800 1v238M840 1v238M880 1v238M920 1v238M960 1v238M1000 1v238M1040 1v238M1080 1v238M1120 1v238M1160 1v238M680 40h500M680 80h500M680 120h500M680 160h500M680 200h500" stroke="#30363d" opacity=".28"/>
+  <rect x="32" y="32" width="4" height="176" rx="2" fill="#b9a2ff"/>
+  <text x="56" y="53" fill="#b9a2ff" font-size="14" letter-spacing="2">01 / KNOWLEDGE</text>
+  <text x="56" y="110" fill="#f0f6fc" font-size="42" font-weight="700">Document &amp; teach</text>
+  <text x="58" y="148" fill="#a5b1c2" font-size="20">Explain the system.</text>
+  <text x="58" y="177" fill="#a5b1c2" font-size="20">Keep the story of building it.</text>
+  <text x="58" y="210" fill="#b9a2ff" font-size="12" letter-spacing="1">CHAPTERS / DIAGRAMS / JOURNALS</text>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M730 68q60-18 120 5q60-23 120-5v120q-60-16-120 6q-60-22-120-6Z" fill="#191c30" stroke="#8f80bc" stroke-width="2"/>
+    <path d="M850 74v119" stroke="#b9a2ff" stroke-width="2"/>
+    <path d="M751 94h57M751 106h72M751 118h49" stroke="#707d98" stroke-width="3"/>
+    <rect x="765" y="137" width="44" height="22" rx="4" fill="#302b48" stroke="#b9a2ff"/>
+    <path d="M787 160v15m-4-4 4 4 4-4" stroke="#b9a2ff" fill="none"/>
+    <path d="M874 94h63M874 106h51M874 118h65M874 143h44M874 155h60M874 167h53" stroke="#707d98" stroke-width="3"/>
+    <rect x="994" y="42" width="152" height="160" rx="10" fill="#161b22" stroke="#5d557d" stroke-width="2"/>
+    <path d="M1013 42v160" stroke="#5d557d"/>
+    <text x="1026" y="69" fill="#c6b5ff" font-size="13">STORY.md</text>
+    <path d="M1031 92v85" stroke="#5d557d" stroke-width="2"/>
+    <circle cx="1031" cy="96" r="4" fill="#b9a2ff"/>
+    <circle cx="1031" cy="130" r="4" fill="#b9a2ff"/>
+    <circle cx="1031" cy="164" r="4" fill="#b9a2ff"/>
+    <path d="M1045 93h76M1045 104h51M1045 127h61M1045 138h75M1045 161h70M1045 172h45" stroke="#707d98" stroke-width="3"/>
+  </g>
+</svg>

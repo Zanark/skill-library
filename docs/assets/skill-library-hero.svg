@@ -26,12 +26,12 @@
 
   <g transform="translate(84 92)">
     <rect width="44" height="5" rx="2.5" fill="url(#accent)"/>
-    <text x="0" y="72" fill="#f0f6fc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">Skill Library</text>
-    <text x="2" y="111" fill="#8b949e" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19">Authored capabilities. Documented and reusable.</text>
+    <text x="0" y="72" fill="#f0f6fc" font-family="Consolas, Liberation Mono, monospace" font-size="54" font-weight="700" letter-spacing="-1.5">skill-library</text>
+    <text x="2" y="111" fill="#a5b1c2" font-family="Consolas, Liberation Mono, monospace" font-size="18">Small tools. Connected workflows.</text>
     <g transform="translate(2 150)">
       <rect width="156" height="38" rx="19" fill="#21262d" stroke="#30363d"/>
       <circle cx="22" cy="19" r="5" fill="#56d364"/>
-      <text x="37" y="25" fill="#c9d1d9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Living collection</text>
+      <text x="37" y="25" fill="#c9d1d9" font-family="Consolas, Liberation Mono, monospace" font-size="12" font-weight="600">Living library</text>
     </g>
   </g>
 

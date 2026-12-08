@@ -60,6 +60,14 @@
       "issueNodeId": "I_kwDOU7Lwn88AAAABmX5S5w",
       "issueUrl": "https://github.com/Zanark/skill-library/issues/6",
       "projectItemId": "PVTI_lAHOAe2wCs4BvDMhzhPfWt0"
+    },
+    {
+      "id": "07-illustrated-readme",
+      "file": "07_ILLUSTRATED_README.todo",
+      "issueNumber": 7,
+      "issueNodeId": "I_kwDOU7Lwn88AAAABmYmP9g",
+      "issueUrl": "https://github.com/Zanark/skill-library/issues/7",
+      "projectItemId": "PVTI_lAHOAe2wCs4BvDMhzhPf904"
     }
   ]
 }

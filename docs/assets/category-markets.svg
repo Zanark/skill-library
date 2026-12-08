@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace">
+  <title id="title">Read beyond the ticker</title>
+  <desc id="desc">Original illustrative, non-live candlestick chart beside a report with ELI5, Simple and Technical reading levels. No prices or recommendations are depicted.</desc>
+  <rect x="1" y="1" width="1198" height="238" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="32" y="32" width="4" height="176" rx="2" fill="#83d7ab"/>
+  <text x="56" y="53" fill="#83d7ab" font-size="14" letter-spacing="2">05 / RESEARCH</text>
+  <text x="56" y="110" fill="#f0f6fc" font-size="42" font-weight="700">Beyond the ticker</text>
+  <text x="58" y="148" fill="#a5b1c2" font-size="20">Find the evidence.</text>
+  <text x="58" y="177" fill="#a5b1c2" font-size="20">Understand what you already hold.</text>
+  <text x="58" y="210" fill="#83d7ab" font-size="12" letter-spacing="1">NSE / HOLDINGS / LAYERS OF EXPLANATION</text>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="727" y="44" width="251" height="155" rx="10" fill="#141e23" stroke="#426455" stroke-width="2"/>
+    <path d="M745 80h214M745 113h214M745 146h214M745 179h214" stroke="#2b3c37"/>
+    <text x="744" y="65" fill="#8aa89b" font-size="11" letter-spacing="1">ILLUSTRATIVE / NOT LIVE</text>
+    <path d="M770 100v66M803 89v65M836 111v67M869 95v57M902 86v43M935 104v60" stroke="#a7c7b5" stroke-width="2"/>
+    <rect x="763" y="118" width="14" height="32" fill="#73bd96"/>
+    <rect x="796" y="104" width="14" height="33" fill="#141e23" stroke="#db9f8d" stroke-width="2"/>
+    <rect x="829" y="132" width="14" height="29" fill="#141e23" stroke="#db9f8d" stroke-width="2"/>
+    <rect x="862" y="110" width="14" height="27" fill="#73bd96"/>
+    <rect x="895" y="100" width="14" height="20" fill="#73bd96"/>
+    <rect x="928" y="123" width="14" height="25" fill="#141e23" stroke="#db9f8d" stroke-width="2"/>
+    <path d="M1013 37h104l22 22v141h-126Z" fill="#19242a" stroke="#63947d" stroke-width="2"/>
+    <path d="M1117 37v23h22" fill="none" stroke="#83d7ab"/>
+    <text x="1028" y="78" fill="#b8e3cc" font-size="13">HOLDING.md</text>
+    <rect x="1028" y="94" width="94" height="24" rx="4" fill="#253b33"/>
+    <text x="1038" y="110" fill="#b8e3cc" font-size="12">ELI5</text>
+    <rect x="1028" y="126" width="94" height="24" rx="4" fill="#25313b"/>
+    <text x="1038" y="142" fill="#b7c9dc" font-size="12">Simple</text>
+    <rect x="1028" y="158" width="94" height="24" rx="4" fill="#343044"/>
+    <text x="1038" y="174" fill="#cec2e9" font-size="12">Technical</text>
+  </g>
+</svg>

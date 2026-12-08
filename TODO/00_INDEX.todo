@@ -11,6 +11,7 @@ Tasks:
 - 04_REPOSITORY_RETIREMENT.todo - recovery-first preservation, public-safe handoff and cleanup gates.
 - 05_REQUIRED_PROJECT_DOCUMENTATION.todo - require both book and story-journal companions in every development project.
 - 06_PUBLIC_LIBRARY_PUBLICATION.todo - update the root README and publish the reviewed pending library changes.
+- 07_ILLUSTRATED_README.todo - illustrate category-first skill navigation and the paired-documentation workflow.
 Acceptance criteria: Keep stable workstream IDs, evidence and issue backlinks.
 Completion evidence: See individual workstream; this index is not a completion claim.
 Completion log: 2026-12-08 - created the numbered navigation for this commissioned work.

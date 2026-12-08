@@ -9,6 +9,15 @@ Acceptance criteria: Entries distinguish implementation, technical checks, visua
 Completion evidence: See dated records below.
 Completion log:
 
+## 2026-12-08 - illustrated category-first README
+
+- Owner requested related skills grouped together, a meaningful banner per category, diagrams and code-like styling; owner is AFK and explicitly requests no questions. Kept the shared library workflow and accurate34-inventory-plus-separate-Verona boundary.
+- Created six original, self-contained SVG category illustrations, a vertical paired-documentation workflow figure, captions and code-font hero/skill-name accents. Native Markdown headings/tables remain navigable; no unsupported custom-body-font promise, remote font/image dependency, product screenshot or new runtime capability.
+- All35 category-table entries match the actual inventory plus Verona, exactly once: documentation5, context/workspace4, planning2, media20, markets2, voice2. ClipFarm is further grouped by actual workflow rather than one alphabetical wall.
+- Existing local browser/Markdown dependencies used for isolated previews. All8 SVG text bounds, local paths/anchors and images pass; light/dark1280px desktop and375/320px mobile previews have no page overflow or external requests. Native table scrolling is retained.
+- Actually inspected the all-illustration/workflow contact sheet, desktop-dark and320px mobile-light images. Other two views were mechanically checked, not claimed as separately visually reviewed. Local GFM-style preview is not an actual GitHub-renderer or human acceptance claim.
+- Actual issue7 and existing Project19 item created/verified Open/In Progress. Public payload, final scoped commit/ref and completed tracking remain delivery gates; no runtime/test dependency changed.
+
 ## 2026-12-08 - verified public release
 
 - Reviewed91 changed public files. Committed coherent graph/reference-indexing432cd4aaac9dcca47d410767ce86be4a27b532a4, shared-head Verona guidance597b79380791d4666bbaca5afb35d7dda45e436e, and project skills/manual/README80ee6ed3bf9d98916c343454b1578a275f1b2b09.

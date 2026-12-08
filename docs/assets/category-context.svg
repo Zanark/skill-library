@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace">
+  <title id="title">Remember and recover</title>
+  <desc id="desc">Original illustration connecting memory nodes to a context document and a recovery vault. Files remain distinct from the ability to restore them.</desc>
+  <rect x="1" y="1" width="1198" height="238" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <circle cx="940" cy="120" r="94" fill="none" stroke="#183640" stroke-dasharray="4 9"/>
+  <circle cx="940" cy="120" r="120" fill="none" stroke="#183640" stroke-dasharray="4 9"/>
+  <rect x="32" y="32" width="4" height="176" rx="2" fill="#61d6e8"/>
+  <text x="56" y="53" fill="#61d6e8" font-size="14" letter-spacing="2">02 / CONTINUITY</text>
+  <text x="56" y="110" fill="#f0f6fc" font-size="42" font-weight="700">Remember &amp; recover</text>
+  <text x="58" y="148" fill="#a5b1c2" font-size="20">Pick up the thread.</text>
+  <text x="58" y="177" fill="#a5b1c2" font-size="20">Know what survives the cleanup.</text>
+  <text x="58" y="210" fill="#61d6e8" font-size="12" letter-spacing="1">MEMORY / CONNECTIONS / RESTORE</text>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="m753 77 73 43-70 54m70-54 50-67m-50 67 67 63m-67-63 81-3" stroke="#37747f" stroke-width="2" fill="none"/>
+    <circle cx="753" cy="77" r="14" fill="#1c343c" stroke="#61d6e8" stroke-width="2"/>
+    <circle cx="756" cy="174" r="14" fill="#1c343c" stroke="#61d6e8" stroke-width="2"/>
+    <circle cx="876" cy="53" r="10" fill="#1c343c" stroke="#61d6e8" stroke-width="2"/>
+    <circle cx="893" cy="183" r="10" fill="#1c343c" stroke="#61d6e8" stroke-width="2"/>
+    <circle cx="826" cy="120" r="23" fill="#244650" stroke="#61d6e8" stroke-width="2"/>
+    <path d="M816 119h20m-10-10v20" stroke="#a2e8f4" stroke-width="2"/>
+    <path d="M914 69h62l18 18v91h-80Z" fill="#161b22" stroke="#50828a" stroke-width="2"/>
+    <path d="M976 69v19h18" stroke="#61d6e8" fill="none"/>
+    <text x="924" y="116" fill="#a2e8f4" font-size="12">STATE</text>
+    <path d="M926 133h48M926 145h34M926 157h42M995 124h25m-6-5 6 5-6 5" stroke="#50828a" stroke-width="2" fill="none"/>
+    <rect x="1028" y="65" width="118" height="120" rx="12" fill="#18292e" stroke="#61d6e8" stroke-width="2"/>
+    <rect x="1041" y="78" width="91" height="94" rx="7" fill="#0d171c" stroke="#37747f"/>
+    <circle cx="1087" cy="119" r="23" fill="#1c343c" stroke="#61d6e8" stroke-width="2"/>
+    <path d="M1087 103v32m-16-16h32" stroke="#61d6e8" stroke-width="2"/>
+    <circle cx="1087" cy="119" r="5" fill="#a2e8f4"/>
+    <path d="M1056 156h61" stroke="#37747f" stroke-width="3"/>
+  </g>
+</svg>

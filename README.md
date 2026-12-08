@@ -2,57 +2,142 @@
   <img src="docs/assets/skill-library-hero.svg" alt="Skill Library — an organized collection of reusable capabilities" width="100%">
 </p>
 
-# Skill Library
+# `skill-library`
 
-A living library of authored Copilot skills, source snapshots, and operating docs.
+Reusable Copilot skills, arranged by the work you want to do.
+Write the book. Keep the story. Make the video. Remember where you left off.
 
-| Skill | Focus |
+`34 inventory definitions` · `15 default installs` · `6 workbenches`
+
+| Knowledge & planning | Creation & discovery |
 |---|---|
-| [ado-workplan](skills/ado-workplan/README.md) | ADO sprint planning |
-| [career-forensics](skills/career-forensics/README.md) | Engineering career knowledge |
-| [clipfarm-leetcode](skills/clipfarm-leetcode/README.md) | Reviewed coding clips |
-| [clipfarm-color-grading](skills/clipfarm-color-grading/README.md) | Current-checkout SDR grading |
-| [clipfarm-code-camera-portrait](skills/clipfarm-code-camera-portrait/README.md) | Portrait code with camera |
-| [clipfarm-code-only-portrait](skills/clipfarm-code-only-portrait/README.md) | Camera-free portrait code |
-| [clipfarm-system-design-portrait](skills/clipfarm-system-design-portrait/README.md) | Portrait design explanations |
-| [clipfarm-complete-solve-landscape](skills/clipfarm-complete-solve-landscape/README.md) | Complete landscape solves |
-| [clipfarm-teaching-board-portrait](skills/clipfarm-teaching-board-portrait/README.md) | Causal camera-free teaching |
-| [clipfarm-animated-camera-portrait](skills/clipfarm-animated-camera-portrait/README.md) | Teaching with moving source camera |
-| [clipfarm-podcast-room-portrait](skills/clipfarm-podcast-room-portrait/README.md) | Full-room host strip |
-| [clipfarm-podcast-closeup-portrait](skills/clipfarm-podcast-closeup-portrait/README.md) | Side-by-side host close-ups |
-| [clipfarm-gesture-study-portrait](skills/clipfarm-gesture-study-portrait/README.md) | Near-arm motion study |
-| [clipfarm-eye-study-portrait](skills/clipfarm-eye-study-portrait/README.md) | Blink/gaze/arm study |
-| [clipfarm-chaptered-podcast-landscape](skills/clipfarm-chaptered-podcast-landscape/README.md) | Chaptered narration films |
-| [clipfarm-vinyl-film-landscape](skills/clipfarm-vinyl-film-landscape/README.md) | Full-song picture-disc films |
-| [clipfarm-vinyl-excerpt-portrait](skills/clipfarm-vinyl-excerpt-portrait/README.md) | Portrait vinyl excerpts |
-| [clipfarm-source-fit-portrait](skills/clipfarm-source-fit-portrait/README.md) | Full-source portrait Fit |
-| [clipfarm-native-grade-portrait](skills/clipfarm-native-grade-portrait/README.md) | Native portrait grade |
-| [clipfarm-ab-review-landscape](skills/clipfarm-ab-review-landscape/README.md) | Matched grading review |
-| [clipfarm-cinematic-music-video](skills/clipfarm-cinematic-music-video/README.md) | Fully reviewed cinematic song stories |
-| [clipfarm-cinematic-music-draft](skills/clipfarm-cinematic-music-draft/README.md) | Early full-song cinematic drafts |
-| [context-mesh](skills/context-mesh/README.md) | Cross-session context graph |
-| [context-offload](skills/context-offload/README.md) | Durable context and personas |
-| [repository-retirement](skills/repository-retirement/README.md) | Recovery-first repo audit, reviewed public context, independent restore and cleanup gates |
-| [dayplan](skills/dayplan/README.md) | Combined daily planning |
-| [development-documentation-manual](skills/development-documentation-manual/README.md) | Cross-project workflow; requires both the technical book and story journal |
-| [development-journal](skills/development-journal/README.md) | Story-first project diary PDF, clickable timeline and evidence for later video scripting |
-| [technical-book-authoring](skills/technical-book-authoring/README.md) | Proper chaptered engineering books, diagrams, worked retries, integrated quizzes and explained answers |
-| [documentation-mesh](skills/documentation-mesh/README.md) | Documentation intelligence |
-| [folder-heatmap](skills/folder-heatmap/README.md) | Offline folder-size heatmaps and sortable space-review tables |
-| [nse-advisor](skills/nse-advisor/README.md) | NSE paper-trading research |
-| [stonks-sniper-report](skills/stonks-sniper-report/README.md) | Diagram-rich ELI5 holding reviews with explained terms and conditional next actions |
-| [speak](skills/speak/README.md) | Local Windows text-to-speech |
-| [verona](skills/verona/README.md) | Opt-in local speaking face; skill copy only, separate Verona application required |
+| `01` [Documentation](#documentation) | `04` [Video and music](#video-and-music) |
+| `02` [Context and workspace](#context-and-workspace) | `05` [Market research](#market-research) |
+| `03` [Planning](#planning) | `06` [Voice and presence](#voice-and-presence) |
 
-The inventory contains **34 definitions**. The default bulk install includes
-**15 entries**; **19 additional ClipFarm copies** require an explicit current
-checkout. See [the complete 20-skill ClipFarm family](skills/CLIPFARM.md) and
-[its runtime setup](docs/CLIPFARM-SKILLS.md). Verona is an additional separate
-skill copy; its application and models are not bundled.
+**[Start installing](#install-on-another-windows-machine)** ·
+**[Operating docs](docs/README.md)** ·
+**[Full catalogue](docs/CATALOGUE.md)** ·
+**[Source inventory](source-inventory.json)**
 
-**[Documentation](docs/README.md)** · **[Source inventory](source-inventory.json)**
+The default install contains **15 entries**. Another **19 ClipFarm definitions**
+require an explicitly selected compatible checkout. Verona is a separate skill
+copy outside that 34-definition inventory; its application and models are not bundled.
+
+## Documentation
+
+![An open technical book beside a dated development notebook](docs/assets/category-documentation.svg)
+
+*The system explained on one side; the story of building it on the other.*
+
+| Skill | Reach for it when you want to… |
+|---|---|
+| [`development-documentation-manual`](skills/development-documentation-manual/README.md) | Follow the shared development workflow, including the required book and journal |
+| [`technical-book-authoring`](skills/technical-book-authoring/README.md) | Teach the real system through chapters, diagrams, worked retries and quizzes with explained answers |
+| [`development-journal`](skills/development-journal/README.md) | Read the project's true story as a newest-first PDF with a clickable timeline |
+| [`documentation-mesh`](skills/documentation-mesh/README.md) | Connect and navigate documentation through a documentation-intelligence workspace |
+| [`career-forensics`](skills/career-forensics/README.md) | Organize evidence-backed engineering career knowledge |
+
+## Context and workspace
+
+![Connected memory nodes leading to a saved context file and a recovery vault](docs/assets/category-context.svg)
+
+*Keep continuity, see what is connected, and prove recovery before cleanup.*
+
+| Skill | Reach for it when you want to… |
+|---|---|
+| [`context-offload`](skills/context-offload/README.md) | Preserve working context and persona continuity across sessions |
+| [`context-mesh`](skills/context-mesh/README.md) | Explore the cross-session knowledge graph, artifact provenance and MeshBoard |
+| [`repository-retirement`](skills/repository-retirement/README.md) | Audit preservation, review public handoffs and rehearse independent recovery |
+| [`folder-heatmap`](skills/folder-heatmap/README.md) | Inspect disk usage with an offline folder heatmap and sortable space-review tables |
+
+## Planning
+
+![A calendar, task columns and a clock turning a workload into scheduled work](docs/assets/category-planning.svg)
+
+*From a pile of work to a schedule you can actually follow.*
+
+| Skill | Reach for it when you want to… |
+|---|---|
+| [`ado-workplan`](skills/ado-workplan/README.md) | Turn ADO sprint items into a time-blocked workplan |
+| [`dayplan`](skills/dayplan/README.md) | Combine sprint work and livesite duties into one day plan |
+
+## Video and music
+
+![An editing monitor, picture disc and multitrack timeline](docs/assets/category-media.svg)
+
+*One production family: source footage and songs become deliberately reviewed edits.*
+
+### Start with the workflow
+
+| Skill | Reach for it when you want to… |
+|---|---|
+| [`clipfarm-leetcode`](skills/clipfarm-leetcode/README.md) | Create reviewed coding/system-design clips and local source transcripts |
+| [`clipfarm-color-grading`](skills/clipfarm-color-grading/README.md) | Develop editable SDR looks and inspect real A/B grading comparisons |
+
+### Code, teaching and conversation
+
+| Skill | Format or focus |
+|---|---|
+| [`clipfarm-code-camera-portrait`](skills/clipfarm-code-camera-portrait/README.md) | Portrait code with a camera view |
+| [`clipfarm-code-only-portrait`](skills/clipfarm-code-only-portrait/README.md) | Camera-free portrait code |
+| [`clipfarm-system-design-portrait`](skills/clipfarm-system-design-portrait/README.md) | Portrait system-design explanations |
+| [`clipfarm-complete-solve-landscape`](skills/clipfarm-complete-solve-landscape/README.md) | Complete landscape solves |
+| [`clipfarm-teaching-board-portrait`](skills/clipfarm-teaching-board-portrait/README.md) | Causal, camera-free teaching boards |
+| [`clipfarm-animated-camera-portrait`](skills/clipfarm-animated-camera-portrait/README.md) | Teaching with a moving source camera |
+| [`clipfarm-podcast-room-portrait`](skills/clipfarm-podcast-room-portrait/README.md) | Full-room host strip |
+| [`clipfarm-podcast-closeup-portrait`](skills/clipfarm-podcast-closeup-portrait/README.md) | Side-by-side host close-ups |
+| [`clipfarm-gesture-study-portrait`](skills/clipfarm-gesture-study-portrait/README.md) | Near-arm motion study |
+| [`clipfarm-eye-study-portrait`](skills/clipfarm-eye-study-portrait/README.md) | Blink, gaze and arm study |
+| [`clipfarm-chaptered-podcast-landscape`](skills/clipfarm-chaptered-podcast-landscape/README.md) | Chaptered narration films |
+
+### Songs, vinyl and cinematic stories
+
+| Skill | Format or focus |
+|---|---|
+| [`clipfarm-cinematic-music-draft`](skills/clipfarm-cinematic-music-draft/README.md) | Early full-song cinematic drafts and animatics |
+| [`clipfarm-cinematic-music-video`](skills/clipfarm-cinematic-music-video/README.md) | Fully reviewed, full-length cinematic song stories |
+| [`clipfarm-vinyl-film-landscape`](skills/clipfarm-vinyl-film-landscape/README.md) | Full-song picture-disc films |
+| [`clipfarm-vinyl-excerpt-portrait`](skills/clipfarm-vinyl-excerpt-portrait/README.md) | Portrait vinyl excerpts |
+
+### Framing and finishing
+
+| Skill | Format or focus |
+|---|---|
+| [`clipfarm-source-fit-portrait`](skills/clipfarm-source-fit-portrait/README.md) | Full-source portrait Fit |
+| [`clipfarm-native-grade-portrait`](skills/clipfarm-native-grade-portrait/README.md) | Native portrait grade |
+| [`clipfarm-ab-review-landscape`](skills/clipfarm-ab-review-landscape/README.md) | Matched landscape grading review |
+
+See [the complete 20-skill ClipFarm family](skills/CLIPFARM.md) and
+[its checkout and runtime requirements](docs/CLIPFARM-SKILLS.md).
+
+## Market research
+
+![An illustrative candlestick chart beside a layered research report](docs/assets/category-markets.svg)
+
+*Research the evidence, then explain the holding at the right depth. Illustration, not market data.*
+
+| Skill | Reach for it when you want to… |
+|---|---|
+| [`nse-advisor`](skills/nse-advisor/README.md) | Research NSE stocks and paper-trading ideas |
+| [`stonks-sniper-report`](skills/stonks-sniper-report/README.md) | Understand a holding through separate ELI5, Simple and Technical sections with conditional guidance |
+
+## Voice and presence
+
+![A text card and audio waveform beside an original stylized speaking face](docs/assets/category-voice.svg)
+
+*Give written updates a local voice; add a face only when explicitly opted in.*
+
+| Skill | Reach for it when you want to… |
+|---|---|
+| [`speak`](skills/speak/README.md) | Turn text into local Windows speech |
+| [`verona`](skills/verona/README.md) | Share an explicitly selected local speaking face; separate prepared application required |
 
 ## Project workflow
+
+![A vertical project workflow: plan, build and verify, maintain a technical book and separate story journal, review milestone editions, then verify preservation before cleanup](docs/assets/project-workflow.svg)
+
+*The book explains what the system is. The journal preserves how it got there.*
 
 The [development and documentation manual v2.0](skills/development-documentation-manual/MANUAL.md)
 requires **both** [technical-book-authoring](skills/technical-book-authoring/README.md)

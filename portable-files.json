@@ -14,13 +14,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 7368,
-      "sha256": "5a642e713d871856f009c5bdc1e0996494ea16d487f787753495d07304c568dd"
+      "bytes": 10622,
+      "sha256": "3e670d120a91e8d1067102a7666dcfc9a97b78f956524a0027d9a00cddb438ce"
     },
     {
       "path": "TODO\\00_INDEX.todo",
-      "bytes": 1129,
-      "sha256": "b0cba7cdfc78e121c49fcc4c1109ef505bafb6c4b7db9b69656e179d3693ca72"
+      "bytes": 1243,
+      "sha256": "1b01736c5af92a7f9917f39b9d72b2ee267806e9a63059a405c87b8f1b013a36"
     },
     {
       "path": "TODO\\01_DEVELOPMENT_JOURNAL.todo",
@@ -29,8 +29,8 @@
     },
     {
       "path": "TODO\\02_DEVELOPMENT_LEDGER.todo",
-      "bytes": 10005,
-      "sha256": "7a368a09fde22f77772c5f516647d2b5158ae0987eaade56d159678c33320788"
+      "bytes": 11645,
+      "sha256": "e672cdfccb76faf71004b939c36d24318d0e22d3bce88a1d21306d5745a1b9f8"
     },
     {
       "path": "TODO\\03_TECHNICAL_BOOK_AUTHORING.todo",
@@ -53,9 +53,14 @@
       "sha256": "3fcd7375cb1bfb86e5fb5a7f334624a1c760fd51ff9d8e3881d9d37b811cdc78"
     },
     {
+      "path": "TODO\\07_ILLUSTRATED_README.todo",
+      "bytes": 1889,
+      "sha256": "9170dd6f1237cc58a44de558a95edfbd9eab9826a02abc6017d0ba41083a1b08"
+    },
+    {
       "path": "TODO\\GITHUB-TRACKING.json",
-      "bytes": 3082,
-      "sha256": "b9036666b2723fcb83df876f4a17dc2514d3f9dc74a1af4f57be30bbb0a71a1a"
+      "bytes": 3381,
+      "sha256": "54660db3974cbc635edc59dc08e2bc1fa318da2b5b3518fd1cf8e777c5fc1ace"
     },
     {
       "path": "docs\\CATALOGUE.md",
@@ -108,9 +113,44 @@
       "sha256": "313ec755dceb390d7489d4f2bf90302770bb8e58660dc214524fd21f1ef45522"
     },
     {
+      "path": "docs\\assets\\category-context.svg",
+      "bytes": 2776,
+      "sha256": "0e7a36e9cfffe34901ff5fb4cf11dc76f53014343a402069e3997d09d2ff9cda"
+    },
+    {
+      "path": "docs\\assets\\category-documentation.svg",
+      "bytes": 2460,
+      "sha256": "aab4cc4025e737ebcef056cd1f95323b0b4f417fa9dcf2e5be16961105834a3c"
+    },
+    {
+      "path": "docs\\assets\\category-markets.svg",
+      "bytes": 2736,
+      "sha256": "fc6c2aa1eec4ab0ef8fa2a66ac8806caff5bb28477870d1fd2f8e62392117da4"
+    },
+    {
+      "path": "docs\\assets\\category-media.svg",
+      "bytes": 2952,
+      "sha256": "454415eb230591dd1da9446d96926a0f62c47ab0b5d0b492338e28741c3e9602"
+    },
+    {
+      "path": "docs\\assets\\category-planning.svg",
+      "bytes": 2509,
+      "sha256": "990d43362deae6a26e593014ba3baf2d63a7b03d4b8af9e2eea79cc6ad5391cf"
+    },
+    {
+      "path": "docs\\assets\\category-voice.svg",
+      "bytes": 2290,
+      "sha256": "70492bad1507ca9e4937cbcc6f4b9cef0d8db68010834a3c43382c4066b4e27a"
+    },
+    {
+      "path": "docs\\assets\\project-workflow.svg",
+      "bytes": 3736,
+      "sha256": "4121c777f91983a78509e015a8c06e0fdc5c47f71d115cfdf76e747d4113a27d"
+    },
+    {
       "path": "docs\\assets\\skill-library-hero.svg",
-      "bytes": 4534,
-      "sha256": "d37b71e0b5546cfacc5a4e484bcaa45e04bb36bab1828e4fc8b7bbc3a1500d8d"
+      "bytes": 4523,
+      "sha256": "1e097f65cd34062ab1f29e940c7adb8c68b71e13f25902bc82ebe741beb4af87"
     },
     {
       "path": "docs\\catalogue.json",

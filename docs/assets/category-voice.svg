@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace">
+  <title id="title">Give text a voice</title>
+  <desc id="desc">Original conceptual illustration of written text, an audio waveform and a stylized speaking face. It does not depict microphone recording or a product screenshot.</desc>
+  <rect x="1" y="1" width="1198" height="238" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M705 121h442" stroke="#52383a" stroke-dasharray="3 8"/>
+  <rect x="32" y="32" width="4" height="176" rx="2" fill="#f3a292"/>
+  <text x="56" y="53" fill="#f3a292" font-size="14" letter-spacing="2">06 / PRESENCE</text>
+  <text x="56" y="110" fill="#f0f6fc" font-size="42" font-weight="700">Give text a voice</text>
+  <text x="58" y="148" fill="#a5b1c2" font-size="20">A useful update, spoken locally.</text>
+  <text x="58" y="177" fill="#a5b1c2" font-size="20">A shared face when you opt in.</text>
+  <text x="58" y="210" fill="#f3a292" font-size="12" letter-spacing="1">TEXT / SPEECH / ANIMATED PRESENCE</text>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M739 50h155v91h-95l-26 20v-20h-34Z" fill="#241f27" stroke="#a87973" stroke-width="2"/>
+    <text x="758" y="81" fill="#f4c5ba" font-size="16">&lt; speak &gt;</text>
+    <path d="M758 100h108M758 114h77" stroke="#8b6a70" stroke-width="3"/>
+    <path d="M910 100h57m-8-7 8 7-8 7" fill="none" stroke="#a87973" stroke-width="2"/>
+    <ellipse cx="1063" cy="101" rx="58" ry="73" fill="#241f27" stroke="#f3a292" stroke-width="2"/>
+    <path d="M1009 74q54-62 108 0M1010 128q53 41 106 0M1063 28v146M1005 101h116" stroke="#654b53" fill="none"/>
+    <path d="M1026 85q9-8 18 0m38 0q9-8 18 0M1063 91l-6 23h12M1045 133q18 12 36 0" fill="none" stroke="#f4c5ba" stroke-width="3"/>
+    <circle cx="1035" cy="86" r="3" fill="#f3a292"/>
+    <circle cx="1091" cy="86" r="3" fill="#f3a292"/>
+    <path d="M1037 171v15m52-15v15m-52 0q-35 3-44 24h140q-9-21-44-24" fill="#241f27" stroke="#a87973" stroke-width="2"/>
+    <path d="M744 190h15m8-9v18m9-28v38m9-26v14m9-34v54m9-38v22m9-47v70m9-49v28m9-20v12m9-26v40m9-31v20m9-12h14" stroke="#f3a292" stroke-width="3"/>
+  </g>
+</svg>

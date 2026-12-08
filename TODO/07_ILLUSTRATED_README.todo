@@ -1,0 +1,23 @@
+# Illustrated category-first README
+
+Status: In Progress
+Milestone: A visually reviewed category-first public library front page
+Dependencies: Existing34-definition inventory and explicit README follow-up authority
+Purpose: Replace the single long skill table with related workbenches, original illustrated banners, a project workflow diagram and restrained code-style typography.
+Tracking identity: skill-library:workstream:07-illustrated-readme
+Issue: https://github.com/Zanark/skill-library/issues/7
+Tasks:
+- Retain every existing skill link and accurately distinguish the34 inventory entries from separate Verona.
+- Group related skills into six workbenches; subdivide the large ClipFarm family by actual workflow.
+- Create original local SVG illustrations with accessible text alternatives and explanatory captions.
+- Preserve setup, mandatory book/journal, privacy and restoration boundaries.
+- Inspect local desktop/mobile and light/dark previews; check SVG text bounds, local links and inventory coverage.
+- Publish only reviewed README/assets/tracking/checksums using the adopted identity and credential gates.
+Acceptance criteria:
+- All34 inventory skills plus separate Verona appear exactly once in the category tables.
+- Six distinct category banners show the relevant work; the vertical diagram explains the paired book/journal route.
+- Monospace illustration/skill-name styling does not pretend to override GitHub body fonts or break native Markdown navigation.
+- No external image/font dependency, hidden private input or implied new runtime capability.
+- Actual public commit/ref, issue and Project completion verified separately from visual qualification and human acceptance.
+Completion evidence: Pending.
+Completion log: 2026-12-08 - owner requested illustrated categories and code-like styling; owner is AFK and explicitly requests no questions.

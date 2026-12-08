@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace">
+  <title id="title">Make room for the work</title>
+  <desc id="desc">Original illustration of a weekly calendar, two task columns and a clock, representing time-blocked planning.</desc>
+  <rect x="1" y="1" width="1198" height="238" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M698 68h456M698 120h456M698 172h456" stroke="#30363d" stroke-dasharray="3 8"/>
+  <rect x="32" y="32" width="4" height="176" rx="2" fill="#efbd69"/>
+  <text x="56" y="53" fill="#efbd69" font-size="14" letter-spacing="2">03 / PLANNING</text>
+  <text x="56" y="110" fill="#f0f6fc" font-size="42" font-weight="700">Make room for work</text>
+  <text x="58" y="148" fill="#a5b1c2" font-size="20">Give the backlog a shape.</text>
+  <text x="58" y="177" fill="#a5b1c2" font-size="20">Give the day a little breathing room.</text>
+  <text x="58" y="210" fill="#efbd69" font-size="12" letter-spacing="1">SPRINTS / LIVESITE / TIME BLOCKS</text>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="730" y="47" width="198" height="151" rx="12" fill="#191e26" stroke="#9d8053" stroke-width="2"/>
+    <path d="M730 84h198m-151-48v24m104-24v24" stroke="#efbd69" stroke-width="3"/>
+    <path d="M745 111h167M745 141h167M745 171h167M777 94v89M815 94v89M853 94v89M891 94v89" stroke="#44463f"/>
+    <rect x="783" y="101" width="28" height="29" rx="4" fill="#efbd69"/>
+    <rect x="822" y="137" width="63" height="16" rx="4" fill="#826b48"/>
+    <rect x="748" y="167" width="61" height="16" rx="4" fill="#415365"/>
+    <rect x="952" y="52" width="66" height="127" rx="8" fill="#161b22" stroke="#4e4c40"/>
+    <rect x="1029" y="52" width="66" height="127" rx="8" fill="#161b22" stroke="#4e4c40"/>
+    <path d="M964 66h40M1041 66h40" stroke="#efbd69" stroke-width="3"/>
+    <rect x="962" y="80" width="46" height="29" rx="5" fill="#393329"/>
+    <rect x="962" y="118" width="46" height="29" rx="5" fill="#263342"/>
+    <rect x="1039" y="80" width="46" height="29" rx="5" fill="#393329"/>
+    <path d="m1053 94 5 5 10-12" fill="none" stroke="#efbd69" stroke-width="2"/>
+    <circle cx="1122" cy="162" r="34" fill="#1d232c" stroke="#efbd69" stroke-width="2"/>
+    <path d="M1122 140v23l15 9" fill="none" stroke="#f4d5a5" stroke-width="3"/>
+    <circle cx="1122" cy="162" r="3" fill="#f4d5a5"/>
+  </g>
+</svg>
