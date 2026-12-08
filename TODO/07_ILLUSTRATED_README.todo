@@ -1,6 +1,6 @@
 # Illustrated category-first README
 
-Status: In Progress
+Status: Complete
 Milestone: A visually reviewed category-first public library front page
 Dependencies: Existing34-definition inventory and explicit README follow-up authority
 Purpose: Replace the single long skill table with related workbenches, original illustrated banners, a project workflow diagram and restrained code-style typography.
@@ -19,5 +19,13 @@ Acceptance criteria:
 - Monospace illustration/skill-name styling does not pretend to override GitHub body fonts or break native Markdown navigation.
 - No external image/font dependency, hidden private input or implied new runtime capability.
 - Actual public commit/ref, issue and Project completion verified separately from visual qualification and human acceptance.
-Completion evidence: Pending.
-Completion log: 2026-12-08 - owner requested illustrated categories and code-like styling; owner is AFK and explicitly requests no questions.
+Completion evidence:
+- All35 skill-table entries match the34-definition inventory plus separate Verona; six workbenches retain every entry exactly once.
+- Six original category banners, the updated hero and vertical workflow pass local link/image/text-bound checks. Desktop light/dark and375/320px mobile previews have no page overflow or external requests.
+- Actual illustration contact sheet, desktop-dark and320px mobile-light previews inspected; other views mechanically checked. Local preview is not actual GitHub-renderer qualification or human acceptance.
+-34-definition validation, whitespace and459-file/42,949,225-byte public payload pass. Actual committed blobs independently verified.
+- Design release cf2dd305370c35b140a8463c23ac663a6de9b423 pushed without force; exact remote refs/heads/main independently verified with approved Zanark identity.
+- Existing issue7 and Project19 item PVTI_lAHOAe2wCs4BvDMhzhPf904 retain the workstream identity; completion synchronization has a separate exact-body/state/status readback receipt.
+Completion log:
+- 2026-12-08 - owner requested illustrated categories and code-like styling; owner is AFK and explicitly requests no questions.
+- 2026-12-08 - reviewed design published as cf2dd305370c35b140a8463c23ac663a6de9b423; this completion record is the subsequent evidence-only closeout.

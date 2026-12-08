@@ -17,6 +17,8 @@ Completion log:
 - Existing local browser/Markdown dependencies used for isolated previews. All8 SVG text bounds, local paths/anchors and images pass; light/dark1280px desktop and375/320px mobile previews have no page overflow or external requests. Native table scrolling is retained.
 - Actually inspected the all-illustration/workflow contact sheet, desktop-dark and320px mobile-light images. Other two views were mechanically checked, not claimed as separately visually reviewed. Local GFM-style preview is not an actual GitHub-renderer or human acceptance claim.
 - Actual issue7 and existing Project19 item created/verified Open/In Progress. Public payload, final scoped commit/ref and completed tracking remain delivery gates; no runtime/test dependency changed.
+- Delivery gates subsequently passed: exact design release cf2dd305370c35b140a8463c23ac663a6de9b423 reached remote main without force; all459 committed payload entries/42,949,225 bytes independently match their hashes. Actual Zanark author/committer and required provenance trailers verified.
+- Existing issue7 is CLOSED/COMPLETED with the exact final local body, and actual Project19 item PVTI_lAHOAe2wCs4BvDMhzhPf904 is Done. This evidence-only closeout follows the verified feature push; no private continuity, credentials or runtime dependency change is included.
 
 ## 2026-12-08 - verified public release
 
