@@ -1,0 +1,30 @@
+# Local Market Tea launch skill
+
+Status: In Progress
+Milestone: Installed and published local-reader Copilot launch procedure
+Dependencies: Existing prepared Market Tea checkout and reviewed startup helpers
+Purpose: Let "open Market Tea" select the localhost reader with its existing Copilot API, without resetting budgets or disturbing an active edition.
+Tracking identity: skill-library:workstream:08-open-market-tea
+Issue: https://github.com/Zanark/skill-library/issues/8
+Tasks:
+- Author canonical skill, installation guide and source-backed technical runbook.
+- Reuse reviewed application helpers and distinguish healthy process, reader API origin, prepared content and spending readiness.
+- Include safe existing-service, missing-service, conflicting-port and missing/exhausted-budget branches.
+- Install only the requested personal entry; verify exact bytes and enabled discovery.
+- Qualify healthy-service reuse in an isolated browser without generating or resetting state.
+- Reconcile library catalogues, hashes, issue/Project identity and public payload; commit/push only this scoped addition.
+Acceptance criteria:
+- Natural-language trigger identifies the local Copilot-backed reader, not Pages or the parked native model.
+- Existing stories, saves, process ownership and durable calls/attempts survive; no implicit new preparation job.
+- An exhausted allowance is explicit rather than silently renewed.
+- Source/inventory/installed bytes, validator and actual target reuse agree; cold-start branches remain source-reviewed unless separately executed.
+- Exact remote commit and original issue/Project completion are verified separately.
+Completion evidence:
+- Canonical SKILL.md SHA256 a029a0979425a4a6583b15ff857cd68c2249aa65af79495eb76f1dec396f9944 equals the installed personal entry; CLI discovery is enabled/personal-copilot.
+- 35-definition library validator and whitespace check pass. Source-based missing-service/conflicting-port/missing-budget branches remain unexecuted against live state.
+- Fresh actual1440/390 browser contexts reuse the existing services, request local API5100, match prepared Tea/ELI5 and Investor text and retain github-copilot/auto receipts. Current response136ready/64pending is a dated moving-window count.
+- Zero modifying requests/page errors; existing six-of-six durable budget bytes unchanged. No service restart, model invocation, preparation job, user-browser automation or OS-browser opening during qualification.
+- Technical source: skills/open-market-tea/RUNBOOK.md. Separate story source: docs/development-journal.md. No new reviewed PDF/offline technical-book or journal edition.
+- Existing Project19 item PVTI_lAHOAe2wCs4BvDMhzhQH-60 contains issue8. Final public payload, scoped publication and completed remote readback remain pending.
+Completion log:
+- 2026-12-10 - User explicitly requested creation, local installation, skill-library addition and push.

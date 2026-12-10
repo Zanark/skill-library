@@ -1,6 +1,6 @@
 # Portable skills and private migration
 
-The public repository contains 34 inventory-listed definitions: 15 default bulk
+The public repository contains 35 inventory-listed definitions: 16 default bulk
 entries and 19 additional current-checkout ClipFarm skills, with operating docs,
 and the implementation projects behind Context Mesh, ClipFarm, Documentation
 Mesh and Speak. It does **not** contain private conversations, recordings, career
@@ -34,8 +34,8 @@ python .\scripts\install_skill_library.py --clipfarm-root "D:\Work\ClipFarm"
 ```
 
 See [the twenty-skill setup and source boundary](CLIPFARM-SKILLS.md).
-Without that flag the 15-entry default is installed and the
-19 additional definitions are reported as skipped. With it, 34 inventory
+Without that flag the 16-entry default is installed and the
+19 additional definitions are reported as skipped. With it, 35 inventory
 definitions are installed. The external checkout and its dependencies are
 never copied, installed or modified by this option.
 
@@ -75,6 +75,7 @@ This copy-only template does not enable tools by itself.
 | documentation-mesh | .NET/Python source, templates, schemas, tests, build packaging, notices and checksum-verified Windows x64 executable | Source documentation, private workspace and optional Agency host |
 | folder-heatmap | Python standard-library scanner, self-contained HTML renderer, docs and synthetic tests | Python 3.10+ and a browser; generated reports contain private local paths |
 | nse-advisor | Complete research/paper-trading instructions | Live research tools and user-provided data; no market-data service is bundled |
+| open-market-tea | Local-reader launch instructions and source-backed runbook | Separate prepared Market Tea checkout, Node/npm, .NET10, authenticated standalone Copilot CLI and existing durable allowance; remote inference is not bundled |
 | speak | MCP server, dependency lockfile, plugin metadata and registration template | Windows PowerShell/SAPI and available local voices |
 
 Documentation Mesh's executable is self-contained: running it needs no Python,

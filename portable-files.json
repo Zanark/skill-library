@@ -14,13 +14,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 10622,
-      "sha256": "3e670d120a91e8d1067102a7666dcfc9a97b78f956524a0027d9a00cddb438ce"
+      "bytes": 10789,
+      "sha256": "41a2da3c2d032e84b73e0a683d3707555325fbd5534b24a8fc4e0dba8ae56c4f"
     },
     {
       "path": "TODO\\00_INDEX.todo",
-      "bytes": 1243,
-      "sha256": "1b01736c5af92a7f9917f39b9d72b2ee267806e9a63059a405c87b8f1b013a36"
+      "bytes": 1350,
+      "sha256": "8a4bcefe5f6a7dcef7130751790e5b9268a24a94953a44da064f92b02266516e"
     },
     {
       "path": "TODO\\01_DEVELOPMENT_JOURNAL.todo",
@@ -29,8 +29,8 @@
     },
     {
       "path": "TODO\\02_DEVELOPMENT_LEDGER.todo",
-      "bytes": 12215,
-      "sha256": "214d0613ebd8c1683e84d33ba0b5ba286a69673687cbcdd28ee229832fddeabc"
+      "bytes": 14201,
+      "sha256": "0963498847ccb97766398e000af2c8f05481d7be4b4c27e6e9faa925f994d23e"
     },
     {
       "path": "TODO\\03_TECHNICAL_BOOK_AUTHORING.todo",
@@ -58,19 +58,24 @@
       "sha256": "e76a054af6de15b7a0693c35124983c96249a4756266ea70a7bf8a81101ca94d"
     },
     {
+      "path": "TODO\\08_OPEN_MARKET_TEA.todo",
+      "bytes": 2945,
+      "sha256": "67f2f8e34f1ff50bbda4dc24de587d9ccdab367512269cb2417c90e4c57f042b"
+    },
+    {
       "path": "TODO\\GITHUB-TRACKING.json",
-      "bytes": 3381,
-      "sha256": "54660db3974cbc635edc59dc08e2bc1fa318da2b5b3518fd1cf8e777c5fc1ace"
+      "bytes": 3674,
+      "sha256": "be39606f4626e05e409613bb420bb6451324f30219d17626dd5810ffc4c7ee51"
     },
     {
       "path": "docs\\CATALOGUE.md",
-      "bytes": 12197,
-      "sha256": "8597343886016493b151256ad5a516277bd9c1bb954175bf9fed6c855080e798"
+      "bytes": 12627,
+      "sha256": "13cf8a09f46b3d32c29adb29097d9ded9c12b4280b4ed628e55d0671798c2124"
     },
     {
       "path": "docs\\CLIPFARM-SKILLS.md",
       "bytes": 5059,
-      "sha256": "72931305777860d6b4c58481439117a166f0cb10a02f1029f42c6e2225dbda80"
+      "sha256": "31ae333f8faefae74b4ede9065e75f10d20480baf38a54c822edd800ba98f558"
     },
     {
       "path": "docs\\CONTEXT-MESH-DISCOVERY.md",
@@ -79,8 +84,8 @@
     },
     {
       "path": "docs\\DOCUMENTATION-STANDARD.md",
-      "bytes": 3386,
-      "sha256": "f7e51fa20a473126f858e94d7a3fe30dca7a3a4b19519002d801ddb072ff795f"
+      "bytes": 3537,
+      "sha256": "7a0434fdd0c64b8bfae92dbf7a566aead91d78ae5ad01c6cc6ac34d0a341ffd6"
     },
     {
       "path": "docs\\GLOSSARY.md",
@@ -94,23 +99,23 @@
     },
     {
       "path": "docs\\PORTABILITY.md",
-      "bytes": 16688,
-      "sha256": "3b02ead57508e7a580fde224fe685bb038c834c67ed4d29b4970508b1c745f4c"
+      "bytes": 16930,
+      "sha256": "55831908052fbbcfac7b5bd77163371f7f3fbd85b0379f220f853e78ff7c68df"
     },
     {
       "path": "docs\\PROVENANCE.md",
-      "bytes": 8933,
-      "sha256": "d55fdd81af17af954eaee9ca969b4c63efbfb4d3f09e22c6b91f709e8d83f3cf"
+      "bytes": 9461,
+      "sha256": "9b94083e5ba7ad2ab2bc666c5d2fb1da56cfcbe0dec9a5fa5547fe325388ad4f"
     },
     {
       "path": "docs\\README.md",
-      "bytes": 2282,
-      "sha256": "ddd5b966af47feea4968c8fc319b486a7be5eee10a0cee2e0c9b67edcced2085"
+      "bytes": 2420,
+      "sha256": "811c6333d617aafa604edc5232877f10dbd7bb1b7ae6b59c4c5a9ce432d5f6d2"
     },
     {
       "path": "docs\\SKILL-RELATIONSHIPS.md",
-      "bytes": 9568,
-      "sha256": "313ec755dceb390d7489d4f2bf90302770bb8e58660dc214524fd21f1ef45522"
+      "bytes": 10074,
+      "sha256": "d4d5e355d706321ffb5e42d0fed1f68d69c2cb238cf7d194c8d19360cee6e5c0"
     },
     {
       "path": "docs\\assets\\category-context.svg",
@@ -154,13 +159,18 @@
     },
     {
       "path": "docs\\catalogue.json",
-      "bytes": 18528,
-      "sha256": "84811ae494265ec4a9b6e6b5d99998918395b21a71185b62666a8ff580fd5bcd"
+      "bytes": 19128,
+      "sha256": "713aa9e32626e2442ec10abab0cd85c7b7796f0cfdba7cffc1d70f38df0390f9"
     },
     {
       "path": "docs\\clipfarm-source-manifest.json",
       "bytes": 39146,
       "sha256": "8e2416fbf560b61b1b0ec7343af2e7eb6cd32a7b7e2664109601e9c61728a067"
+    },
+    {
+      "path": "docs\\development-journal.md",
+      "bytes": 3395,
+      "sha256": "b9f3c335b90b3eb97fd4ff036a31cd3d798297a0a062881100b222d44ef794fb"
     },
     {
       "path": "examples\\context-mesh\\CONTEXT-MESH.md",
@@ -1998,6 +2008,21 @@
       "sha256": "fff575c98e0484ca62a437c3b2597e08676816d1dd90d084bcc12599a0801c49"
     },
     {
+      "path": "skills\\open-market-tea\\README.md",
+      "bytes": 1713,
+      "sha256": "02ab8dd8e4b4293d1bc7d4460432c321c5cbc9eb627cc4e3ecab5125b8ee4fd6"
+    },
+    {
+      "path": "skills\\open-market-tea\\RUNBOOK.md",
+      "bytes": 8249,
+      "sha256": "ce5d246d63f962945a65cd659fa66a3d833e5ef5b7dd3a6e4a0e81f93b61d41f"
+    },
+    {
+      "path": "skills\\open-market-tea\\SKILL.md",
+      "bytes": 6200,
+      "sha256": "a029a0979425a4a6583b15ff857cd68c2249aa65af79495eb76f1dec396f9944"
+    },
+    {
       "path": "skills\\repository-retirement\\README.md",
       "bytes": 3413,
       "sha256": "6bb99748845fa4f24dd17b4eb5e88e39818f37828389b46cbd039e7cac3b6d7e"
@@ -2249,8 +2274,8 @@
     },
     {
       "path": "source-inventory.json",
-      "bytes": 14194,
-      "sha256": "375796d2b3576c106742995b3142f71e2903aa5a3b7534284274912fbe402957"
+      "bytes": 14499,
+      "sha256": "bf719a8a6852bf9180f4b83abfeceb65af696d5890135f4056b26dae696bdd5f"
     },
     {
       "path": "support-provenance.json",

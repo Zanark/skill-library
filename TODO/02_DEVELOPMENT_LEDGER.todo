@@ -9,6 +9,16 @@ Acceptance criteria: Entries distinguish implementation, technical checks, visua
 Completion evidence: See dated records below.
 Completion log:
 
+## 2026-12-10 - opening Market Tea without renewing its allowance
+
+- Explicit request: create a natural-language local Market Tea/Copilot launch skill, install it here, add it to this library and push. Kept the application and its live reader/API unchanged, including unrelated changes in the preserved older worktree.
+- Reused the reviewed application's startup helper rather than adding a second runtime manager. Skill resolves explicit root/environment/default candidate, checks process/HTTP/API/receipt readiness separately and passes the actual existing budget limit instead of default12.
+- The live budget is already6/6; opening is not a new preparation allowance. Missing/corrupt state stops setup, visible failures remain errors, native models stay parked and new finite-edition preparation remains separate. Starting the helper with remaining calls can resume its existing worker; no cache-only flag is invented.
+- Canonical source and personal installation match SHA256 a029a0979425a4a6583b15ff857cd68c2249aa65af79495eb76f1dec396f9944. Actual CLI discovery says personal-copilot/enabled. No broad reinstall, permission/auth change, dependency installation or host restart.
+- Fresh actual1440/390 browsers verify API5100, prepared Tea/ELI5/Investor text, github-copilot/auto receipt and unchanged six-of-six budget bytes.136ready/64pending is this observation, not a frozen edition count. Zero page errors/modifying requests; existing processes, user browser and stories preserved. No new model call or cold-start failure experiment.
+- Canonical focused technical source is skills/open-market-tea/RUNBOOK.md; separate causal story is docs/development-journal.md. No new reviewed PDF/offline technical-book or journal edition is claimed.
+- Created issue8 once and added it to existing Skill Library Project19 item PVTI_lAHOAe2wCs4BvDMhzhQH-60, In Progress. Final validation/payload, scoped Git commit/push and actual completion synchronization remain delivery gates.
+
 ## 2026-12-08 - illustrated category-first README
 
 - Owner requested related skills grouped together, a meaningful banner per category, diagrams and code-like styling; owner is AFK and explicitly requests no questions. Kept the shared library workflow and accurate34-inventory-plus-separate-Verona boundary.

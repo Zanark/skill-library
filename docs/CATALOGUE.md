@@ -97,9 +97,17 @@ Requires frequent coherent verified commit checkpoints, anti-spam/staged-scope
 safeguards and verified Zanark identity through the existing credential path;
 local attribution, GitHub authentication and push authority remain distinct.
 
+### open-market-tea
+
+Say "open Market Tea" to reuse or start the localhost reader and its existing
+Copilot-backed API. Preserves the active edition, archived stories and durable
+call limits; reports exhausted preparation instead of renewing it. Requires
+the separate prepared application checkout and signed-in Copilot CLI, not a
+native model or GitHub Pages. See [installation and runbook](../skills/open-market-tea/README.md).
+
 ### ClipFarm - current twenty-skill family
 
-Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the default15-entry install reports19additional copies as skipped.
+Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the default16-entry install reports19additional copies as skipped.
 
 | # | Skill | Purpose |
 |---|---|---|
@@ -137,7 +145,7 @@ The Copilot Speak plugin skill that routes requests for spoken output to a local
 An explicitly opted-in local speaking face for the current agent session, with
 session-owned heads, offline voices and shared-manager ownership boundaries.
 This repository holds the skill copy and its setup guide, not the Verona
-application, models or runtime environment. It is not part of the 15-entry bulk
+application, models or runtime environment. It is not part of the 16-entry bulk
 installation inventory. See [the copy and setup guide](../skills/verona/README.md).
 Reading or installing it does not activate narration or recording.
 

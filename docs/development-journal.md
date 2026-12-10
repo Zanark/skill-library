@@ -1,0 +1,54 @@
+# Development journal
+
+This newest-first narrative begins with the December10 local-reader skill.
+Earlier library work remains in its dated development ledger; this entry does
+not claim to reconstruct unseen conversations. Canonical source only: no new
+reviewed journal PDF or offline book edition accompanies this update.
+
+## 2026-12-10 - A familiar request becomes a safe front door
+
+The user wanted a small convenience: ask to open Market Tea and arrive at the
+localhost reader with Copilot support. A link alone would not have done it.
+The application has a frontend and a separate .NET API; the same interface can
+also run in browser-only RSS mode. Opening a page therefore did not establish
+which reader the user would actually get.
+
+The existing application already contained the important machinery. Its
+reviewed API helper selected Copilot, reused an isolated profile and persisted
+an allowance across restarts. The new skill could explain how to use that
+boundary instead of introducing another server manager or an alternative model.
+It prefers the documented review worktree rather than overwriting the preserved
+older checkout, and it checks the actual service before starting a replacement.
+
+Inspection exposed the consequential detail: the live allowance was already
+six calls out of six. Existing reviewed stories were still readable, but new
+preparation was paused. Treating "open with AI" as permission to initialize a
+fresh budget would have changed the meaning of the request. The skill instead
+keeps opening, configured provider, prepared content and remaining spending as
+separate questions. It also names the less obvious cost: starting the existing
+helper with calls remaining can resume its worker. There is no invented
+cache-only switch to promise otherwise.
+
+The proof stayed deliberately narrow. Both services were already running, so
+they remained running. Fresh desktop and phone-emulated browser contexts
+requested the actual API, read the current prepared Tea and ELI5, and opened
+Investor Mode. Copilot model receipts were present; no modifying requests or
+page errors occurred, and the budget file's bytes stayed identical. There were
+136 ready stories and64 pending in that observation, not a permanent edition
+size. Cold-start and conflicting-port branches were reviewed against source,
+not exercised by interrupting the user's working reader.
+
+The canonical skill was then installed as one personal entry. Its bytes matched
+the source exactly and the CLI listed it as enabled. That established
+installation and discovery, not automatic adoption by every already-open host.
+The library's existing catalogues and runbook profile now include the new
+entry without copying application code, credentials or publisher content.
+The numbered workstream retains a dedicated issue and an item in the existing
+Project; publication is recorded in its completion evidence rather than inferred
+from the installation.
+
+Technical explanation: [the local launch runbook](../skills/open-market-tea/RUNBOOK.md).
+Evidence: [workstream08](../TODO/08_OPEN_MARKET_TEA.todo) and the separate
+[engineering ledger](../TODO/02_DEVELOPMENT_LEDGER.todo). The useful outcome is a
+repeatable front door to the same reader, not a claim that exhausted Copilot
+quota has been repaired or that another batch has been editorially reviewed.

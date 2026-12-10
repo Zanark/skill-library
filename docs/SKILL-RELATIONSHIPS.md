@@ -100,12 +100,21 @@ two core routers, 16 layout/study/review procedures and two cinematic review
 modes. These share a selected compatible ClipFarm checkout; the 19 additional
 entries are not backed by a silently upgraded bundled application.
 
-The installer offers a 15-entry default and accepts an explicit
-`--clipfarm-root` for the complete 34-definition inventory. It validates/rebases
+The installer offers a 16-entry default and accepts an explicit
+`--clipfarm-root` for the complete 35-definition inventory. It validates/rebases
 references but does not modify that checkout or grant context-store ownership.
 Full cinematic review and early draft have different evidence gates; their
 common full-song rule does not turn them into two additional video formats.
 See [the complete family index](../skills/CLIPFARM.md).
+
+### Local Market Tea launch
+
+`open-market-tea` is an instruction-only router to the separately prepared
+Market Tea checkout, not a bundled server or replacement AI adapter. It reuses
+the application's Copilot helper, existing profile/cache/archive and finite
+allowance; it never invokes the parked native-model launcher. Localhost reader,
+API transport, completed narrative and remaining spending are independent
+checks. Browser-only Pages and new frozen-edition preparation are different tasks.
 
 ### Documentation Mesh distinction
 

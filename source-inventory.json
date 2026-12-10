@@ -258,6 +258,13 @@
     "sha256": "8920d28aa1e2ebae2a93f3f9f354ded2b68e448b8db029fe8835ef1783a8af95"
   },
   {
+    "name": "open-market-tea",
+    "source": "C:\\devdesk\\homedesk\\skill-library\\skills\\open-market-tea\\SKILL.md",
+    "destination": "skills\\open-market-tea\\SKILL.md",
+    "sha256": "a029a0979425a4a6583b15ff857cd68c2249aa65af79495eb76f1dec396f9944",
+    "documentationProfile": "runbook"
+  },
+  {
     "name": "repository-retirement",
     "source": "C:\\devdesk\\homedesk\\skill-library\\skills\\repository-retirement\\SKILL.md",
     "destination": "skills\\repository-retirement\\SKILL.md",

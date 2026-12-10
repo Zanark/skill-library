@@ -16,6 +16,8 @@ explanatory pages. Source-pinned ClipFarm imports may use
 `documentationProfile: "runbook"`: README, normative SKILL and a substantive
 RUNBOOK with shared detailed contracts and adjacent examples. This is a
 documentation-structure choice, not a lower coverage or approval standard.
+Focused repository-authored operational skills, such as `open-market-tea`,
+may use the same profile when the runbook covers the full contract below.
 The validator rejects unknown profiles and still checks exact source hashes
 and relative links.
 

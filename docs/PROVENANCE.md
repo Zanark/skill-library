@@ -111,7 +111,7 @@ substantive-runbook documentation profile and require an explicitly selected
 current ClipFarm checkout, instead of silently publishing additional private
 application code or claiming compatibility with the older bundled runtime.
 At that refresh the inventory had30 definitions and11default entries. Later
-authored additions bring current totals to34definitions and15default entries;
+authored additions bring current totals to35definitions and16default entries;
 Verona remains an additional separate copy.
 
 The original earlier ClipFarm snapshot is retained in the core skill's history
@@ -123,7 +123,15 @@ records original/published hashes and those transformations explicitly.
 No context, private media, actual production ledger or new application engine
 source is included in this refresh.
 
-## Repository-authored manual
+## Repository-authored procedures
+
+`open-market-tea` is a December10 repository-authored launch procedure,
+commissioned for the separately prepared public Market Tea application.
+Its normative skill and runbook are original here, reviewed against that
+application's source57a54e3 and current CLI skill documentation. No application,
+publisher RSS payload, local archive, credentials or preparation state is copied
+into this library. Its runbook profile does not make cold-start recovery or
+Copilot quota renewal a verified or authorized side effect.
 
 `development-documentation-manual` is authored canonically in this checkout.
 Its inventory source and destination identify the same repository-owned skill,

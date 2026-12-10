@@ -7,7 +7,7 @@
 Reusable Copilot skills, arranged by the work you want to do.
 Write the book. Keep the story. Make the video. Remember where you left off.
 
-`34 inventory definitions` · `15 default installs` · `6 workbenches`
+`35 inventory definitions` · `16 default installs` · `6 workbenches`
 
 | Knowledge & planning | Creation & discovery |
 |---|---|
@@ -20,9 +20,9 @@ Write the book. Keep the story. Make the video. Remember where you left off.
 **[Full catalogue](docs/CATALOGUE.md)** ·
 **[Source inventory](source-inventory.json)**
 
-The default install contains **15 entries**. Another **19 ClipFarm definitions**
+The default install contains **16 entries**. Another **19 ClipFarm definitions**
 require an explicitly selected compatible checkout. Verona is a separate skill
-copy outside that 34-definition inventory; its application and models are not bundled.
+copy outside that 35-definition inventory; its application and models are not bundled.
 
 ## Documentation
 
@@ -121,6 +121,7 @@ See [the complete 20-skill ClipFarm family](skills/CLIPFARM.md) and
 |---|---|
 | [`nse-advisor`](skills/nse-advisor/README.md) | Research NSE stocks and paper-trading ideas |
 | [`stonks-sniper-report`](skills/stonks-sniper-report/README.md) | Understand a holding through separate ELI5, Simple and Technical sections with conditional guidance |
+| [`open-market-tea`](skills/open-market-tea/README.md) | Open the localhost news reader with its existing Copilot-backed API; preserve stories and spending limits |
 
 ## Voice and presence
 

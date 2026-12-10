@@ -22,6 +22,14 @@
   "excludedNavigationAndHistory": ["00_INDEX.todo", "02_DEVELOPMENT_LEDGER.todo"],
   "workstreams": [
     {
+      "id": "08-open-market-tea",
+      "file": "08_OPEN_MARKET_TEA.todo",
+      "issueNumber": 8,
+      "issueNodeId": "I_kwDOU7Lwn88AAAABnCCBWQ",
+      "issueUrl": "https://github.com/Zanark/skill-library/issues/8",
+      "projectItemId": "PVTI_lAHOAe2wCs4BvDMhzhQH-60"
+    },
+    {
       "id": "01-development-journal",
       "file": "01_DEVELOPMENT_JOURNAL.todo",
       "issueNumber": 2,

@@ -76,7 +76,7 @@
         {
           "title": "clipfarm-leetcode",
           "name": "ClipFarm Editorial Core and Twenty-Skill Family",
-          "prompt": "Explain the current20source-pinned ClipFarm skills using skills/CLIPFARM.md, docs/CLIPFARM-SKILLS.md and docs/clipfarm-source-manifest.json. Preserve the explicit compatible external-checkout prerequisite, default14 versus 19additional installation boundary, full/draft evidence differences and normative-snapshot versus public-operator-derivative provenance. Do not claim the older bundled engine implements every current route.",
+          "prompt": "Explain the current20source-pinned ClipFarm skills using skills/CLIPFARM.md, docs/CLIPFARM-SKILLS.md and docs/clipfarm-source-manifest.json. Preserve the explicit compatible external-checkout prerequisite, default16 versus 19additional installation boundary, full/draft evidence differences and normative-snapshot versus public-operator-derivative provenance. Do not claim the older bundled engine implements every current route.",
           "children": [
             {
               "title": "clipfarm-color-grading",
@@ -230,8 +230,14 @@
     {
       "title": "market-research",
       "name": "Market Research Skill",
-      "prompt": "Document the NSE paper-trading research workflow using skills/nse-advisor/SKILL.md:17.",
+      "prompt": "Document market research and the separate local news-reader launcher; do not conflate an app launch with investment recommendations or preparation authority.",
       "children": [
+        {
+          "title": "open-market-tea",
+          "name": "Open Market Tea Locally",
+          "prompt": "Use skills/open-market-tea/SKILL.md and RUNBOOK.md to open the localhost reader with its separate Copilot-backed API. Reuse verified services, preserve prepared stories and the durable allowance, and disclose exhausted preparation. The skill is instruction-only; no app/runtime/credentials are bundled, no native model is started and no allowance/new edition is created.",
+          "children": []
+        },
         {
           "title": "nse-advisor",
           "name": "NSE Advisor",
