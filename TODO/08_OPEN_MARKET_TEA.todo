@@ -1,6 +1,6 @@
 # Local Market Tea launch skill
 
-Status: In Progress
+Status: Complete
 Milestone: Installed and published local-reader Copilot launch procedure
 Dependencies: Existing prepared Market Tea checkout and reviewed startup helpers
 Purpose: Let "open Market Tea" select the localhost reader with its existing Copilot API, without resetting budgets or disturbing an active edition.
@@ -25,6 +25,8 @@ Completion evidence:
 - Fresh actual1440/390 browser contexts reuse the existing services, request local API5100, match prepared Tea/ELI5 and Investor text and retain github-copilot/auto receipts. Current response136ready/64pending is a dated moving-window count.
 - Zero modifying requests/page errors; existing six-of-six durable budget bytes unchanged. No service restart, model invocation, preparation job, user-browser automation or OS-browser opening during qualification.
 - Technical source: skills/open-market-tea/RUNBOOK.md. Separate story source: docs/development-journal.md. No new reviewed PDF/offline technical-book or journal edition.
-- Existing Project19 item PVTI_lAHOAe2wCs4BvDMhzhQH-60 contains issue8. Final public payload, scoped publication and completed remote readback remain pending.
+- Release422b9e7d7da217484af7ad7a40cb7ee05ad697d5 reached remote main through the approved credential runner, without force. All464 staged public payload entries/42,978,920 bytes matched their Git blobs and catalogue hashes; both Git identities and provenance trailers verified.
+- Original issue8 is CLOSED/COMPLETED with this exact workstream body; existing Project19 item PVTI_lAHOAe2wCs4BvDMhzhQH-60 is Done. This evidence-only closeout follows source publication.
 Completion log:
 - 2026-12-10 - User explicitly requested creation, local installation, skill-library addition and push.
+- 2026-12-10 - First push failed on github.com DNS resolution after the local commit succeeded. Owner requested a retry; the ordinary push succeeded and independent remote-main readback matched422b9e7. No new generation, allowance reset or application restart.

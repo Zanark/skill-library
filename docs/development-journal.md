@@ -47,6 +47,13 @@ The numbered workstream retains a dedicated issue and an item in the existing
 Project; publication is recorded in its completion evidence rather than inferred
 from the installation.
 
+Publication briefly stopped at a different boundary. The local commit and its
+payload checks succeeded, but Git could not resolve github.com. Nothing had to
+be rebuilt or reinstalled. When the user asked to retry, an ordinary push
+published the same commit,422b9e7, and a separate remote-ref read confirmed it.
+The existing issue and Project item could then close against delivered source,
+rather than treating a saved local commit as a completed upload.
+
 Technical explanation: [the local launch runbook](../skills/open-market-tea/RUNBOOK.md).
 Evidence: [workstream08](../TODO/08_OPEN_MARKET_TEA.todo) and the separate
 [engineering ledger](../TODO/02_DEVELOPMENT_LEDGER.todo). The useful outcome is a
