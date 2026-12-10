@@ -32,7 +32,9 @@ dependencies are not installed by this skill.
    Never terminate an unknown listener or choose a replacement port silently.
 2. Read only the `Limit` and `Calls` fields of the selected checkout's existing
    `.local\copilot-writer\home\call-budget.json`; validate integer
-   `1 <= Limit <= 200` and `0 <= Calls <= Limit`. Do not modify the file.
+   `0 <= Limit <= 200` and nonnegative integer `Calls`. For positive limits,
+   require `Calls <= Limit`; `Limit:0` means an already-authorized continuous
+   application policy, not unused quota or zero recorded calls. Do not modify it.
    Never read, print, copy or publish credentials or full account configuration.
 3. If both services are the correct healthy local edition, reuse them. Inspect
    `GET http://127.0.0.1:5100/health` and
@@ -42,7 +44,9 @@ dependencies are not installed by this skill.
    No story, an upstream503 or missing receipt is not proof of working AI.
 4. Report `preparation.lastError`, pending/failed counts and budget exhaustion
    honestly. A full budget does not prevent reuse of prepared stories.
-   It does prevent promising fresh preparation.
+   It does prevent promising fresh preparation. For `Limit:0`, disclose that
+   preparation can continue without an application cap; Copilot account limits
+   still apply. A persistent preparation session does not remove them.
 
 ## Start only missing services
 
@@ -67,7 +71,8 @@ The existing preparation worker can consume the remaining authorized allowance;
 starting it is not a cache-only mode. If spending is prohibited for this
 invocation, do not start a missing API; report that boundary.
 
-Never pass `-InitializeBudget` or `-CallsAlreadyUsed`, increase an allowance,
+Never pass `-InitializeBudget`, `-CallsAlreadyUsed` or
+`-EnableContinuousPreparation`, increase/migrate an allowance,
 delete locks/state, create a new preparation job or reset attempts merely to
 open the app. A missing budget or sign-in needs explicit setup, not a guessed
 zero-spend history. Do not start `start-local-writer.ps1`, llama, Ollama or another

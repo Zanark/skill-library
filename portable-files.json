@@ -59,8 +59,8 @@
     },
     {
       "path": "TODO\\08_OPEN_MARKET_TEA.todo",
-      "bytes": 3514,
-      "sha256": "d82fb358acf18dcea57bc2030788bea1a53cd672bc8c6e87ad959e1fc1c6fd88"
+      "bytes": 4330,
+      "sha256": "a77cd77ea03c0ecdea9d6683ade39c3053a37f464fc7416b8bf2b37c36f6dd1e"
     },
     {
       "path": "TODO\\GITHUB-TRACKING.json",
@@ -69,8 +69,8 @@
     },
     {
       "path": "docs\\CATALOGUE.md",
-      "bytes": 12627,
-      "sha256": "13cf8a09f46b3d32c29adb29097d9ded9c12b4280b4ed628e55d0671798c2124"
+      "bytes": 12700,
+      "sha256": "0cfe720fe58656bc1e212cdd875e61b5f60bab01b059feffb67d4d72d4d94eb8"
     },
     {
       "path": "docs\\CLIPFARM-SKILLS.md",
@@ -159,8 +159,8 @@
     },
     {
       "path": "docs\\catalogue.json",
-      "bytes": 19128,
-      "sha256": "713aa9e32626e2442ec10abab0cd85c7b7796f0cfdba7cffc1d70f38df0390f9"
+      "bytes": 19210,
+      "sha256": "74fcc381b1ec3d934331a899eb9df00671b5dd4a0660d4a53400ffe430f749d0"
     },
     {
       "path": "docs\\clipfarm-source-manifest.json",
@@ -169,8 +169,8 @@
     },
     {
       "path": "docs\\development-journal.md",
-      "bytes": 3858,
-      "sha256": "c34a599a918600b4bc09b06fc014798de43b453e462af6a7f50390d1e16f1ef7"
+      "bytes": 4883,
+      "sha256": "e4872d1a504c9cfe493c457fd8767114502b70e6b611880037b9dd62f330a7e7"
     },
     {
       "path": "examples\\context-mesh\\CONTEXT-MESH.md",
@@ -2009,18 +2009,18 @@
     },
     {
       "path": "skills\\open-market-tea\\README.md",
-      "bytes": 1713,
-      "sha256": "02ab8dd8e4b4293d1bc7d4460432c321c5cbc9eb627cc4e3ecab5125b8ee4fd6"
+      "bytes": 1929,
+      "sha256": "8677c076f99278742a0f1ef1693bd0ed15fda478a4b9fd8a47ea750739a639d8"
     },
     {
       "path": "skills\\open-market-tea\\RUNBOOK.md",
-      "bytes": 8249,
-      "sha256": "ce5d246d63f962945a65cd659fa66a3d833e5ef5b7dd3a6e4a0e81f93b61d41f"
+      "bytes": 9861,
+      "sha256": "d184fa1958c1a4ba4032c1f77935440f1c95410cf119219b232f572de2780c90"
     },
     {
       "path": "skills\\open-market-tea\\SKILL.md",
-      "bytes": 6200,
-      "sha256": "a029a0979425a4a6583b15ff857cd68c2249aa65af79495eb76f1dec396f9944"
+      "bytes": 6587,
+      "sha256": "447cd3aa1a58a2f9f06b7743d56abe5369ad472638902b8fb8a95a02f23ba609"
     },
     {
       "path": "skills\\repository-retirement\\README.md",
@@ -2275,7 +2275,7 @@
     {
       "path": "source-inventory.json",
       "bytes": 14499,
-      "sha256": "bf719a8a6852bf9180f4b83abfeceb65af696d5890135f4056b26dae696bdd5f"
+      "sha256": "c80044244dc123d36c78abfae577feb3475588a0d8533c272532ac39a3a78262"
     },
     {
       "path": "support-provenance.json",

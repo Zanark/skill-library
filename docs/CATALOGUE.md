@@ -101,7 +101,8 @@ local attribution, GitHub authentication and push authority remain distinct.
 
 Say "open Market Tea" to reuse or start the localhost reader and its existing
 Copilot-backed API. Preserves the active edition, archived stories and durable
-call limits; reports exhausted preparation instead of renewing it. Requires
+call policy, including an already-selected continuous `Limit:0`; reports
+exhausted bounded preparation instead of renewing or migrating it. Requires
 the separate prepared application checkout and signed-in Copilot CLI, not a
 native model or GitHub Pages. See [installation and runbook](../skills/open-market-tea/README.md).
 

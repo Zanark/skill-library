@@ -36,3 +36,6 @@ machine. The default local lane is documented in the skill.
 **Local is not offline inference.** Copilot uses remote account quota. Exhausted
 allowances stay exhausted; prepared stories remain readable. This skill does
 not prepare a fresh edition, switch to a native model or open GitHub Pages.
+An existing `Limit:0` policy permits ongoing preparation without an application
+call cap. The launcher preserves it; opening the app never selects/migrates that
+policy or removes Copilot subscription/rate limits.

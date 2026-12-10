@@ -51,6 +51,31 @@ invented read-only helper flag. A request that prohibits spending can reuse a
 healthy existing instance, but cannot start this missing worker as though it
 were guaranteed cache-only. Renewing a budget requires a separate scoped decision.
 
+### Changed application policy: zero is not a renewed allowance
+
+The December10 application correction supports `Limit:0` for explicitly selected
+ongoing Tea/ELI5 and independent stock-analysis preparation. `Calls` remains the
+recorded invocation total and can exceed200; zero does not mean no expenditure.
+The helper preserves a dedicated isolated session UUID and both queues share a
+serialized provider slot. Account authentication, rate and subscription limits
+remain external stopping conditions.
+
+An ordinary open request may reuse that existing policy or start the missing API
+with its saved `-MaxPreparations 0`. It must not pass the application's separate
+`-EnableContinuousPreparation` migration flag. The application owns the explicit
+migration, old-ledger backup and retained expenditure; the launcher owns none of
+those spending decisions. Positive saved limits retain their original bounds.
+Missing/null/fractional ledger fields remain invalid, not default zero.
+
+The actual application rollout preserved its prior six calls while migrating
+the application cap to zero, retained a complete stopped-state backup and
+imported one reviewed exact-source analysis. Actual1440/390browser contexts read
+the Pavan Kapoor story's Tea/ELI5 and ONGC/IOC/HAL conditional receipt against
+API5100/reader3101 without modifying requests. These are application rollout
+observations, not a new inference or service restart performed by this launch
+skill. See application source `e00390e` and its living chapters4/8; broader
+output quality and all-future-story coverage are not established.
+
 ## Resolution and side effects
 
 An explicit checkout path wins over `MARKET_TEA_ROOT`. Only the default known

@@ -5,6 +5,22 @@ Earlier library work remains in its dated development ledger; this entry does
 not claim to reconstruct unseen conversations. Canonical source only: no new
 reviewed journal PDF or offline book edition accompanies this update.
 
+## 2026-12-10 - The front door must recognize the application's new policy
+
+The application's next correction changed an assumption in the launcher. Stock
+reasoning had been waiting behind a moving Tea backlog; the application now
+allows an explicitly chosen ongoing preparation policy. Its durable ledger uses
+zero as the application cap while retaining every recorded call. The original
+launcher would have rejected that legitimate state as an invalid allowance.
+
+The correction is deliberately smaller than the application migration. Opening
+may preserve and reuse the saved zero, but cannot select it, reset its usage or
+pass the helper's separate continuous-policy migration flag. A positive saved
+limit still means exactly what it did before. The runbook now distinguishes
+that policy from provider quota: a familiar persistent Copilot conversation
+does not make the account unlimited. No application, credentials, publisher
+content or sibling context store is copied into this instruction-only skill.
+
 ## 2026-12-10 - A familiar request becomes a safe front door
 
 The user wanted a small convenience: ask to open Market Tea and arrive at the

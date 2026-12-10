@@ -235,7 +235,7 @@
         {
           "title": "open-market-tea",
           "name": "Open Market Tea Locally",
-          "prompt": "Use skills/open-market-tea/SKILL.md and RUNBOOK.md to open the localhost reader with its separate Copilot-backed API. Reuse verified services, preserve prepared stories and the durable allowance, and disclose exhausted preparation. The skill is instruction-only; no app/runtime/credentials are bundled, no native model is started and no allowance/new edition is created.",
+          "prompt": "Use skills/open-market-tea/SKILL.md and RUNBOOK.md to open the localhost reader with its separate Copilot-backed API. Reuse verified services, preserve prepared stories and the existing bounded or Limit:0 continuous application policy, and disclose provider limits. Never migrate or renew spending merely to open. The skill is instruction-only; no app/runtime/credentials are bundled, no native model is started and no allowance/new edition is created.",
           "children": []
         },
         {
