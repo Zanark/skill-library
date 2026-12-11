@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10789,
-      "sha256": "41a2da3c2d032e84b73e0a683d3707555325fbd5534b24a8fc4e0dba8ae56c4f"
+      "bytes": 10932,
+      "sha256": "6b919d65ac40a5abd60bffe073f63052d5c9a3d1b10529e56e4e6d0cf8bcd90f"
     },
     {
       "path": "TODO\\00_INDEX.todo",
@@ -59,8 +59,8 @@
     },
     {
       "path": "TODO\\08_OPEN_MARKET_TEA.todo",
-      "bytes": 4330,
-      "sha256": "a77cd77ea03c0ecdea9d6683ade39c3053a37f464fc7416b8bf2b37c36f6dd1e"
+      "bytes": 4629,
+      "sha256": "81e1ac581c2a95cb5238c6c44b7c159c848f15ab28f4f959bb63369439d9ff63"
     },
     {
       "path": "TODO\\GITHUB-TRACKING.json",
@@ -69,13 +69,13 @@
     },
     {
       "path": "docs\\CATALOGUE.md",
-      "bytes": 12700,
-      "sha256": "0cfe720fe58656bc1e212cdd875e61b5f60bab01b059feffb67d4d72d4d94eb8"
+      "bytes": 12931,
+      "sha256": "ae1cab64c91d84a61babf018cfd90ad87d476a0eeee91998afb3a9b1669d1354"
     },
     {
       "path": "docs\\CLIPFARM-SKILLS.md",
       "bytes": 5059,
-      "sha256": "31ae333f8faefae74b4ede9065e75f10d20480baf38a54c822edd800ba98f558"
+      "sha256": "fc6d5399043db41f422eafda29017fcd3aa34df49ccfdaf63a9c00482df8ef1b"
     },
     {
       "path": "docs\\CONTEXT-MESH-DISCOVERY.md",
@@ -99,8 +99,8 @@
     },
     {
       "path": "docs\\PORTABILITY.md",
-      "bytes": 16930,
-      "sha256": "55831908052fbbcfac7b5bd77163371f7f3fbd85b0379f220f853e78ff7c68df"
+      "bytes": 17142,
+      "sha256": "6ea3fa845335a2d532a131fbae18077b3b4fef9419a6e2b007c0349c3b2b0998"
     },
     {
       "path": "docs\\PROVENANCE.md",
@@ -110,12 +110,12 @@
     {
       "path": "docs\\README.md",
       "bytes": 2420,
-      "sha256": "811c6333d617aafa604edc5232877f10dbd7bb1b7ae6b59c4c5a9ce432d5f6d2"
+      "sha256": "d8c4395399dfd199b6f6caeb18a23e95b72005479365807303e44c2ac524bf52"
     },
     {
       "path": "docs\\SKILL-RELATIONSHIPS.md",
-      "bytes": 10074,
-      "sha256": "d4d5e355d706321ffb5e42d0fed1f68d69c2cb238cf7d194c8d19360cee6e5c0"
+      "bytes": 10291,
+      "sha256": "6304326cb3746a9c59a15943ddf5bde99954ea35831a8056c63a3cc9e08aad5e"
     },
     {
       "path": "docs\\assets\\category-context.svg",
@@ -159,8 +159,8 @@
     },
     {
       "path": "docs\\catalogue.json",
-      "bytes": 19210,
-      "sha256": "74fcc381b1ec3d934331a899eb9df00671b5dd4a0660d4a53400ffe430f749d0"
+      "bytes": 19590,
+      "sha256": "e8a75c6d0609216503e53e375446a6fa5f8e5bf303b2d8a543f4690879d12feb"
     },
     {
       "path": "docs\\clipfarm-source-manifest.json",
@@ -169,8 +169,8 @@
     },
     {
       "path": "docs\\development-journal.md",
-      "bytes": 4883,
-      "sha256": "e4872d1a504c9cfe493c457fd8767114502b70e6b611880037b9dd62f330a7e7"
+      "bytes": 5332,
+      "sha256": "e71bf805e16ec9f9b7c107a0caa41c2e42db09d87b5bd2605b2435366a731789"
     },
     {
       "path": "examples\\context-mesh\\CONTEXT-MESH.md",
@@ -2183,6 +2183,21 @@
       "sha256": "6a495bbd365e267f816d9a1b81b24cb79e1707f4c2918a5a13ff63af90abe14c"
     },
     {
+      "path": "skills\\sync-market-tea\\README.md",
+      "bytes": 707,
+      "sha256": "aee4cec62fc4d81b2ce44afa9618317945b748b65b9e4e3aa1c5389555c0ea76"
+    },
+    {
+      "path": "skills\\sync-market-tea\\RUNBOOK.md",
+      "bytes": 1397,
+      "sha256": "a8d0eb14d0ce69a1598891722c2d107e168b391cc26c8a62647e2ed9191a36f9"
+    },
+    {
+      "path": "skills\\sync-market-tea\\SKILL.md",
+      "bytes": 2082,
+      "sha256": "d461b218f8eaa24c73bb2fa03e745ebe8c7d30777670a944d661ea53ab6a5e13"
+    },
+    {
       "path": "skills\\technical-book-authoring\\README.md",
       "bytes": 4900,
       "sha256": "04ba07835fddc120a27ae9d8bac1d8d4bde9bd61c1d72704cac338593b623e1a"
@@ -2274,8 +2289,8 @@
     },
     {
       "path": "source-inventory.json",
-      "bytes": 14499,
-      "sha256": "c80044244dc123d36c78abfae577feb3475588a0d8533c272532ac39a3a78262"
+      "bytes": 14958,
+      "sha256": "86b3afba0c06bf464c567bf273d3712c629311e56c4dc5f6baac147179ec1f7b"
     },
     {
       "path": "support-provenance.json",

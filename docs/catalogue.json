@@ -230,12 +230,18 @@
     {
       "title": "market-research",
       "name": "Market Research Skill",
-      "prompt": "Document market research and the separate local news-reader launcher; do not conflate an app launch with investment recommendations or preparation authority.",
+      "prompt": "Document market research, the local news-reader launcher and the read-only Pages comparison. Launching or comparing does not grant preparation or editorial publication authority.",
       "children": [
         {
           "title": "open-market-tea",
           "name": "Open Market Tea Locally",
           "prompt": "Use skills/open-market-tea/SKILL.md and RUNBOOK.md to open the localhost reader with its separate Copilot-backed API. Reuse verified services, preserve prepared stories and the existing bounded or Limit:0 continuous application policy, and disclose provider limits. Never migrate or renew spending merely to open. The skill is instruction-only; no app/runtime/credentials are bundled, no native model is started and no allowance/new edition is created.",
+          "children": []
+        },
+        {
+          "title": "sync-market-tea",
+          "name": "Compare Market Tea with Live Pages",
+          "prompt": "Use skills/sync-market-tea/SKILL.md and RUNBOOK.md to compare the live Pages Brief with the prepared local API by exact source identity and draft readiness. Do not publish or export drafts.",
           "children": []
         },
         {

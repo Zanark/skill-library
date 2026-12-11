@@ -106,9 +106,15 @@ exhausted bounded preparation instead of renewing or migrating it. Requires
 the separate prepared application checkout and signed-in Copilot CLI, not a
 native model or GitHub Pages. See [installation and runbook](../skills/open-market-tea/README.md).
 
+### sync-market-tea
+
+Compare prepared local stories with the live Pages RSS Brief. This
+[preflight skill](../skills/sync-market-tea/README.md) reports exact-source
+overlap and readiness without uploading drafts or changing Pages.
+
 ### ClipFarm - current twenty-skill family
 
-Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the default16-entry install reports19additional copies as skipped.
+Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the default17-entry install reports19additional copies as skipped.
 
 | # | Skill | Purpose |
 |---|---|---|
@@ -146,7 +152,7 @@ The Copilot Speak plugin skill that routes requests for spoken output to a local
 An explicitly opted-in local speaking face for the current agent session, with
 session-owned heads, offline voices and shared-manager ownership boundaries.
 This repository holds the skill copy and its setup guide, not the Verona
-application, models or runtime environment. It is not part of the 16-entry bulk
+application, models or runtime environment. It is not part of the 17-entry bulk
 installation inventory. See [the copy and setup guide](../skills/verona/README.md).
 Reading or installing it does not activate narration or recording.
 

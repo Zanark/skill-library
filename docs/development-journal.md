@@ -5,6 +5,14 @@ Earlier library work remains in its dated development ledger; this entry does
 not claim to reconstruct unseen conversations. Canonical source only: no new
 reviewed journal PDF or offline book edition accompanies this update.
 
+## 2026-12-12 - Put the Pages comparison beside the launcher
+
+The Market Tea project had shipped an installable comparison skill, but the
+shared library still offered only the launcher. Promote the exact project skill
+into the default installer and document its separate tool dependency. Local
+preparation, live Pages overlap and approval to publish remain three different
+things; adding the library copy does not change the public reader.
+
 ## 2026-12-10 - The front door must recognize the application's new policy
 
 The application's next correction changed an assumption in the launcher. Stock

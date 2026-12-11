@@ -1,6 +1,6 @@
 # Portable skills and private migration
 
-The public repository contains 35 inventory-listed definitions: 16 default bulk
+The public repository contains 36 inventory-listed definitions: 17 default bulk
 entries and 19 additional current-checkout ClipFarm skills, with operating docs,
 and the implementation projects behind Context Mesh, ClipFarm, Documentation
 Mesh and Speak. It does **not** contain private conversations, recordings, career
@@ -34,8 +34,8 @@ python .\scripts\install_skill_library.py --clipfarm-root "D:\Work\ClipFarm"
 ```
 
 See [the twenty-skill setup and source boundary](CLIPFARM-SKILLS.md).
-Without that flag the 16-entry default is installed and the
-19 additional definitions are reported as skipped. With it, 35 inventory
+Without that flag the 17-entry default is installed and the
+19 additional definitions are reported as skipped. With it, 36 inventory
 definitions are installed. The external checkout and its dependencies are
 never copied, installed or modified by this option.
 
@@ -76,6 +76,7 @@ This copy-only template does not enable tools by itself.
 | folder-heatmap | Python standard-library scanner, self-contained HTML renderer, docs and synthetic tests | Python 3.10+ and a browser; generated reports contain private local paths |
 | nse-advisor | Complete research/paper-trading instructions | Live research tools and user-provided data; no market-data service is bundled |
 | open-market-tea | Local-reader launch instructions and source-backed runbook | Separate prepared Market Tea checkout, Node/npm, .NET10, authenticated standalone Copilot CLI and existing durable allowance; remote inference is not bundled |
+| sync-market-tea | Read-only comparison instructions and runbook | Prepared Market Tea checkout containing the comparison tool, its browser dependencies and a healthy local API; no data or runtime is bundled |
 | speak | MCP server, dependency lockfile, plugin metadata and registration template | Windows PowerShell/SAPI and available local voices |
 
 Documentation Mesh's executable is self-contained: running it needs no Python,
