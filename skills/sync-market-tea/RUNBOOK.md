@@ -3,7 +3,7 @@
 Use the [local launcher](../open-market-tea/README.md) when asked to open the
 prepared reader. For comparison only, reuse the healthy localhost API without
 launching the reader or starting preparation. Check that the selected application
-checkout includes the [comparison tool at its original source revision](https://github.com/Zanark/SpillTheMarketTea/blob/cb5e385bc1ad34cb148c71f5274420e4f4b483e9/tools/compare-public-tea.mjs).
+checkout includes the [review and staging tool](https://github.com/Zanark/SpillTheMarketTea/blob/17ba523c4c9b4220cbd17b76d16273b3e50e297c/tools/compare-public-tea.mjs).
 A checkout without that tool cannot run this preflight. Do not switch, reset,
 or replace an active application checkout to make the tool available.
 
@@ -15,6 +15,8 @@ to the exact URL; changed source text is not eligible even if a local draft
 exists. Readiness means both local Tea and ELI5 are available, not that the
 draft is cleared for release. An unreadable public deck means unknown overlap.
 
-The report contains URLs and counts, not source text or drafts. Installing or
-running the skill does not alter Pages. Any eventual editorial overlay needs
-separate publication review and must preserve plain RSS for nonmatches.
+The default report contains URLs and counts, not source text or drafts.
+`--review` creates a private candidate file; `--stage public-tea-approved.json`
+rechecks an operator-reviewed digest list before writing the public bundle.
+Only the reviewed bundle is committed and pushed to Market Tea `main`.
+Confirm the exact Pages run and live rendering; unmatched stories keep RSS.

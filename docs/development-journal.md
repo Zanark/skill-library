@@ -5,6 +5,13 @@ Earlier library work remains in its dated development ledger; this entry does
 not claim to reconstruct unseen conversations. Canonical source only: no new
 reviewed journal PDF or offline book edition accompanies this update.
 
+## 2026-12-12 - Extend Market Tea sync beyond comparison
+
+The owner clarified that sync should reach Pages, not stop at a report.
+The pinned companion now includes the application's reviewed overlay release
+path. Ordinary comparison stays read-only, and a prepared match still needs
+publication review before its exact digest can enter the public bundle.
+
 ## 2026-12-12 - Put the Pages comparison beside the launcher
 
 The Market Tea project had shipped an installable comparison skill, but the

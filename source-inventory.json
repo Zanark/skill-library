@@ -287,11 +287,11 @@
   },
   {
     "name": "sync-market-tea",
-    "source": "git:Zanark/SpillTheMarketTea@cb5e385bc1ad34cb148c71f5274420e4f4b483e9:.github/skills/sync-market-tea/SKILL.md",
+    "source": "git:Zanark/SpillTheMarketTea@17ba523c4c9b4220cbd17b76d16273b3e50e297c:.github/skills/sync-market-tea/SKILL.md",
     "destination": "skills\\sync-market-tea\\SKILL.md",
-    "sha256": "d461b218f8eaa24c73bb2fa03e745ebe8c7d30777670a944d661ea53ab6a5e13",
+    "sha256": "6c2e02d7f237958fb5994324d6214ec115648810f9ed6b3ed2b24d3b684d4d7d",
     "sourceRepository": "Zanark/SpillTheMarketTea",
-    "sourceCommit": "cb5e385bc1ad34cb148c71f5274420e4f4b483e9",
+    "sourceCommit": "17ba523c4c9b4220cbd17b76d16273b3e50e297c",
     "documentationProfile": "runbook"
   },
   {

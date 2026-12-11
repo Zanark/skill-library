@@ -230,7 +230,7 @@
     {
       "title": "market-research",
       "name": "Market Research Skill",
-      "prompt": "Document market research, the local news-reader launcher and the read-only Pages comparison. Launching or comparing does not grant preparation or editorial publication authority.",
+      "prompt": "Document market research, the local news-reader launcher, Pages comparison and reviewed Pages release. Launching or comparing does not grant preparation or publication authority.",
       "children": [
         {
           "title": "open-market-tea",
@@ -241,7 +241,7 @@
         {
           "title": "sync-market-tea",
           "name": "Compare Market Tea with Live Pages",
-          "prompt": "Use skills/sync-market-tea/SKILL.md and RUNBOOK.md to compare the live Pages Brief with the prepared local API by exact source identity and draft readiness. Do not publish or export drafts.",
+          "prompt": "Use skills/sync-market-tea/SKILL.md and RUNBOOK.md to compare the live Pages Brief with the prepared local API and publish only exact matches reviewed by digest. Comparison-only does not publish.",
           "children": []
         },
         {

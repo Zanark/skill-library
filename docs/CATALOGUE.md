@@ -109,8 +109,8 @@ native model or GitHub Pages. See [installation and runbook](../skills/open-mark
 ### sync-market-tea
 
 Compare prepared local stories with the live Pages RSS Brief. This
-[preflight skill](../skills/sync-market-tea/README.md) reports exact-source
-overlap and readiness without uploading drafts or changing Pages.
+[skill](../skills/sync-market-tea/README.md) reports exact-source overlap in
+compare-only mode; sync mode publishes only reviewed matches.
 
 ### ClipFarm - current twenty-skill family
 

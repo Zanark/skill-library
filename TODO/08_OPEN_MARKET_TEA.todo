@@ -13,7 +13,7 @@ Tasks:
 - Install only the requested personal entry; verify exact bytes and enabled discovery.
 - Qualify healthy-service reuse in an isolated browser without generating or resetting state.
 - Reconcile library catalogues, hashes, issue/Project identity and public payload; commit/push only this scoped addition.
-- Include the separate read-only Pages comparison companion in the shared library; keep its executable in the Market Tea project.
+- Include the separate Pages comparison and reviewed release companion in the shared library; keep its executable in the Market Tea project.
 Acceptance criteria:
 - Natural-language trigger identifies the local Copilot-backed reader, not Pages or the parked native model.
 - Existing stories, saves, process ownership and durable calls/attempts survive; no implicit new preparation job.
@@ -29,6 +29,7 @@ Completion evidence:
 - Release422b9e7d7da217484af7ad7a40cb7ee05ad697d5 reached remote main through the approved credential runner, without force. All464 staged public payload entries/42,978,920 bytes matched their Git blobs and catalogue hashes; both Git identities and provenance trailers verified.
 - Original issue8 is CLOSED/COMPLETED with this exact workstream body; existing Project19 item PVTI_lAHOAe2wCs4BvDMhzhQH-60 is Done. This evidence-only closeout follows source publication.
 Completion log:
+- 2026-12-12 - Updated the pinned companion to support reviewed release by exact digest. Unapproved drafts are never emitted by the release path.
 - 2026-12-12 - Added the source-pinned sync-market-tea companion and its runbook to the default install. Comparison is preflight only; no editorial or app deployment.
 - 2026-12-10 - Application maintenance adds an explicitly selected continuous Limit:0 policy. Update the launch contract to accept that existing ledger with preserved nonnegative integer Calls and pass its actual saved zero. Ordinary opening must never pass -EnableContinuousPreparation or migrate/renew spending. Positive limits retain their bounds. Canonical/installed SHA256447cd3aa matches;35-entry validator,464-entry portable payload and whitespace checks pass. CLI discovery confirms enabled/personal-copilot; an unrelated pre-existing career-forensics description-length error remains outside scope. This skill update does not restart a service or invoke Copilot.
 - 2026-12-10 - User explicitly requested creation, local installation, skill-library addition and push.

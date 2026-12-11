@@ -118,7 +118,8 @@ checks. Browser-only Pages and new frozen-edition preparation are different task
 
 `sync-market-tea` reuses that launcher only when asked to open the reader. Its
 separate preflight reads the live Pages RSS Brief and compares it with the
-existing local API. Matching is not publication approval.
+existing local API. Sync publishes only digest-reviewed matches through the
+Market Tea repository. Matching is not publication approval.
 
 ### Documentation Mesh distinction
 

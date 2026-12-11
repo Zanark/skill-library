@@ -122,7 +122,7 @@ See [the complete 20-skill ClipFarm family](skills/CLIPFARM.md) and
 | [`nse-advisor`](skills/nse-advisor/README.md) | Research NSE stocks and paper-trading ideas |
 | [`stonks-sniper-report`](skills/stonks-sniper-report/README.md) | Understand a holding through separate ELI5, Simple and Technical sections with conditional guidance |
 | [`open-market-tea`](skills/open-market-tea/README.md) | Open the localhost news reader with its existing Copilot-backed API; preserve stories and spending limits |
-| [`sync-market-tea`](skills/sync-market-tea/README.md) | Compare locally prepared stories with the live Pages RSS Brief without publishing |
+| [`sync-market-tea`](skills/sync-market-tea/README.md) | Compare locally prepared stories with Pages and publish reviewed exact matches |
 
 ## Voice and presence
 

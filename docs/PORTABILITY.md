@@ -76,7 +76,7 @@ This copy-only template does not enable tools by itself.
 | folder-heatmap | Python standard-library scanner, self-contained HTML renderer, docs and synthetic tests | Python 3.10+ and a browser; generated reports contain private local paths |
 | nse-advisor | Complete research/paper-trading instructions | Live research tools and user-provided data; no market-data service is bundled |
 | open-market-tea | Local-reader launch instructions and source-backed runbook | Separate prepared Market Tea checkout, Node/npm, .NET10, authenticated standalone Copilot CLI and existing durable allowance; remote inference is not bundled |
-| sync-market-tea | Read-only comparison instructions and runbook | Prepared Market Tea checkout containing the comparison tool, its browser dependencies and a healthy local API; no data or runtime is bundled |
+| sync-market-tea | Read-only comparison and reviewed release instructions | Prepared Market Tea checkout containing the release tool, its browser dependencies and a healthy local API; no data or runtime is bundled |
 | speak | MCP server, dependency lockfile, plugin metadata and registration template | Windows PowerShell/SAPI and available local voices |
 
 Documentation Mesh's executable is self-contained: running it needs no Python,
