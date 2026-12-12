@@ -34,6 +34,11 @@ class ClipFarmCopyTests(unittest.TestCase):
         entries = [
             {"name": "clipfarm-leetcode"},
             {"name": "clipfarm-cinematic-music-video", "installation": "clipfarm-checkout"},
+            {
+                "name": "clipfarm-clean-old-exports",
+                "installation": "clipfarm-checkout",
+                "checkoutRequirements": ["clipfarm/export_cleanup.py", "skills/guide.md"],
+            },
         ]
         for entry in entries:
             path = repository / "skills" / entry["name"] / "SKILL.md"
@@ -48,12 +53,14 @@ class ClipFarmCopyTests(unittest.TestCase):
         (repository / "source-inventory.json").write_text(json.dumps(entries), encoding="utf-8")
         return repository
 
-    def checkout(self, root):
+    def checkout(self, root, *, include_cleanup=True):
         checkout = root / "current ClipFarm"
         for name in ("pyproject.toml", "AGENTS.md", "clipfarm/__main__.py", "clipfarm/grading_cli.py", "skills/guide.md"):
             path = checkout / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text("external source must stay unchanged", encoding="utf-8")
+        if include_cleanup:
+            (checkout / "clipfarm" / "export_cleanup.py").write_text("fixture, never executed", encoding="utf-8")
         return checkout
 
     def test_default_preserves_legacy_route_and_reports_checkout_entries_skipped(self):
@@ -63,9 +70,13 @@ class ClipFarmCopyTests(unittest.TestCase):
             with patch.object(installer, "ROOT", repository):
                 result = installer.install(root / "runtime", root / "installed")
             self.assertEqual(result["installedSkills"], 1)
-            self.assertEqual(result["skippedSkillsRequiringClipFarmCheckout"], ["clipfarm-cinematic-music-video"])
+            self.assertEqual(result["skippedSkillsRequiringClipFarmCheckout"], [
+                "clipfarm-cinematic-music-video", "clipfarm-clean-old-exports",
+            ])
+            self.assertEqual(result["skippedSkillsMissingClipFarmSupport"], {})
             self.assertTrue((root / "runtime" / "clipfarm" / "source.txt").is_file())
             self.assertFalse((root / "installed" / "clipfarm-cinematic-music-video").exists())
+            self.assertFalse((root / "installed" / "clipfarm-clean-old-exports").exists())
 
     def test_explicit_checkout_binds_all_copies_without_copying_or_changing_application(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -75,9 +86,10 @@ class ClipFarmCopyTests(unittest.TestCase):
             before = {p.relative_to(checkout): p.read_bytes() for p in checkout.rglob("*") if p.is_file()}
             with patch.object(installer, "ROOT", repository):
                 result = installer.install(root / "runtime", root / "installed", clipfarm_root=checkout)
-                self.assertEqual(result["installedSkills"], 2)
+                self.assertEqual(result["installedSkills"], 3)
                 self.assertEqual(result["skippedSkillsRequiringClipFarmCheckout"], [])
-                for name in ("clipfarm-leetcode", "clipfarm-cinematic-music-video"):
+                self.assertEqual(result["skippedSkillsMissingClipFarmSupport"], {})
+                for name in ("clipfarm-leetcode", "clipfarm-cinematic-music-video", "clipfarm-clean-old-exports"):
                     text = (root / "installed" / name / "SKILL.md").read_text(encoding="utf-8")
                     self.assertIn(str(checkout), text)
                     self.assertNotIn("__CLIPFARM_ROOT__", text)
@@ -89,6 +101,20 @@ class ClipFarmCopyTests(unittest.TestCase):
             self.assertFalse((root / "runtime" / "clipfarm").exists())
             self.assertFalse((checkout / ".venv").exists())
             self.assertEqual(before, {p.relative_to(checkout): p.read_bytes() for p in checkout.rglob("*") if p.is_file()})
+
+    def test_existing_checkout_without_cleanup_skips_only_that_skill(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            repository = self.repository(root)
+            checkout = self.checkout(root, include_cleanup=False)
+            with patch.object(installer, "ROOT", repository):
+                result = installer.install(root / "runtime", root / "installed", clipfarm_root=checkout)
+            self.assertEqual(result["installedSkills"], 2)
+            self.assertEqual(result["skippedSkillsRequiringClipFarmCheckout"], [])
+            self.assertEqual(result["skippedSkillsMissingClipFarmSupport"], {
+                "clipfarm-clean-old-exports": ["clipfarm/export_cleanup.py"],
+            })
+            self.assertFalse((root / "installed" / "clipfarm-clean-old-exports").exists())
 
     def test_incomplete_checkout_fails_before_runtime_or_skill_writes(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -131,6 +157,14 @@ class ClipFarmCopyTests(unittest.TestCase):
             self.assertNotIn("implementation", path.parts)
             self.assertFalse(any(p in {".agent-context", ".clipfarm", ".env", "results", ".venv"} for p in path.parts))
             self.assertEqual(hashlib.sha256((ROOT / path).read_bytes()).hexdigest(), row["publishedSha256"])
+        name = "clipfarm-clean-old-exports"
+        self.assertNotIn(name, manifest["skills"])
+        row = inventory[name]
+        self.assertTrue(row["source"].startswith("working-tree:Zanark/ClipFarm:"))
+        self.assertNotIn("sourceCommit", row)
+        directory = ROOT / "skills" / name
+        self.assertEqual(hashlib.sha256((directory / "SKILL.md").read_bytes()).hexdigest(), row["sha256"])
+        self.assertFalse((directory / "implementation").exists())
 
     @unittest.skipUnless(shutil.which("pwsh"), "PowerShell 7 exercises the real documentation validator")
     def test_runbook_profile_does_not_require_five_duplicate_pages(self):

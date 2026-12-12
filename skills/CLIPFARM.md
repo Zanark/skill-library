@@ -1,8 +1,13 @@
-# ClipFarm skill family - 20 current source snapshots
+# ClipFarm skill family - 21 entries
 
-Canonical source: `Zanark/ClipFarm` at `80abfbbd20cf50b86f02cba4e8069dda73fbb19a`. The source repository is private; access is separate. This public copy contains skills/docs and a generic lyric-clock reference, not the current private application, media or context.
+The original 20 snapshots are pinned to `Zanark/ClipFarm` commit
+`80abfbbd20cf50b86f02cba4e8069dda73fbb19a`. The cleanup skill is a separately
+hash-recorded working-tree snapshot. Access to the private upstream is
+separate; the current application, media and context are not included here.
 
-Use [explicit current-checkout setup](../docs/CLIPFARM-SKILLS.md). The library's default legacy bulk install remains11skills; supplying a compatible ClipFarm checkout adds19entries around its existing editorial core.
+Use [explicit current-checkout setup](../docs/CLIPFARM-SKILLS.md). With a
+fully compatible ClipFarm checkout, the library adds 20 definitions around
+its default install. Cleanup is skipped if its checkout support is absent.
 
 | # | Skill | Purpose |
 |---|---|---|
@@ -26,4 +31,6 @@ Use [explicit current-checkout setup](../docs/CLIPFARM-SKILLS.md). The library's
 | 18 | [clipfarm-ab-review-landscape](clipfarm-ab-review-landscape/README.md) | Matched-time original/graded side-by-side review film |
 | 19 | [clipfarm-cinematic-music-video](clipfarm-cinematic-music-video/README.md) | Full-song cinematic story with full lyric/progress/media review |
 | 20 | [clipfarm-cinematic-music-draft](clipfarm-cinematic-music-draft/README.md) | Clearly labelled full-song early concept/proxy with sampled review |
-All SKILL.md snapshots are byte-identical to the pinned source. Explanatory runbooks may omit private production-history introductions; the source manifest records both hashes and the transformation. This is20skills, not20video formats.
+| 21 | [clipfarm-clean-old-exports](clipfarm-clean-old-exports/README.md) | Preview and explicitly apply seven-day local export cleanup with console reporting |
+
+These are 21 skills, not 21 video layouts. The 16 layout entries are unchanged.

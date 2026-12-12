@@ -129,9 +129,12 @@ an upload.
 with photos, ordered carousels and Reels. Uses a separate version 2 uploader
 checkout and keeps account checks, delivery hashes and local receipts intact.
 
-### ClipFarm - current twenty-skill family
+### ClipFarm - current 21-skill family
 
-Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the 20-entry default install reports 19 additional copies as skipped.
+Two core entry points, 16 format/study/review skills, two cinematic review
+modes, and one maintenance skill are documented below. Use
+[explicit current-checkout setup](CLIPFARM-SKILLS.md) for the complete family;
+the default install reports 20 checkout-dependent entries as skipped.
 
 | # | Skill | Purpose |
 |---|---|---|
@@ -155,6 +158,7 @@ Two core entry points,16format/study/review skills and two cinematic review mode
 | 18 | [clipfarm-ab-review-landscape](../skills/clipfarm-ab-review-landscape/README.md) | Matched-time original/graded side-by-side review film |
 | 19 | [clipfarm-cinematic-music-video](../skills/clipfarm-cinematic-music-video/README.md) | Full-song cinematic story with full lyric/progress/media review |
 | 20 | [clipfarm-cinematic-music-draft](../skills/clipfarm-cinematic-music-draft/README.md) | Clearly labelled full-song early concept/proxy with sampled review |
+| 21 | [clipfarm-clean-old-exports](../skills/clipfarm-clean-old-exports/README.md) | Seven-day verified export retention with preview and console reporting |
 
 ### documentation-mesh
 
@@ -169,7 +173,7 @@ The Copilot Speak plugin skill that routes requests for spoken output to a local
 An explicitly opted-in local speaking face for the current agent session, with
 session-owned heads, offline voices and shared-manager ownership boundaries.
 This repository holds the skill copy and its setup guide, not the Verona
-application, models or runtime environment. It is not part of the 19-entry bulk
+application, models or runtime environment. It is not part of the bulk
 installation inventory. See [the copy and setup guide](../skills/verona/README.md).
 Reading or installing it does not activate narration or recording.
 

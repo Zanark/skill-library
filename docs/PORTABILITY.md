@@ -1,7 +1,7 @@
 # Portable skills and private migration
 
-The public repository contains 39 inventory-listed definitions: 20 default bulk
-entries and 19 additional current-checkout ClipFarm skills, with operating docs,
+The public repository contains 40 inventory-listed definitions: 20 default bulk
+entries and 20 additional current-checkout ClipFarm skills, with operating docs,
 and the implementation projects behind Context Mesh, ClipFarm, Documentation
 Mesh and Speak. It does **not** contain private conversations, recordings, career
 evidence, credentials or Microsoft's internal zmem implementation.
@@ -33,10 +33,11 @@ checkout, not the older bundled editorial implementation:
 python .\scripts\install_skill_library.py --clipfarm-root "D:\Work\ClipFarm"
 ```
 
-See [the twenty-skill setup and source boundary](CLIPFARM-SKILLS.md).
+See [the ClipFarm setup and source boundary](CLIPFARM-SKILLS.md).
 Without that flag the 20-entry default is installed and the
-19 additional definitions are reported as skipped. With it, 39 inventory
-definitions are installed. The external checkout and its dependencies are
+20 additional definitions are reported as skipped. With a fully compatible
+root, 40 definitions are installed. A checkout without the cleanup CLI
+module or its support files skips only that entry. The external checkout and its dependencies are
 never copied, installed or modified by this option.
 
 Market Tea's stock audit and Instagram export definitions are in the default

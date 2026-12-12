@@ -88,13 +88,30 @@ def install(runtime: Path, skills: Path, *, dependencies=False, replace_skills=F
     inventory = json.loads((ROOT / "source-inventory.json").read_text(encoding="utf-8"))
     pending = []
     skipped = []
+    missing_clipfarm_support = {}
     for entry in inventory:
         profile = entry.get("installation", "bundled")
         if profile not in {"bundled", "clipfarm-checkout"}:
             raise ValueError(f"Unknown installation profile for {entry['name']}: {profile}")
+        checkout_requirements = entry.get("checkoutRequirements", [])
+        if "checkoutRequirements" in entry and (
+            profile != "clipfarm-checkout" or not isinstance(checkout_requirements, list)
+            or not checkout_requirements or not all(
+                isinstance(name, str)
+                and re.fullmatch(r"[a-zA-Z0-9._/-]+", name)
+                and not (set(name.split("/")) & {"", ".", ".."})
+                for name in checkout_requirements
+            )
+        ):
+            raise ValueError(f"Invalid checkout requirements for {entry['name']}")
         if profile == "clipfarm-checkout" and clipfarm_root is None:
             skipped.append(entry["name"])
             continue
+        if clipfarm_root is not None and checkout_requirements:
+            missing = [name for name in checkout_requirements if not (clipfarm_root / name).is_file()]
+            if missing:
+                missing_clipfarm_support[entry["name"]] = missing
+                continue
         source = ROOT / "skills" / entry["name"] / "SKILL.md"
         source_text = source.read_text(encoding="utf-8")
         if clipfarm_root is not None and entry["name"].startswith("clipfarm-"):
@@ -166,6 +183,7 @@ def install(runtime: Path, skills: Path, *, dependencies=False, replace_skills=F
         "dependencyRestoreRequested": dependencies,
         "externalClipFarmRoot": str(clipfarm_root) if clipfarm_root is not None else None,
         "skippedSkillsRequiringClipFarmCheckout": skipped,
+        "skippedSkillsMissingClipFarmSupport": missing_clipfarm_support,
         "externalClipFarmModified": False,
         "privateState": "Not activated; restore separately into a new isolated directory.",
         "externalServices": "Authenticate ADO/IcM/WorkIQ/Agency independently. Internal zmem is private-only.",

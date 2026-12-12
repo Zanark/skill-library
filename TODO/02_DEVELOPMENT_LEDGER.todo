@@ -9,6 +9,21 @@ Acceptance criteria: Entries distinguish implementation, technical checks, visua
 Completion evidence: See dated records below.
 Completion log:
 
+## 2026-12-12 - Mirror export cleanup without replacing a working editor
+
+- The owner asked to add the new cleanup skill to the library, update the
+  showcase and push. The normative skill and runbook match the reviewed
+  working-tree bytes, separate from the historical 20-skill commit pin.
+- Added an external-checkout capability gate so an older ClipFarm checkout
+  can still install its compatible skills. No source editor code, media,
+  private context or working environment was introduced in the library.
+- Seven focused mirror and twelve portability tests pass. Actual isolated
+  installs give 20 default entries and 40 with a compatible checkout. The
+  actual ClipFarm command was called for help only; no cleanup was run.
+- Public issue10 and its existing-board membership independently verified
+  In Progress. GitHub normalized line endings in the issue body; separate
+  readback reconciled the same issue before adding its one Project item.
+
 ## 2026-12-10 - opening Market Tea without renewing its allowance
 
 - Explicit request: create a natural-language local Market Tea/Copilot launch skill, install it here, add it to this library and push. Kept the application and its live reader/API unchanged, including unrelated changes in the preserved older worktree.

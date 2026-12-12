@@ -62,6 +62,21 @@
     "installation": "clipfarm-checkout"
   },
   {
+    "name": "clipfarm-clean-old-exports",
+    "source": "working-tree:Zanark/ClipFarm:skills/clipfarm-clean-old-exports/SKILL.md",
+    "destination": "skills\\clipfarm-clean-old-exports\\SKILL.md",
+    "sha256": "a629f451f8214fb2c963ea8bf03bba6452d80a54df59842ecbb4871bdc81233b",
+    "sourceRepository": "Zanark/ClipFarm",
+    "sourceBaseCommit": "51d8338504de366c53ff4acec822da4e281320e1",
+    "documentationProfile": "runbook",
+    "installation": "clipfarm-checkout",
+    "checkoutRequirements": [
+      "clipfarm/export_cleanup.py",
+      "skills/clipfarm-clean-old-exports/RUNBOOK.md",
+      "docs/LOCAL-ARCHIVE.md"
+    ]
+  },
+  {
     "name": "clipfarm-code-camera-portrait",
     "source": "git:Zanark/ClipFarm@80abfbbd20cf50b86f02cba4e8069dda73fbb19a:skills/clipfarm-code-camera-portrait/SKILL.md",
     "destination": "skills\\clipfarm-code-camera-portrait\\SKILL.md",

@@ -7,7 +7,7 @@
 Reusable Copilot skills, arranged by the work you want to do.
 Write the book. Keep the story. Make the video. Remember where you left off.
 
-`39 inventory definitions` · `20 default installs` · `6 workbenches`
+`40 inventory definitions` · `20 default installs` · `6 workbenches`
 
 | Knowledge & planning | Creation & discovery |
 |---|---|
@@ -20,9 +20,9 @@ Write the book. Keep the story. Make the video. Remember where you left off.
 **[Full catalogue](docs/CATALOGUE.md)** ·
 **[Source inventory](source-inventory.json)**
 
-The default install contains **20 entries**. Another **19 ClipFarm definitions**
+The default install contains **20 entries**. Another **20 ClipFarm definitions**
 require an explicitly selected compatible checkout. Verona is a separate skill
-copy outside that 39-definition inventory; its application and models are not bundled.
+copy outside that 40-definition inventory; its application and models are not bundled.
 
 ## Documentation
 
@@ -74,6 +74,7 @@ copy outside that 39-definition inventory; its application and models are not bu
 |---|---|
 | [`clipfarm-leetcode`](skills/clipfarm-leetcode/README.md) | Create reviewed coding/system-design clips and local source transcripts |
 | [`clipfarm-color-grading`](skills/clipfarm-color-grading/README.md) | Develop editable SDR looks and inspect real A/B grading comparisons |
+| [`clipfarm-clean-old-exports`](skills/clipfarm-clean-old-exports/README.md) | Preview seven-day export retention, then explicitly apply a matching deletion plan with a console report |
 | [`instagram-feed-uploader`](skills/instagram-feed-uploader/README.md) | Validate, stage or explicitly publish Instagram photos, carousels and Reels from a local ZIP or split batch |
 
 ### Code, teaching and conversation
@@ -109,7 +110,7 @@ copy outside that 39-definition inventory; its application and models are not bu
 | [`clipfarm-native-grade-portrait`](skills/clipfarm-native-grade-portrait/README.md) | Native portrait grade |
 | [`clipfarm-ab-review-landscape`](skills/clipfarm-ab-review-landscape/README.md) | Matched landscape grading review |
 
-See [the complete 20-skill ClipFarm family](skills/CLIPFARM.md) and
+See [the complete 21-skill ClipFarm family](skills/CLIPFARM.md) and
 [its checkout and runtime requirements](docs/CLIPFARM-SKILLS.md).
 
 ## Market research
@@ -169,6 +170,9 @@ decryption secrets belong outside public Git.
 The default runtime engines, tests, templates and supporting assets are included.
 The complete current ClipFarm family instead requires a separate compatible
 checkout; this mirror does not publish additional private application code.
+The cleanup skill specifically needs a checkout that already implements
+`clipfarm clean-old-exports`. Older checkouts skip it without losing their
+other compatible skills.
 Requires Windows x64, Python3.13 and Node.js18+.
 
 ```powershell

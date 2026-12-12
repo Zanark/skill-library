@@ -1,0 +1,28 @@
+# Add the ClipFarm export-cleanup skill to the library
+
+Status: In Progress
+Milestone: Cleanup definition in the public library and current README
+Dependencies: Existing ClipFarm skill mirror and an external checkout with the cleanup command
+Purpose: Make the seven-day, console-only export-retention procedure discoverable without copying the private runtime or running any cleanup.
+Tracking identity: skill-library:workstream:10-clipfarm-export-cleanup
+Issue: https://github.com/Zanark/skill-library/issues/10
+
+Tasks:
+- Mirror the reviewed cleanup skill and operator runbook, with a library README.
+- Update the illustrated README, family catalogue, inventory and portable payload.
+- Preserve the default install and skip only cleanup on checkouts without its required support.
+- Validate the intended changes, publish to main and independently verify the remote payload.
+
+Acceptance criteria:
+- Exact normative hash, documented working-tree source and compatible external checkout requirement.
+- Default skill count unchanged, no cleanup engine or private state copied, no exports deleted.
+- Verified GitHub main commit and matching issue and Project status after delivery.
+
+Completion evidence:
+- Scope is the public skill library only; the ClipFarm runtime and upstream publication are separate.
+- The normative skill and runbook matched the reviewed source bytes; the operator README documents the external checkout boundary.
+- Seven focused mirror tests and twelve portability tests passed. The validator recognized 40 definitions; isolated actual installs preserved 20 defaults and bound 40 with a compatible checkout. No cleanup was run.
+
+Completion log:
+- 2026-12-12 - Owner requests library addition, README update and push.
+- 2026-12-12 - Local qualification complete. The same issue and existing Project item independently read back In Progress; exact remote commit verification is the next delivery gate.

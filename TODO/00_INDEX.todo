@@ -14,6 +14,7 @@ Tasks:
 - 07_ILLUSTRATED_README.todo - illustrate category-first skill navigation and the paired-documentation workflow.
 - 08_OPEN_MARKET_TEA.todo - open the localhost reader with its existing Copilot API and preserved budget.
 - 09_MARKET_TEA_COMPANIONS.todo - audit stock badges and export private Instagram drafts.
+- 10_CLIPFARM_EXPORT_CLEANUP.todo - mirror the export-retention skill and its guarded external-checkout route.
 Acceptance criteria: Keep stable workstream IDs, evidence and issue backlinks.
 Completion evidence: See individual workstream; this index is not a completion claim.
 Completion log: 2026-12-08 - created the numbered navigation for this commissioned work.

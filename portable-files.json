@@ -14,13 +14,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 11393,
-      "sha256": "bf7b8799a1a95d9d81c74c6c52cf6d0c23b92c1e69c60ae64bc205abab57c5ae"
+      "bytes": 11756,
+      "sha256": "87a58bea71cbde18e4a942dc48c7a5559c4dfcc8558a52829f22956406c4f392"
     },
     {
       "path": "TODO\\00_INDEX.todo",
-      "bytes": 1441,
-      "sha256": "bc955149430b8bb79bdcb925d1bdd0f524e010d5cd93a07211f0a4cdb3b2e952"
+      "bytes": 1553,
+      "sha256": "cfbffc4b8fa81fefdb85346fc41cabc2a87d9863c0ad4f3802f1cb0eb8f419db"
     },
     {
       "path": "TODO\\01_DEVELOPMENT_JOURNAL.todo",
@@ -29,8 +29,8 @@
     },
     {
       "path": "TODO\\02_DEVELOPMENT_LEDGER.todo",
-      "bytes": 14836,
-      "sha256": "ead3d19eac2b8b68a5177850fa976b6efdce0b63195bd6fd4775ab98cf37c3f1"
+      "bytes": 15805,
+      "sha256": "7cfda6da577d723897f5d50a1d5bba1ae42ef5403ed85bcc5827c4cba7581e4e"
     },
     {
       "path": "TODO\\03_TECHNICAL_BOOK_AUTHORING.todo",
@@ -68,19 +68,24 @@
       "sha256": "bdd63dc6693f1d139f98db35818e34f78b239a190323eaeaf0e0c6d166cac603"
     },
     {
+      "path": "TODO\\10_CLIPFARM_EXPORT_CLEANUP.todo",
+      "bytes": 1947,
+      "sha256": "634db5312e41e22536944e8ffd2a600623f748e15b4a61311b06678738ab39bb"
+    },
+    {
       "path": "TODO\\GITHUB-TRACKING.json",
-      "bytes": 3979,
-      "sha256": "68b161df86da9a7ccbd79648eb448f48be8b9a0c120606903c30ee5f2463c999"
+      "bytes": 4290,
+      "sha256": "676b7be2ac664d2f776c47555827e62122b0c401b18908e2d8e55869baf87a3d"
     },
     {
       "path": "docs\\CATALOGUE.md",
-      "bytes": 13648,
-      "sha256": "9d5f2fcb918de284e6b65df24a8312f3dfae54e73ff25b2dc0ed82c75ebe04c6"
+      "bytes": 13726,
+      "sha256": "ad9ce8ea73351e740a49c858452217445c8a6e3d8a45e553d20e36b6f33baf2d"
     },
     {
       "path": "docs\\CLIPFARM-SKILLS.md",
-      "bytes": 5065,
-      "sha256": "175d67236248ac5b69e040a6835d3d0e4cd9122efe90f81fe9ff3b2f5fddc369"
+      "bytes": 5949,
+      "sha256": "c4e55150843b04a2a98da9242af8f1d6679a3c3fa92f5b3045e5fc73474ff678"
     },
     {
       "path": "docs\\CONTEXT-MESH-DISCOVERY.md",
@@ -104,13 +109,13 @@
     },
     {
       "path": "docs\\PORTABILITY.md",
-      "bytes": 17641,
-      "sha256": "09aaa8a207056086efe5bbddc8ff17807155402e9492f0b203896ca7bd04e247"
+      "bytes": 17735,
+      "sha256": "a6df60e3315db0af9b3b67d110b7e616557002b2517050cc91e341d281dad38e"
     },
     {
       "path": "docs\\PROVENANCE.md",
-      "bytes": 9461,
-      "sha256": "9b94083e5ba7ad2ab2bc666c5d2fb1da56cfcbe0dec9a5fa5547fe325388ad4f"
+      "bytes": 9815,
+      "sha256": "cc0704baf54b4f0f085fa6db75e9bc39eb97e94bb1bea2599b061bc5768558d3"
     },
     {
       "path": "docs\\README.md",
@@ -119,8 +124,8 @@
     },
     {
       "path": "docs\\SKILL-RELATIONSHIPS.md",
-      "bytes": 11025,
-      "sha256": "382f13702850daa1e2e295e382b99127be81a59c1b68ff3465d8c1d0fdf11b33"
+      "bytes": 11149,
+      "sha256": "49b7e5282d633db95a486a5d6e48fa58051c88fdae5d630757f30d672420332f"
     },
     {
       "path": "docs\\assets\\category-context.svg",
@@ -174,8 +179,8 @@
     },
     {
       "path": "docs\\development-journal.md",
-      "bytes": 6310,
-      "sha256": "b851fdeb62b0c3f68fc050261bbc6b4c921aaef54985215ce8062ff0b186a558"
+      "bytes": 7067,
+      "sha256": "a1b1eac9aba23a6276fd35da376a9207719a0ad8365cb0afb06f142a50a5a7b2"
     },
     {
       "path": "examples\\context-mesh\\CONTEXT-MESH.md",
@@ -224,8 +229,8 @@
     },
     {
       "path": "scripts\\install_skill_library.py",
-      "bytes": 10773,
-      "sha256": "01f007b566f123dfbe3acafc5908a73df4e92bd754e96c9b80a965a3a5cc89ff"
+      "bytes": 11763,
+      "sha256": "81fd1ec628422408a0fd60856c5cfb320a4de254fcf04743d3c8a4c6a4e70bf1"
     },
     {
       "path": "scripts\\merge_skill_state.py",
@@ -249,8 +254,8 @@
     },
     {
       "path": "skills\\CLIPFARM.md",
-      "bytes": 3549,
-      "sha256": "64ed454ec5cadbf6621731879d3679618639ba502214cfd32b7860add6fd10c7"
+      "bytes": 3567,
+      "sha256": "1c512da60729350260b9ef81def4e802d54a6d5cffe7ef1b9683237cabe2684f"
     },
     {
       "path": "skills\\_shared\\CINEMATIC-MUSIC.md",
@@ -471,6 +476,21 @@
       "path": "skills\\clipfarm-cinematic-music-video\\production.example.json",
       "bytes": 1235,
       "sha256": "c18782bc5c7160c68732c94e790943b05f4dfe276befa159ad9b1dcba322029e"
+    },
+    {
+      "path": "skills\\clipfarm-clean-old-exports\\README.md",
+      "bytes": 830,
+      "sha256": "0e8ca334a916045767b8241cceb5a6b868a7c6fe88732033ebe049dec038da07"
+    },
+    {
+      "path": "skills\\clipfarm-clean-old-exports\\RUNBOOK.md",
+      "bytes": 2849,
+      "sha256": "7d0c91df6d4217ebd879495d7c64c63dc23703acddd9f44421cfd42eef84ff5a"
+    },
+    {
+      "path": "skills\\clipfarm-clean-old-exports\\SKILL.md",
+      "bytes": 1686,
+      "sha256": "a629f451f8214fb2c963ea8bf03bba6452d80a54df59842ecbb4871bdc81233b"
     },
     {
       "path": "skills\\clipfarm-code-camera-portrait\\README.md",
@@ -2339,8 +2359,8 @@
     },
     {
       "path": "source-inventory.json",
-      "bytes": 15843,
-      "sha256": "79433322bc39ea1ed51490832b8390ce98a1d9325a48f8ad390241ca995689f4"
+      "bytes": 16479,
+      "sha256": "ccf7bad8ca4069739d77a8c98b5fe67aaf9bef473b83533cb9f5392166adddc3"
     },
     {
       "path": "support-provenance.json",
@@ -2359,8 +2379,8 @@
     },
     {
       "path": "tests\\test_clipfarm_skills.py",
-      "bytes": 9510,
-      "sha256": "336eac4cf290fc98b4924e13145fc04b98e9f3a6efe3db08e33a6dc1f26b1fdf"
+      "bytes": 11607,
+      "sha256": "418985afe227004b502ebfe0c1615c6ccb9983cf9acad5b8c64d7c96d023158a"
     },
     {
       "path": "tests\\test_folder_heatmap.py",

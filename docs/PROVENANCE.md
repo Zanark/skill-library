@@ -110,9 +110,9 @@ Nineteen definitions are new around the existing editorial core. They use the
 substantive-runbook documentation profile and require an explicitly selected
 current ClipFarm checkout, instead of silently publishing additional private
 application code or claiming compatibility with the older bundled runtime.
-At that refresh the inventory had30 definitions and11default entries. Later
-authored additions bring current totals to35definitions and16default entries;
-Verona remains an additional separate copy.
+At that refresh the inventory had 30 definitions and 11 default entries.
+The [root README](../README.md) gives current counts; Verona remains a
+separate copy.
 
 The original earlier ClipFarm snapshot is retained in the core skill's history
 folder. Its old explanatory edition is labelled historical; current operator
@@ -122,6 +122,13 @@ explanatory runbooks; [the source manifest](clipfarm-source-manifest.json)
 records original/published hashes and those transformations explicitly.
 No context, private media, actual production ledger or new application engine
 source is included in this refresh.
+
+The December 12 cleanup addition is separate from the pinned 20-skill set.
+Its `SKILL.md` and runbook match the reviewed ClipFarm working-tree copies.
+The inventory records the normative SHA-256 and the base commit, not a
+claim that the source file exists at that commit. The operator README is
+adapted for library installation. No cleanup engine, private media or
+context was copied.
 
 ## Repository-authored procedures
 

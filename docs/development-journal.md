@@ -5,6 +5,20 @@ Earlier library work remains in its dated development ledger; this entry does
 not claim to reconstruct unseen conversations. Canonical source only: no new
 reviewed journal PDF or offline book edition accompanies this update.
 
+## 2026-12-12 - A cleanup instruction is not the cleanup engine
+
+The owner asked to put the new seven-day ClipFarm cleanup skill in the library
+and push it. The library's bundled editor predates that command. Binding the
+new instructions to the old runtime would give someone a skill they could
+install but not use, and requiring the new command globally would break
+installations that still rely on the older layout skills.
+
+The new catalogue entry checks just its own prerequisites in the selected
+checkout. An older checkout keeps its compatible skills and reports the
+cleanup skip. On a compatible checkout, preview remains read-only and apply
+still requires the exact reviewed plan ID. Checking the installer did not
+delete any exports.
+
 ## 2026-12-12 - Separate checking a story from exporting it
 
 The launch and Pages-sync skills answered where the reader runs and which
