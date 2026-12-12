@@ -29,8 +29,8 @@
     },
     {
       "path": "TODO\\02_DEVELOPMENT_LEDGER.todo",
-      "bytes": 15805,
-      "sha256": "7cfda6da577d723897f5d50a1d5bba1ae42ef5403ed85bcc5827c4cba7581e4e"
+      "bytes": 16020,
+      "sha256": "2cda5d05f7e6a276af72ea62f618053a7e7cde1f04e00823cae352007a88bf52"
     },
     {
       "path": "TODO\\03_TECHNICAL_BOOK_AUTHORING.todo",
@@ -69,8 +69,8 @@
     },
     {
       "path": "TODO\\10_CLIPFARM_EXPORT_CLEANUP.todo",
-      "bytes": 1947,
-      "sha256": "634db5312e41e22536944e8ffd2a600623f748e15b4a61311b06678738ab39bb"
+      "bytes": 2263,
+      "sha256": "63921a30d84c89566bc524bfcc1e7f9f3b6973bd0a482b8b328f96db5a19a102"
     },
     {
       "path": "TODO\\GITHUB-TRACKING.json",

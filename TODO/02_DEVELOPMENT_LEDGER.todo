@@ -23,6 +23,9 @@ Completion log:
 - Public issue10 and its existing-board membership independently verified
   In Progress. GitHub normalized line endings in the issue body; separate
   readback reconciled the same issue before adding its one Project item.
+- Release 93379ff9249bf48bf08f6cd12d292ce4a6ce1089 reached GitHub main
+  without force with verified Zanark attribution and required trailers.
+  The independent main/tree and all 481 public payload hashes match.
 
 ## 2026-12-10 - opening Market Tea without renewing its allowance
 
