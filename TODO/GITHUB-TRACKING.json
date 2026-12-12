@@ -22,6 +22,14 @@
   "excludedNavigationAndHistory": ["00_INDEX.todo", "02_DEVELOPMENT_LEDGER.todo"],
   "workstreams": [
     {
+      "id": "09-market-tea-companions",
+      "file": "09_MARKET_TEA_COMPANIONS.todo",
+      "issueNumber": 9,
+      "issueNodeId": "I_kwDOU7Lwn88AAAABnv1GPQ",
+      "issueUrl": "https://github.com/Zanark/skill-library/issues/9",
+      "projectItemId": "PVTI_lAHOAe2wCs4BvDMhzhQzED4"
+    },
+    {
       "id": "08-open-market-tea",
       "file": "08_OPEN_MARKET_TEA.todo",
       "issueNumber": 8,

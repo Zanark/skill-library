@@ -14,13 +14,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 10929,
-      "sha256": "48247eb39e0986221740ae6c88141dd9636cce5bc5ae6a9c7d76b835c49a928b"
+      "bytes": 11220,
+      "sha256": "c0600e77fe85760d1e080d9df554386fae789d53342feb061ad1369e33259f45"
     },
     {
       "path": "TODO\\00_INDEX.todo",
-      "bytes": 1350,
-      "sha256": "8a4bcefe5f6a7dcef7130751790e5b9268a24a94953a44da064f92b02266516e"
+      "bytes": 1441,
+      "sha256": "bc955149430b8bb79bdcb925d1bdd0f524e010d5cd93a07211f0a4cdb3b2e952"
     },
     {
       "path": "TODO\\01_DEVELOPMENT_JOURNAL.todo",
@@ -63,19 +63,24 @@
       "sha256": "fd98143e511ce5b0820f69df1ba076c0033b2ff902a568b3ba46a02423992668"
     },
     {
+      "path": "TODO\\09_MARKET_TEA_COMPANIONS.todo",
+      "bytes": 1600,
+      "sha256": "b56f1316a7f6fea1daa75dc840665c906206f501f1291926933fb67b061febea"
+    },
+    {
       "path": "TODO\\GITHUB-TRACKING.json",
-      "bytes": 3674,
-      "sha256": "be39606f4626e05e409613bb420bb6451324f30219d17626dd5810ffc4c7ee51"
+      "bytes": 3979,
+      "sha256": "68b161df86da9a7ccbd79648eb448f48be8b9a0c120606903c30ee5f2463c999"
     },
     {
       "path": "docs\\CATALOGUE.md",
-      "bytes": 12928,
-      "sha256": "dc7995a122361cac300506544c791fd6cad45ce763be0a52857ae0ca2b1f1e67"
+      "bytes": 13339,
+      "sha256": "b5bc758660c6119f3e3567178e0908de436729b0592ae68076c6189531f3cc33"
     },
     {
       "path": "docs\\CLIPFARM-SKILLS.md",
-      "bytes": 5059,
-      "sha256": "fc6d5399043db41f422eafda29017fcd3aa34df49ccfdaf63a9c00482df8ef1b"
+      "bytes": 5065,
+      "sha256": "786843dd93075919c219cc596c98dd97f8ded6c2fb9a7f24b061ddf6da16ae2d"
     },
     {
       "path": "docs\\CONTEXT-MESH-DISCOVERY.md",
@@ -99,8 +104,8 @@
     },
     {
       "path": "docs\\PORTABILITY.md",
-      "bytes": 17148,
-      "sha256": "aa718ec99a9b46bd20649029d5f2a5be05c4dee38a9b37e0944620aa642b3931"
+      "bytes": 17378,
+      "sha256": "9ed1a9687fdc162be35071c441f4b3109a1056a5759b29b990f5bd13cd1af875"
     },
     {
       "path": "docs\\PROVENANCE.md",
@@ -109,13 +114,13 @@
     },
     {
       "path": "docs\\README.md",
-      "bytes": 2420,
-      "sha256": "d8c4395399dfd199b6f6caeb18a23e95b72005479365807303e44c2ac524bf52"
+      "bytes": 2428,
+      "sha256": "42092767fcc53f4a7a2e4c6514681cc0430d10278fe053c79785581bd93a2327"
     },
     {
       "path": "docs\\SKILL-RELATIONSHIPS.md",
-      "bytes": 10371,
-      "sha256": "ff00df5d1f0346f73451e2044bb8487d7fb52c0ffacc71ae8a0be55cbc028b41"
+      "bytes": 10771,
+      "sha256": "da2fee8ea2250c1097f386b914f6582b280956ccbe9bbd5233e2210f708b785f"
     },
     {
       "path": "docs\\assets\\category-context.svg",
@@ -159,8 +164,8 @@
     },
     {
       "path": "docs\\catalogue.json",
-      "bytes": 19596,
-      "sha256": "725497227647e97da75422043432fd2aa811cb73cc8af4853251bb54a9394855"
+      "bytes": 20280,
+      "sha256": "78a45439ca3748ca23dcf0b79ee9c20140cc46acf4fd7fe6d8e0dcfe70fdb209"
     },
     {
       "path": "docs\\clipfarm-source-manifest.json",
@@ -169,8 +174,8 @@
     },
     {
       "path": "docs\\development-journal.md",
-      "bytes": 5695,
-      "sha256": "d72c2a5da71998145edea99978de0351f3dcd1f3ad10989f39ff0d0723226444"
+      "bytes": 6310,
+      "sha256": "b851fdeb62b0c3f68fc050261bbc6b4c921aaef54985215ce8062ff0b186a558"
     },
     {
       "path": "examples\\context-mesh\\CONTEXT-MESH.md",
@@ -316,6 +321,21 @@
       "path": "skills\\ado-workplan\\docs\\WORKFLOW.md",
       "bytes": 8672,
       "sha256": "31e84f808b200f8389a81b05c8d9eef181fb70617b52e793a9e4a32e498c4c6d"
+    },
+    {
+      "path": "skills\\audit-market-tea-stocks\\README.md",
+      "bytes": 335,
+      "sha256": "1aadf5ea0ecf956343c60089317084123dd442ab5eb43877d377c0a03521fe86"
+    },
+    {
+      "path": "skills\\audit-market-tea-stocks\\RUNBOOK.md",
+      "bytes": 1015,
+      "sha256": "c55b390a80c985a15340a3fcc1e7d1e0b873e146793142548d9b5d3124a2566f"
+    },
+    {
+      "path": "skills\\audit-market-tea-stocks\\SKILL.md",
+      "bytes": 2229,
+      "sha256": "034cdfa0e59d1252a3d1137e9ed49909a0e9683f7f1bc97dcd323c6c42a24200"
     },
     {
       "path": "skills\\career-forensics\\README.md",
@@ -1933,6 +1953,21 @@
       "sha256": "8dfa27fa99f882acc2bc437cb8a4c5ee26258f4ecad518eb305d0beadb32d9eb"
     },
     {
+      "path": "skills\\export-market-tea-instagram\\README.md",
+      "bytes": 347,
+      "sha256": "5780f29620a4f019eb62bf9648a66b66450e3cb9953aefb2fa52506fff6cac8c"
+    },
+    {
+      "path": "skills\\export-market-tea-instagram\\RUNBOOK.md",
+      "bytes": 1090,
+      "sha256": "46332d47d80fed70a8194cbdf46431bc963a565999d1e9610344bb5455428e88"
+    },
+    {
+      "path": "skills\\export-market-tea-instagram\\SKILL.md",
+      "bytes": 2220,
+      "sha256": "d2b86c1604f1be6ef140af00e3f1624a310c067c70caceab64af6229d39ce1d9"
+    },
+    {
       "path": "skills\\folder-heatmap\\README.md",
       "bytes": 3218,
       "sha256": "7446e553947f547ea7b42e90391627b7e2bfdfaf32ddb3f605b32c82a14b5530"
@@ -2289,8 +2324,8 @@
     },
     {
       "path": "source-inventory.json",
-      "bytes": 14958,
-      "sha256": "9e36bd57792c8d5e01f2c2f3cd61d7319919e9d1ca42befd3c4289d45cf33ae3"
+      "bytes": 15552,
+      "sha256": "a7331f937a13da1e5b180a436414d4d99770ca65793a7fa19829c7fc96cdc4b6"
     },
     {
       "path": "support-provenance.json",

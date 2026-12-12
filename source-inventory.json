@@ -286,6 +286,20 @@
     "sourceCommit": "552b03548907cf541d83a6f96037e05b20b38878"
   },
   {
+    "name": "audit-market-tea-stocks",
+    "source": "skills\\audit-market-tea-stocks\\SKILL.md",
+    "destination": "skills\\audit-market-tea-stocks\\SKILL.md",
+    "sha256": "034cdfa0e59d1252a3d1137e9ed49909a0e9683f7f1bc97dcd323c6c42a24200",
+    "documentationProfile": "runbook"
+  },
+  {
+    "name": "export-market-tea-instagram",
+    "source": "skills\\export-market-tea-instagram\\SKILL.md",
+    "destination": "skills\\export-market-tea-instagram\\SKILL.md",
+    "sha256": "d2b86c1604f1be6ef140af00e3f1624a310c067c70caceab64af6229d39ce1d9",
+    "documentationProfile": "runbook"
+  },
+  {
     "name": "sync-market-tea",
     "source": "git:Zanark/SpillTheMarketTea@17ba523c4c9b4220cbd17b76d16273b3e50e297c:.github/skills/sync-market-tea/SKILL.md",
     "destination": "skills\\sync-market-tea\\SKILL.md",

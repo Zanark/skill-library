@@ -112,9 +112,19 @@ Compare prepared local stories with the live Pages RSS Brief. This
 [skill](../skills/sync-market-tea/README.md) reports exact-source overlap in
 compare-only mode; sync mode publishes only reviewed matches.
 
+### audit-market-tea-stocks
+
+[Compare rendered stock, index and IPO badges](../skills/audit-market-tea-stocks/README.md)
+across localhost, Pages and a selected existing gallery without editing any edition.
+
+### export-market-tea-instagram
+
+[Export private story cards and captions](../skills/export-market-tea-instagram/README.md)
+from prepared local stories. A separately requested Feed ZIP is stage-only.
+
 ### ClipFarm - current twenty-skill family
 
-Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the default17-entry install reports19additional copies as skipped.
+Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the 19-entry default install reports 19 additional copies as skipped.
 
 | # | Skill | Purpose |
 |---|---|---|
@@ -152,7 +162,7 @@ The Copilot Speak plugin skill that routes requests for spoken output to a local
 An explicitly opted-in local speaking face for the current agent session, with
 session-owned heads, offline voices and shared-manager ownership boundaries.
 This repository holds the skill copy and its setup guide, not the Verona
-application, models or runtime environment. It is not part of the 17-entry bulk
+application, models or runtime environment. It is not part of the 19-entry bulk
 installation inventory. See [the copy and setup guide](../skills/verona/README.md).
 Reading or installing it does not activate narration or recording.
 

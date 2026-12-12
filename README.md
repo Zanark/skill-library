@@ -7,7 +7,7 @@
 Reusable Copilot skills, arranged by the work you want to do.
 Write the book. Keep the story. Make the video. Remember where you left off.
 
-`36 inventory definitions` · `17 default installs` · `6 workbenches`
+`38 inventory definitions` · `19 default installs` · `6 workbenches`
 
 | Knowledge & planning | Creation & discovery |
 |---|---|
@@ -20,9 +20,9 @@ Write the book. Keep the story. Make the video. Remember where you left off.
 **[Full catalogue](docs/CATALOGUE.md)** ·
 **[Source inventory](source-inventory.json)**
 
-The default install contains **17 entries**. Another **19 ClipFarm definitions**
+The default install contains **19 entries**. Another **19 ClipFarm definitions**
 require an explicitly selected compatible checkout. Verona is a separate skill
-copy outside that 36-definition inventory; its application and models are not bundled.
+copy outside that 38-definition inventory; its application and models are not bundled.
 
 ## Documentation
 
@@ -123,6 +123,8 @@ See [the complete 20-skill ClipFarm family](skills/CLIPFARM.md) and
 | [`stonks-sniper-report`](skills/stonks-sniper-report/README.md) | Understand a holding through separate ELI5, Simple and Technical sections with conditional guidance |
 | [`open-market-tea`](skills/open-market-tea/README.md) | Open the localhost news reader with its existing Copilot-backed API; preserve stories and spending limits |
 | [`sync-market-tea`](skills/sync-market-tea/README.md) | Compare locally prepared stories with Pages and publish reviewed exact matches |
+| [`audit-market-tea-stocks`](skills/audit-market-tea-stocks/README.md) | Audit stock, index and IPO badge coverage across editions |
+| [`export-market-tea-instagram`](skills/export-market-tea-instagram/README.md) | Export private story cards and prepare a reviewed, stage-only Feed ZIP |
 
 ## Voice and presence
 

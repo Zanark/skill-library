@@ -5,6 +5,16 @@ Earlier library work remains in its dated development ledger; this entry does
 not claim to reconstruct unseen conversations. Canonical source only: no new
 reviewed journal PDF or offline book edition accompanies this update.
 
+## 2026-12-12 - Separate checking a story from exporting it
+
+The launch and Pages-sync skills answered where the reader runs and which
+prepared explanations can be published. Neither answered whether a stock badge
+was actually visible, or how to make a private Instagram draft from an already
+prepared story. The two new runbooks keep those jobs separate. The audit checks
+rendered evidence and treats missing gallery pixels as unverified. The export
+uses the existing card renderer and keeps incomplete rights or posting metadata
+on hold. Neither workflow launches a writer or publishes social content.
+
 ## 2026-12-12 - Extend Market Tea sync beyond comparison
 
 The owner clarified that sync should reach Pages, not stop at a report.

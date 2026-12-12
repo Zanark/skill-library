@@ -245,6 +245,18 @@
           "children": []
         },
         {
+          "title": "audit-market-tea-stocks",
+          "name": "Audit Market Tea Stock Badges",
+          "prompt": "Use skills/audit-market-tea-stocks/SKILL.md and RUNBOOK.md to compare stock, index and IPO badges across localhost and Pages. Report gaps without changing either edition.",
+          "children": []
+        },
+        {
+          "title": "export-market-tea-instagram",
+          "name": "Export Private Market Tea Instagram Drafts",
+          "prompt": "Use skills/export-market-tea-instagram/SKILL.md and RUNBOOK.md to export a small private story-card preview or a requested date. Do not post or upload.",
+          "children": []
+        },
+        {
           "title": "nse-advisor",
           "name": "NSE Advisor",
           "prompt": "Explain input collection, sector screening, stock analysis, allocation math, timing, risk controls, and output contracts from skills/nse-advisor/SKILL.md:27.",

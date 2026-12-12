@@ -1,6 +1,6 @@
 # Portable skills and private migration
 
-The public repository contains 36 inventory-listed definitions: 17 default bulk
+The public repository contains 38 inventory-listed definitions: 19 default bulk
 entries and 19 additional current-checkout ClipFarm skills, with operating docs,
 and the implementation projects behind Context Mesh, ClipFarm, Documentation
 Mesh and Speak. It does **not** contain private conversations, recordings, career
@@ -34,10 +34,14 @@ python .\scripts\install_skill_library.py --clipfarm-root "D:\Work\ClipFarm"
 ```
 
 See [the twenty-skill setup and source boundary](CLIPFARM-SKILLS.md).
-Without that flag the 17-entry default is installed and the
-19 additional definitions are reported as skipped. With it, 36 inventory
+Without that flag the 19-entry default is installed and the
+19 additional definitions are reported as skipped. With it, 38 inventory
 definitions are installed. The external checkout and its dependencies are
 never copied, installed or modified by this option.
+
+Market Tea's stock audit and Instagram export definitions are in the default
+install. They need a separately prepared Market Tea checkout for local
+operations; installing the skills does not start the app or bundle its data.
 
 By default, runtime projects go under `%LOCALAPPDATA%\SkillLibrary`, and skills
 under `%USERPROFILE%\.copilot\skills`. The installer prints their full resolved
