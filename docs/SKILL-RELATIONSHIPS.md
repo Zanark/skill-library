@@ -100,8 +100,8 @@ two core routers, 16 layout/study/review procedures and two cinematic review
 modes. These share a selected compatible ClipFarm checkout; the 19 additional
 entries are not backed by a silently upgraded bundled application.
 
-The installer offers a 19-entry default and accepts an explicit
-`--clipfarm-root` for the complete 38-definition inventory. It validates/rebases
+The installer offers a 20-entry default and accepts an explicit
+`--clipfarm-root` for the complete 39-definition inventory. It validates/rebases
 references but does not modify that checkout or grant context-store ownership.
 Full cinematic review and early draft have different evidence gates; their
 common full-song rule does not turn them into two additional video formats.
@@ -126,6 +126,10 @@ specific existing gallery. It does not publish prepared explanations or update
 the matcher. `export-market-tea-instagram` uses the application's card exporter
 against the existing API. It needs the separate uploader template only for an
 explicitly requested Feed ZIP; exporting does not stage content on Instagram.
+`instagram-feed-uploader` accepts version 2 Feed deliveries from any producer,
+not just Market Tea. Its standalone checkout is separate from the library.
+Packaging never starts a browser action; explicit staging and publishing are
+separate commands.
 
 ### Documentation Mesh distinction
 

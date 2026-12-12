@@ -1,6 +1,6 @@
 ---
 name: export-market-tea-instagram
-description: Render private Instagram review cards, captions and an offline gallery from prepared Spill the Market Tea stories. Use for Market Tea Instagram cards or a stage-only Feed package. Never uploads or posts.
+description: Render private Instagram review cards, captions and an offline gallery from prepared Spill the Market Tea stories. Use for Market Tea Instagram cards or an offline Feed ZIP handoff. Never uploads or posts.
 ---
 
 # Export Market Tea Instagram drafts
@@ -22,12 +22,13 @@ description: Render private Instagram review cards, captions and an offline gall
    media paths and the gallery where generated. Keep drafts in the ignored
    output area. Do not put copied publisher photos or uncleared text into a
    publishable post; links and attribution are not permission.
-4. Only when requested to prepare a Feed ZIP, read the current producer
-   template in the user's SocialMediaUploaderAutomation checkout. Follow its
-   schema: real data, `example: false`, `stage-only`, required fields,
-   one post and shared caption per ordered carousel, one root `index.html`
-   and every referenced PNG at its exact relative `media` path. Hold any
-   post with incomplete metadata, unknown rights or unverified posting
-   settings/capacity; explain each Hold. Validate manifest paths against actual
-   ZIP entries, PNG decoding and slide order. Do not include an extra receipt
-   in the package or stage/upload/publish to Instagram.
+4. Only when asked for a Feed ZIP, read version 2 of the producer template
+   in the selected SocialMediaUploaderAutomation checkout. Use real data,
+   `example: false`, the intended account, all required metadata, and one
+   post and shared caption per ordered carousel. Keep incomplete or
+   uncleared media in the private review output, not the ZIP, and report
+   omissions. If required delivery metadata is missing, report the blocker.
+   Use the uploader's offline `pack` and `preflight` to validate the root
+   `index.html`, exact `media` paths and actual image bytes; review slide
+   order. Keep the export receipt outside the package. Do not stage, upload
+   or publish to Instagram.

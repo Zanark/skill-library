@@ -195,6 +195,12 @@
           ]
         },
         {
+          "title": "instagram-feed-uploader",
+          "name": "Instagram Feed Uploader",
+          "prompt": "Use skills/instagram-feed-uploader/SKILL.md and RUNBOOK.md with a separate version-2-compatible uploader checkout. Validate mixed Feed ZIPs offline, stage without sharing only when requested, and publish only an explicitly requested account-matched delivery bound to its plan digest. Preserve receipts and never replay an unresolved Share.",
+          "children": []
+        },
+        {
           "title": "documentation-mesh",
           "name": "Documentation Mesh",
           "prompt": "Explain runtime resolution, read-only safety, build/validate flow, outputs, and reporting from skills/documentation-mesh/SKILL.md:10.",

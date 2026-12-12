@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11220,
-      "sha256": "c0600e77fe85760d1e080d9df554386fae789d53342feb061ad1369e33259f45"
+      "bytes": 11393,
+      "sha256": "bf7b8799a1a95d9d81c74c6c52cf6d0c23b92c1e69c60ae64bc205abab57c5ae"
     },
     {
       "path": "TODO\\00_INDEX.todo",
@@ -74,13 +74,13 @@
     },
     {
       "path": "docs\\CATALOGUE.md",
-      "bytes": 13339,
-      "sha256": "b5bc758660c6119f3e3567178e0908de436729b0592ae68076c6189531f3cc33"
+      "bytes": 13648,
+      "sha256": "9d5f2fcb918de284e6b65df24a8312f3dfae54e73ff25b2dc0ed82c75ebe04c6"
     },
     {
       "path": "docs\\CLIPFARM-SKILLS.md",
       "bytes": 5065,
-      "sha256": "786843dd93075919c219cc596c98dd97f8ded6c2fb9a7f24b061ddf6da16ae2d"
+      "sha256": "175d67236248ac5b69e040a6835d3d0e4cd9122efe90f81fe9ff3b2f5fddc369"
     },
     {
       "path": "docs\\CONTEXT-MESH-DISCOVERY.md",
@@ -104,8 +104,8 @@
     },
     {
       "path": "docs\\PORTABILITY.md",
-      "bytes": 17378,
-      "sha256": "9ed1a9687fdc162be35071c441f4b3109a1056a5759b29b990f5bd13cd1af875"
+      "bytes": 17641,
+      "sha256": "09aaa8a207056086efe5bbddc8ff17807155402e9492f0b203896ca7bd04e247"
     },
     {
       "path": "docs\\PROVENANCE.md",
@@ -115,12 +115,12 @@
     {
       "path": "docs\\README.md",
       "bytes": 2428,
-      "sha256": "42092767fcc53f4a7a2e4c6514681cc0430d10278fe053c79785581bd93a2327"
+      "sha256": "2959eae6f1d93950346067fe8d97f5bde0cf0d8e1f67a171d184dac592af88fe"
     },
     {
       "path": "docs\\SKILL-RELATIONSHIPS.md",
-      "bytes": 10771,
-      "sha256": "da2fee8ea2250c1097f386b914f6582b280956ccbe9bbd5233e2210f708b785f"
+      "bytes": 11025,
+      "sha256": "382f13702850daa1e2e295e382b99127be81a59c1b68ff3465d8c1d0fdf11b33"
     },
     {
       "path": "docs\\assets\\category-context.svg",
@@ -164,8 +164,8 @@
     },
     {
       "path": "docs\\catalogue.json",
-      "bytes": 20280,
-      "sha256": "78a45439ca3748ca23dcf0b79ee9c20140cc46acf4fd7fe6d8e0dcfe70fdb209"
+      "bytes": 20786,
+      "sha256": "7decca797428bf9d968ad6901565e879aecd1f65cdec0556462db6fb6a4597a3"
     },
     {
       "path": "docs\\clipfarm-source-manifest.json",
@@ -1954,18 +1954,18 @@
     },
     {
       "path": "skills\\export-market-tea-instagram\\README.md",
-      "bytes": 347,
-      "sha256": "5780f29620a4f019eb62bf9648a66b66450e3cb9953aefb2fa52506fff6cac8c"
+      "bytes": 345,
+      "sha256": "684e16433c4d65dd222a8e28ee7613081f7f7bfabaeed1dd3ff353b050d4c09e"
     },
     {
       "path": "skills\\export-market-tea-instagram\\RUNBOOK.md",
-      "bytes": 1090,
-      "sha256": "46332d47d80fed70a8194cbdf46431bc963a565999d1e9610344bb5455428e88"
+      "bytes": 1191,
+      "sha256": "a30a968ec75133d203cec2372d442923b621409caa22bb02c0d3a55182de7c46"
     },
     {
       "path": "skills\\export-market-tea-instagram\\SKILL.md",
-      "bytes": 2220,
-      "sha256": "d2b86c1604f1be6ef140af00e3f1624a310c067c70caceab64af6229d39ce1d9"
+      "bytes": 2262,
+      "sha256": "e46508812f7034c164fa5e5cefaea13f988bcd0cf1d6aca8e132884aee07f92a"
     },
     {
       "path": "skills\\folder-heatmap\\README.md",
@@ -2006,6 +2006,21 @@
       "path": "skills\\folder-heatmap\\scripts\\folder_heatmap.py",
       "bytes": 20438,
       "sha256": "138a5349ae202808e75207ead41fd5dbe2fbdf94cfd1d1e1ce78cfac47c84ca2"
+    },
+    {
+      "path": "skills\\instagram-feed-uploader\\README.md",
+      "bytes": 832,
+      "sha256": "81ae782d872c4a1b63e55d7eb3e670ea21d81b8c8ced2c3cb2d3c89036b4de99"
+    },
+    {
+      "path": "skills\\instagram-feed-uploader\\RUNBOOK.md",
+      "bytes": 1669,
+      "sha256": "1256e168aa3efd3769302299cf7d886d73baa603b82c0b6fbaa5fc7e7b4753f8"
+    },
+    {
+      "path": "skills\\instagram-feed-uploader\\SKILL.md",
+      "bytes": 5175,
+      "sha256": "01f1ed043786bb4cfb7e48d4cd7438cce94658a46381163f9947646f8f65b22f"
     },
     {
       "path": "skills\\nse-advisor\\README.md",
@@ -2324,8 +2339,8 @@
     },
     {
       "path": "source-inventory.json",
-      "bytes": 15552,
-      "sha256": "a7331f937a13da1e5b180a436414d4d99770ca65793a7fa19829c7fc96cdc4b6"
+      "bytes": 15843,
+      "sha256": "79433322bc39ea1ed51490832b8390ce98a1d9325a48f8ad390241ca995689f4"
     },
     {
       "path": "support-provenance.json",

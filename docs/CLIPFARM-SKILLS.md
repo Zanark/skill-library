@@ -25,11 +25,11 @@ checkout, its environment, data, running app, permissions or authentication.
 Source access and the checkout's dependency setup are separate prerequisites;
 the private upstream is not downloaded automatically.
 
-Without `--clipfarm-root`, the 19-entry default bulk installation stays
+Without `--clipfarm-root`, the 20-entry default bulk installation stays
 available. Its historical editorial runtime remains a limited baseline and
 the19additional checkout-dependent entries are explicitly reported as skipped.
-With a compatible root, 38 inventory-listed definitions are installed:
-19 default entries plus 19 checkout-dependent ClipFarm entries. Verona remains a separate additional skill copy.
+With a compatible root, 39 inventory-listed definitions are installed:
+20 default entries plus 19 checkout-dependent ClipFarm entries. Verona remains a separate additional skill copy.
 
 `--runtime-root` still controls the other bundled runtime copies.
 `--skills-directory` selects the skill destination. Existing differing skills

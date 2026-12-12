@@ -120,11 +120,18 @@ across localhost, Pages and a selected existing gallery without editing any edit
 ### export-market-tea-instagram
 
 [Export private story cards and captions](../skills/export-market-tea-instagram/README.md)
-from prepared local stories. A separately requested Feed ZIP is stage-only.
+from prepared local stories. A requested Feed ZIP is an offline handoff, not
+an upload.
+
+### instagram-feed-uploader
+
+[Validate, stage, or explicitly publish Instagram Feed deliveries](../skills/instagram-feed-uploader/README.md)
+with photos, ordered carousels and Reels. Uses a separate version 2 uploader
+checkout and keeps account checks, delivery hashes and local receipts intact.
 
 ### ClipFarm - current twenty-skill family
 
-Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the 19-entry default install reports 19 additional copies as skipped.
+Two core entry points,16format/study/review skills and two cinematic review modes are documented below. Current source snapshots and public operator derivatives are pinned independently of the older bundled app. Use [explicit current-checkout setup](CLIPFARM-SKILLS.md) for all20; the 20-entry default install reports 19 additional copies as skipped.
 
 | # | Skill | Purpose |
 |---|---|---|

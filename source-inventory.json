@@ -296,7 +296,14 @@
     "name": "export-market-tea-instagram",
     "source": "skills\\export-market-tea-instagram\\SKILL.md",
     "destination": "skills\\export-market-tea-instagram\\SKILL.md",
-    "sha256": "d2b86c1604f1be6ef140af00e3f1624a310c067c70caceab64af6229d39ce1d9",
+    "sha256": "e46508812f7034c164fa5e5cefaea13f988bcd0cf1d6aca8e132884aee07f92a",
+    "documentationProfile": "runbook"
+  },
+  {
+    "name": "instagram-feed-uploader",
+    "source": "skills\\instagram-feed-uploader\\SKILL.md",
+    "destination": "skills\\instagram-feed-uploader\\SKILL.md",
+    "sha256": "01f1ed043786bb4cfb7e48d4cd7438cce94658a46381163f9947646f8f65b22f",
     "documentationProfile": "runbook"
   },
   {

@@ -1,6 +1,6 @@
 # Portable skills and private migration
 
-The public repository contains 38 inventory-listed definitions: 19 default bulk
+The public repository contains 39 inventory-listed definitions: 20 default bulk
 entries and 19 additional current-checkout ClipFarm skills, with operating docs,
 and the implementation projects behind Context Mesh, ClipFarm, Documentation
 Mesh and Speak. It does **not** contain private conversations, recordings, career
@@ -34,8 +34,8 @@ python .\scripts\install_skill_library.py --clipfarm-root "D:\Work\ClipFarm"
 ```
 
 See [the twenty-skill setup and source boundary](CLIPFARM-SKILLS.md).
-Without that flag the 19-entry default is installed and the
-19 additional definitions are reported as skipped. With it, 38 inventory
+Without that flag the 20-entry default is installed and the
+19 additional definitions are reported as skipped. With it, 39 inventory
 definitions are installed. The external checkout and its dependencies are
 never copied, installed or modified by this option.
 
@@ -78,6 +78,7 @@ This copy-only template does not enable tools by itself.
 | stonks-sniper-report | Authored ELI5/Simple/Technical holding-review instructions and operating docs | Separate Stonks Sniper checkout and actual market evidence |
 | documentation-mesh | .NET/Python source, templates, schemas, tests, build packaging, notices and checksum-verified Windows x64 executable | Source documentation, private workspace and optional Agency host |
 | folder-heatmap | Python standard-library scanner, self-contained HTML renderer, docs and synthetic tests | Python 3.10+ and a browser; generated reports contain private local paths |
+| instagram-feed-uploader | Version 2 intake, staging, publishing and recovery instructions | Separate compatible uploader checkout, Node.js 20.10+, and a manually signed-in Playwright profile for browser actions; no application, media or receipts are bundled |
 | nse-advisor | Complete research/paper-trading instructions | Live research tools and user-provided data; no market-data service is bundled |
 | open-market-tea | Local-reader launch instructions and source-backed runbook | Separate prepared Market Tea checkout, Node/npm, .NET10, authenticated standalone Copilot CLI and existing durable allowance; remote inference is not bundled |
 | sync-market-tea | Read-only comparison and reviewed release instructions | Prepared Market Tea checkout containing the release tool, its browser dependencies and a healthy local API; no data or runtime is bundled |
