@@ -1,6 +1,6 @@
 # Market Tea stock audit and Instagram draft export
 
-Status: In Progress
+Status: Complete
 Milestone: Two locally installed skills in the public default inventory
 Dependencies: Existing Market Tea reader, RSS Brief, card exporter and optional Feed template
 Purpose: Make stock-badge verification and private media export repeatable without reopening publication or preparation decisions.
@@ -17,5 +17,6 @@ Acceptance criteria:
 Completion evidence:
 - Canonical runbooks are in skills/audit-market-tea-stocks and skills/export-market-tea-instagram; the separate narrative is in docs/development-journal.md. No reviewed book or journal PDF is part of this release.
 - Both definitions passed library validation and matched their personal Copilot installs byte for byte. Copilot listed both. Execution was reviewed against application source; no new media or live audit was run.
+- Release 8aca9c03ff4ca0a349867c82e4395cfc0506dac1 reached GitHub main. The remote Git blob for each of the four Market Tea skill definitions matched its canonical release blob.
 Completion log:
 - 2026-12-12 - Added independent stock audit and private export workflows; no app or publishing runtime changes.
