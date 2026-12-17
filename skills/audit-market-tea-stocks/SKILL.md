@@ -1,6 +1,6 @@
 ---
 name: audit-market-tea-stocks
-description: Audit stock, index and IPO badges in Spill the Market Tea across localhost, GitHub Pages and optionally a specified Instagram gallery. Use for missing stocks, incorrect arrows or local/public coverage comparisons. Read-only.
+description: Audit Market Tea stock, index and IPO badges and trace brands to verified listed entities across localhost, GitHub Pages and optionally a specified Instagram gallery. Read-only.
 ---
 
 # Audit Market Tea stocks
@@ -22,6 +22,14 @@ description: Audit stock, index and IPO badges in Spill the Market Tea across lo
    conditional indirect hypotheses. Distinguish cash equities, indices and
    IPO issuer labels; never invent symbols or infer a per-stock move from a
    group figure. Grey means unclear or unassessed, not unaffected.
+   For named brands, products and subsidiaries, follow the current ownership
+   or operating chain and verify each material link with dated filings,
+   prospectuses or issuer disclosures. Verify the legal issuer, exchange,
+   symbol and listing status separately. Distinguish a current parent from
+   a former parent, franchisor, competitor or possible supplier.
+   See `RUNBOOK.md` for evidence and reporting rules. Report a verified foreign
+   listing even when out of product scope; never present it as an NSE ticker.
+   A verified relationship is not proof of material impact or price direction.
 4. If asked to include an Instagram gallery, inspect only the exact existing
    `index.html` and its sibling `receipt.json`. Compare their badges with the
    matching story and the actual PNG when present. A missing PNG means the

@@ -253,7 +253,7 @@
         {
           "title": "audit-market-tea-stocks",
           "name": "Audit Market Tea Stock Badges",
-          "prompt": "Use skills/audit-market-tea-stocks/SKILL.md and RUNBOOK.md to compare stock, index and IPO badges across localhost and Pages. Report gaps without changing either edition.",
+          "prompt": "Use skills/audit-market-tea-stocks/SKILL.md and RUNBOOK.md to verify brand ownership, listings and stock, index or IPO badges across localhost and Pages. Separate identity from potential impact and report gaps without changing either edition.",
           "children": []
         },
         {
