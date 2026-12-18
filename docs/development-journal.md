@@ -5,6 +5,20 @@ Earlier library work remains in its dated development ledger; this entry does
 not claim to reconstruct unseen conversations. Canonical source only: no new
 reviewed journal PDF or offline book edition accompanies this update.
 
+## 2026-12-18 - Check what GitHub actually received
+
+The skill was already installed locally when the owner asked for it on the
+library's public branch. The blocked validation turned out to be about old
+catalogue entries: an earlier public commit had changed three stock-audit
+files while leaving their checksums behind. The parent commit still matched
+those old checksums. That made it possible to repair just the inventory
+records, without editing the audit instructions or accepting new source.
+
+The release kept its independently fictional examples. After the ordinary
+push, GitHub's main ref and tree matched the reviewed commit, and the skill
+retrieved from GitHub matched the intended source bytes. The local diagrams
+that prompted the work were not part of that release.
+
 ## 2026-12-18 - Let the eye follow what has happened
 
 The owner asked for two different kinds of movement. In the overview, color

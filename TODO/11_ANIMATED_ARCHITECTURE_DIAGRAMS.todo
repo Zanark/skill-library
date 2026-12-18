@@ -1,6 +1,6 @@
 # Add the Animated Architecture Diagrams skill
 
-Status: Complete locally
+Status: Complete
 Milestone: Reviewed diagram skill, personal discovery, and authorized public library delivery
 Dependencies: Python standard library, a modern browser, and a reviewed Azure V25 archive for the optional Azure example
 Purpose: Teach authors to draw a readable system, animate real directed paths, and explain each diagram element without crowding the drawing.
@@ -29,6 +29,7 @@ Completion evidence:
 - Twelve focused model and offline Edge tests now cover default travel, pause across offline navigation, whole-scene fit, explicit zoom and arrival-only brightness.
 - Copilot lists the updated personal entry as enabled. The installed and canonical instruction SHA-256 is `5f94d75bb853fb6647a4d8a58a24bf75a5f0c34c7fcfad02d3253d3f6dff33da`.
 - The pre-publication gate found catalogue checksums from before already-public commit `43231ec`. Only the checksum records for its three stock-audit files were reconciled against the exact published bytes; the audit skill files were not edited.
+- Feature commit [35302ad](https://github.com/Zanark/skill-library/commit/35302ade840dee5b6253cc7485a74e6ee1e0a92e) was pushed to `main`. Independently read back the exact remote ref, Git tree and canonical skill checksum. The 501 portable entries matched the reviewed Git blobs exactly.
 - Canonical teaching source: `skills/animated-architecture-diagrams/docs/DESIGN.md` and `docs/MODEL.md` under that skill. The separately maintained narrative is `docs/development-journal.md`; there is no new full library book/journal edition or claimed human acceptance.
 - Publication applies only to the reviewed library source. It does not authorize upload of private diagrams, a live deployment, or execution against a real system.
 
@@ -38,3 +39,4 @@ Completion log:
 - 2026-12-18 - Local renderer and sample editions qualified, library inventory registered and personal skill installed without replacing unrelated skills. Public code was not pushed.
 - 2026-12-18 - Added independently pausable directional highlights, a fitted single-screen walkthrough and retained history for arrived packets. Revised the installed instructions and source; no public code push.
 - 2026-12-18 - Owner requested the library push using the development manual's credential path. Verified the expected account and checked the previous public main ref. Remote release verification follows the source commit.
+- 2026-12-18 - Published the reviewed source through the manual credential runner and independently verified the result. The public release includes fictional examples only.

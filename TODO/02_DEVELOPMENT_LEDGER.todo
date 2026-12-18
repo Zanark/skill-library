@@ -9,6 +9,12 @@ Acceptance criteria: Entries distinguish implementation, technical checks, visua
 Completion evidence: See dated records below.
 Completion log:
 
+## 2026-12-18 - Verify the public diagram skill release
+
+- Source release `35302ade840dee5b6253cc7485a74e6ee1e0a92e` reached GitHub `main` in an ordinary fast-forward push using the development manual's scoped credential runner. Independent readback matched the exact ref, reviewed Git tree `15ef0e96fe6bc45c7678667d9fedd1522234a993` and remotely retrieved `SKILL.md` checksum.
+- Library validation passed for 41 definitions; 501 portable entries matched the exact staged Git blobs. Thirty-one focused cases passed. The isolated default installation installed 21 and skipped the 20 checkout-dependent definitions. Its instructions matched the documented path-rebased LF result; the existing personal copy was not replaced.
+- No private project diagrams, rendered private assets, credentials, or live service evidence entered the source release. Workstream 11 tracks the bounded public delivery.
+
 ## 2026-12-18 - Qualify the public diagram skill package
 
 - The owner requested public skill-library delivery through the development manual credential runner. The scoped release includes the renderer, authoring guides, independently fictional examples, regression tests and their directly affected catalogues. No project-specific models, recordings or private documentation are in the release.
