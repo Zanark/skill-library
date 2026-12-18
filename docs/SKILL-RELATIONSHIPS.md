@@ -100,8 +100,8 @@ two core routers, 16 layout/study/review procedures, two cinematic review
 modes and one export-maintenance skill. These share a compatible ClipFarm checkout; the 20 additional
 entries are not backed by a silently upgraded bundled application.
 
-The installer offers a 20-entry default and accepts an explicit
-`--clipfarm-root` for the complete 40-definition inventory with a compatible checkout.
+The installer offers a 21-entry default and accepts an explicit
+`--clipfarm-root` for the complete 41-definition inventory with a compatible checkout.
 Cleanup is skipped when the checkout lacks its command or docs. The installer validates/rebases
 references but does not modify that checkout or grant context-store ownership.
 Full cinematic review and early draft have different evidence gates; their
@@ -146,6 +146,12 @@ production contract: diagrams, real algorithm/design decisions, worked retries,
 quizzes and explained answers. It uses the broader manual, target source and
 authorized reference discovery; it supplies no universal renderer or private
 manuscript. Full books need actual reviewed PDF/reader production.
+
+`animated-architecture-diagrams` makes an editable SVG figure and a separate
+interactive/animated reading route from one reviewed JSON model. A book can
+embed the static SVG with a caption and link to that local edition. A diagram
+is a teaching aid, not a substitute for the book, story journal, live source
+verification or evidence that the depicted system was deployed.
 
 `development-journal` is the story-first diary/PDF producer, not a technical-book
 generator, continuity store or documentation indexer. It may read explicitly

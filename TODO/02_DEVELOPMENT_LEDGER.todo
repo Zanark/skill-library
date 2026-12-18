@@ -9,6 +9,26 @@ Acceptance criteria: Entries distinguish implementation, technical checks, visua
 Completion evidence: See dated records below.
 Completion log:
 
+## 2026-12-18 - Qualify the public diagram skill package
+
+- The owner requested public skill-library delivery through the development manual credential runner. The scoped release includes the renderer, authoring guides, independently fictional examples, regression tests and their directly affected catalogues. No project-specific models, recordings or private documentation are in the release.
+- Restored the release gate without changing the audit skill: the prior public commit `43231ec` updated three stock-audit files but left the two checksum inventories on its parent. Compared both Git revisions and the unchanged checkout bytes, then refreshed those checksum records only.
+
+## 2026-12-18 - Direction, sequence and fit are separate contracts
+
+- The owner requested always-on direction in the overview with a navigation pause, then a one-screen walkthrough that suppresses unvisited elements. A masked color overlay follows the same path without covering dashed and crossing gaps. Its saved pause survives file navigation, and reduced motion starts it off.
+- The walkthrough fits the full SVG after sizing the controls and narration. It paints progress along a route without lighting the destination early; arrived paths stay visible as history. Jump, rewind and scenario switch recalculate that history. The narrow view stacks; zoom is explicit and confined to the diagram.
+- Twelve focused offline tests pass. The updated personal skill matches the canonical instruction exactly. This is a local revision of workstream 11, not a cloud deployment or public code push.
+
+## 2026-12-18 - An animated diagram needs the same truth as its static picture
+
+- The owner commissioned an installable, library-backed skill for beginner-readable architecture, with official SVGs, generous spacing, purposeful motion and complete element explanations.
+- Both views derive from one reviewed JSON model. The same paths drive drawing and movement; the validator rejects a join that releases early, intersecting stems and cramped arrow approaches. A browser check caught overlapping text after structural validation, so the figure title layout and browser review remain separate gates.
+- Reading Room demonstrates a three-input join and a missing-evidence stop without pretending to reserve a seat. Weather Telemetry demonstrates two pinned official Azure SVGs without vendoring either graphic or deploying anything.
+- Eight focused checks passed; desktop/night, phone inspector, merge/stop frames, and both native print pages were visually inspected. The first example's public static preview contains only original role symbols. No private project diagrams entered the library.
+- Installed just the canonical instruction. Exact bytes and an enabled personal Copilot listing agree. Workstream11 links the single GitHub issue and existing Project item. Public code and rendered samples were not uploaded; the illustrated runbook/design chapters and separate journal source were updated without claiming a new library-wide book or journal PDF.
+- The new entry passes isolated validation. The full-library and portable catalogues already disagree with the stock-audit `SKILL.md` bytes at HEAD; left the unrelated source and both recorded checksums untouched.
+
 ## 2026-12-12 - Mirror export cleanup without replacing a working editor
 
 - The owner asked to add the new cleanup skill to the library, update the

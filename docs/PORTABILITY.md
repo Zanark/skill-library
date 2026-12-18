@@ -1,6 +1,6 @@
 # Portable skills and private migration
 
-The public repository contains 40 inventory-listed definitions: 20 default bulk
+The repository defines 41 inventory-listed skills: 21 default bulk
 entries and 20 additional current-checkout ClipFarm skills, with operating docs,
 and the implementation projects behind Context Mesh, ClipFarm, Documentation
 Mesh and Speak. It does **not** contain private conversations, recordings, career
@@ -34,9 +34,9 @@ python .\scripts\install_skill_library.py --clipfarm-root "D:\Work\ClipFarm"
 ```
 
 See [the ClipFarm setup and source boundary](CLIPFARM-SKILLS.md).
-Without that flag the 20-entry default is installed and the
+Without that flag the 21-entry default is installed and the
 20 additional definitions are reported as skipped. With a fully compatible
-root, 40 definitions are installed. A checkout without the cleanup CLI
+root, 41 definitions are installed. A checkout without the cleanup CLI
 module or its support files skips only that entry. The external checkout and its dependencies are
 never copied, installed or modified by this option.
 
@@ -61,6 +61,25 @@ or global MCP registration. Review `mcp.speak.template.json` in the installed
 runtime and register that server through the host's normal configuration UI.
 This copy-only template does not enable tools by itself.
 
+## Install one instruction-only skill
+
+To install Animated Architecture Diagrams without copying the bulk runtime
+or changing other skills, use the local Copilot CLI from the canonical
+`C:\devdesk\homedesk\skill-library` checkout:
+
+```powershell
+copilot skill add .\skills\animated-architecture-diagrams\SKILL.md
+copilot skill list --json
+```
+
+Inspect any existing personal entry before replacing it. The CLI installs
+the instruction, not the support files. If the checkout is elsewhere, use
+the library installer to rebase the entry, or install a separately reviewed
+copy with its single support path adjusted to the real checkout. Keep the
+checkout available; do not copy the styles, scripts or icon registry into an
+unrelated existing skill. An already-running Copilot session may need
+`/skills reload` to see the new entry.
+
 ## What's supplied
 
 | Skill | Public support | Separate prerequisite/state |
@@ -76,6 +95,7 @@ This copy-only template does not enable tools by itself.
 | development-documentation-manual | Detailed Markdown manual, workflow/reference, source-scoped cases, enrichment protocol and thirteen templates | The checkout supplies support files; no runtime or private portfolio data is bundled |
 | development-journal | Story-first instructions, PDF renderer/native auditor, dependency manifests, fictional manuscript and tests | Checkout-backed support; dedicated Python venv; actual project sources/output remain private |
 | technical-book-authoring | Detailed book-authoring/production instructions, chapter/assessment/edition templates and original fictional teaching specimen | Checkout-backed support; target project's own local renderer/prerequisites; no universal book runtime or private manuscripts bundled |
+| animated-architecture-diagrams | Runbook, reviewed model contract, offline SVG and animated HTML renderer, fictional examples and regressions | Python 3.10+ and a browser; optional local approved Azure V25 icon pack |
 | stonks-sniper-report | Authored ELI5/Simple/Technical holding-review instructions and operating docs | Separate Stonks Sniper checkout and actual market evidence |
 | documentation-mesh | .NET/Python source, templates, schemas, tests, build packaging, notices and checksum-verified Windows x64 executable | Source documentation, private workspace and optional Agency host |
 | folder-heatmap | Python standard-library scanner, self-contained HTML renderer, docs and synthetic tests | Python 3.10+ and a browser; generated reports contain private local paths |

@@ -52,6 +52,17 @@ An evidence-first Engineering Career Operating System that maintains an append-o
 
 ## Content and documentation systems
 
+### animated-architecture-diagrams
+
+Create beginner-readable architecture SVGs and linked offline HTML. Uses
+UML-style symbols, reviewed official Azure icons, explicit boundaries,
+directional paths and honest junctions. Overview color travels toward the
+arrowheads and can be paused. A separate one-screen player shows arrival,
+convergence and stop cases, dimming unreached elements. Every node, boundary, route and join
+has a frosted, keyboard-accessible inspector with evidence and unknowns.
+Includes a standard-library renderer and two fictional examples; does not
+discover or operate a live system. See [the skill and runbook](../skills/animated-architecture-diagrams/README.md).
+
 ### technical-book-authoring
 
 A documentation owner and original technical-book author, researched against

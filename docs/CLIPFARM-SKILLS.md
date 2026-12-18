@@ -26,11 +26,11 @@ checkout, its environment, data, running app, permissions or authentication.
 Source access and the checkout's dependency setup are separate prerequisites;
 the private upstream is not downloaded automatically.
 
-Without `--clipfarm-root`, the 20-entry default bulk installation stays
+Without `--clipfarm-root`, the 21-entry default bulk installation stays
 available. Its historical editorial runtime remains a limited baseline and
 the 20 additional checkout-dependent entries are explicitly reported as skipped.
-With a fully compatible root, 40 inventory-listed definitions are installed:
-20 default entries plus 20 checkout-dependent ClipFarm entries. Verona remains
+With a fully compatible root, 41 inventory-listed definitions are installed:
+21 default entries plus 20 checkout-dependent ClipFarm entries. Verona remains
 a separate additional skill copy.
 
 To install [cleanup](../skills/clipfarm-clean-old-exports/README.md), the

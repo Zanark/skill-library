@@ -7,7 +7,7 @@
 Reusable Copilot skills, arranged by the work you want to do.
 Write the book. Keep the story. Make the video. Remember where you left off.
 
-`40 inventory definitions` · `20 default installs` · `6 workbenches`
+`41 inventory definitions` · `21 default installs` · `6 workbenches`
 
 | Knowledge & planning | Creation & discovery |
 |---|---|
@@ -20,9 +20,9 @@ Write the book. Keep the story. Make the video. Remember where you left off.
 **[Full catalogue](docs/CATALOGUE.md)** ·
 **[Source inventory](source-inventory.json)**
 
-The default install contains **20 entries**. Another **20 ClipFarm definitions**
+The default install contains **21 entries**. Another **20 ClipFarm definitions**
 require an explicitly selected compatible checkout. Verona is a separate skill
-copy outside that 40-definition inventory; its application and models are not bundled.
+copy outside that 41-definition inventory; its application and models are not bundled.
 
 ## Documentation
 
@@ -34,6 +34,7 @@ copy outside that 40-definition inventory; its application and models are not bu
 |---|---|
 | [`development-documentation-manual`](skills/development-documentation-manual/README.md) | Follow the shared development workflow, including the required book and journal |
 | [`technical-book-authoring`](skills/technical-book-authoring/README.md) | Teach the real system through chapters, diagrams, worked retries and quizzes with explained answers |
+| [`animated-architecture-diagrams`](skills/animated-architecture-diagrams/README.md) | Draw readable architecture with pausable direction cues and a one-screen, arrival-lit walkthrough |
 | [`development-journal`](skills/development-journal/README.md) | Read the project's true story as a newest-first PDF with a clickable timeline |
 | [`documentation-mesh`](skills/documentation-mesh/README.md) | Connect and navigate documentation through a documentation-intelligence workspace |
 | [`career-forensics`](skills/career-forensics/README.md) | Organize evidence-backed engineering career knowledge |

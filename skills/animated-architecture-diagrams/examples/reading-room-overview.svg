@@ -1,0 +1,166 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" width="1340" height="660" style="--diagram-min:1260px" viewBox="0 0 1340 660" aria-labelledby="overview-title overview-desc" role="group"><title id="overview-title">From seat request to review note</title><desc id="overview-desc">Start with the member. The calendar informs the check; the resulting note is a recommendation, not a held seat.</desc><style>:root {
+  color-scheme: light;
+  --paper:#fff; --page:#ecf2f5; --ink:#142c40; --muted:#435f73; --line:#9eb3c3;
+  --soft:#d3dfe7; --link:#075d78;
+  --source:#f1eef9; --runtime:#eaf6f3; --decision:#f9f2e7; --data:#edf3fb; --external:#f2f5f7;
+  --request-wire:#405e87; --data-wire:#167978; --result-wire:#675099;
+  --permission-wire:#835477; --optional-wire:#855528; --glass:#fff;
+}
+:root[data-theme="night"] {
+  color-scheme: dark;
+  --paper:#14212d; --page:#0d1721; --ink:#edf5fb; --muted:#b3c9d8; --line:#637d93;
+  --soft:#425c70; --link:#90e2e8;
+  --source:#292740; --runtime:#17353a; --decision:#362f29; --data:#202f46; --external:#243441;
+  --request-wire:#b4cff3; --data-wire:#75e0d0; --result-wire:#cfb7fd;
+  --permission-wire:#e6b9f4; --optional-wire:#f6c984; --glass:#182733;
+}
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+body { margin:0; background:var(--page); color:var(--ink); font:15px/1.53 "Segoe UI",system-ui,sans-serif }
+main { max-width:1770px; margin:auto; padding:24px clamp(13px,3vw,42px) 36px }
+header,.actions,.sheet-links,.toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:9px 14px }
+header { justify-content:space-between; align-items:flex-start }
+h1,h2,p { margin:0 }
+h1 { margin:3px 0 7px; font-size:clamp(1.7rem,3.8vw,2.7rem); line-height:1.04; letter-spacing:-.043em }
+h2 { font-size:1.06rem }
+.eyebrow,#step-number { color:var(--link); font:700 .73rem Consolas,monospace; text-transform:uppercase; letter-spacing:.1em }
+.intro,.caption,.hint,footer { color:var(--muted) }
+a { color:var(--link); text-underline-offset:.2em }
+.button,button,select { color:var(--ink); padding:7px 11px; background:var(--paper); border:1px solid var(--soft);
+  border-radius:7px; font:650 .83rem/1.2 "Segoe UI",sans-serif; min-height:36px }
+.button,button { text-decoration:none; cursor:pointer }
+button:disabled { opacity:.58; cursor:default }
+.button:hover,button:hover:not(:disabled) { border-color:var(--link) }
+.primary { color:var(--link); border-color:var(--link); min-width:78px }
+:is(a,button,select,.drawing):focus-visible { outline:2px solid var(--link); outline-offset:3px }
+.theme { display:flex; gap:6px; align-items:center }
+.theme svg { width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:1.7 }
+.theme .sun { color:var(--optional-wire) }
+.theme .moon { color:var(--result-wire) }
+.sheet-links { border-block:1px solid var(--soft); margin:16px 0 21px; padding:8px 0; gap:8px 17px }
+.sheet-links a { text-decoration:none; font-size:.86rem }
+.sheet-links a:hover { text-decoration:underline }
+.sheet { margin-bottom:31px; scroll-margin-top:16px }
+.drawing { overflow:auto; background:var(--paper); border:1px solid var(--soft); border-radius:10px;
+  padding:clamp(10px,1.3vw,21px); scrollbar-color:var(--line) var(--paper) }
+.drawing > svg { display:block; width:100%; min-width:var(--diagram-min); height:auto }
+.caption,.scroll-hint { margin-top:7px; font-size:.87rem }
+.scroll-hint { color:var(--muted) }
+.sr-only,.skip:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+.skip:focus { display:block; padding:5px }
+.diagram { font-family:"Segoe UI",Arial,sans-serif }
+.diagram text { fill:var(--ink); pointer-events:none }
+.diagram .paper { fill:var(--paper) }
+.diagram .figure-title { font-size:28px; font-weight:700; letter-spacing:-.4px }
+.diagram .panel { --panel:var(--external) }
+.diagram .tone-source { --panel:var(--source) }
+.diagram .tone-runtime { --panel:var(--runtime) }
+.diagram .tone-decision { --panel:var(--decision) }
+.diagram .tone-data { --panel:var(--data) }
+.diagram .tone-external { --panel:var(--external) }
+.diagram .panel-shape { fill:var(--panel); stroke:var(--line); stroke-width:1.5 }
+.diagram .layer-title { font-size:19px; font-weight:700 }
+.diagram .layer-note,.diagram .node-note { font-size:13px; fill:var(--muted) }
+.diagram .node-title { font-size:16px; font-weight:680 }
+.diagram .node { --role:var(--request-wire) }
+.diagram .shape-decision { --role:var(--optional-wire) }
+.diagram .shape-store { --role:var(--data-wire) }
+.diagram .shape-artifact { --role:var(--result-wire) }
+.diagram .shape-actor,.diagram .shape-identity { --role:var(--permission-wire) }
+.diagram .node-shape,.diagram .facet { fill:var(--paper); stroke:var(--line); stroke-width:1.5 }
+.diagram :is(.shape-decision,.shape-store,.shape-artifact) .node-shape { stroke:var(--role) }
+.diagram .facet { fill:var(--data); stroke:var(--role); stroke-width:1.15 }
+.diagram .role-icon,.legend svg { fill:none; stroke:var(--role,var(--link)); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round }
+.diagram .official-mat { fill:#fff; stroke:#bfd1de; stroke-width:1 }
+.kind-request { --wire:var(--request-wire) }
+.kind-data { --wire:var(--data-wire) }
+.kind-result { --wire:var(--result-wire) }
+.kind-permission { --wire:var(--permission-wire); --dash:7 5 }
+.kind-optional { --wire:var(--optional-wire); --dash:3 6 }
+.diagram .wire { fill:none; stroke:var(--wire); stroke-width:2.55; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:var(--dash,none) }
+.diagram .head,.diagram .join-dot { fill:var(--wire,var(--data-wire)) }
+.diagram .join-dot { stroke:var(--paper); stroke-width:1.8 }
+.diagram .wire-label { font-size:13px; font-weight:650; paint-order:stroke; stroke:var(--paper); stroke-width:5; stroke-linejoin:round }
+.legend { padding:16px 18px; border:1px solid var(--soft); border-radius:10px; background:var(--paper); margin:16px 0 }
+.legend-row { display:flex; flex-wrap:wrap; gap:12px 22px; margin:12px 0; font-size:.83rem }
+.legend-row span { display:inline-flex; align-items:center; gap:8px }
+.legend svg { width:20px; height:20px }
+.legend p { color:var(--muted); font-size:.86rem; padding-top:9px; border-top:1px solid var(--soft) }
+.swatch { display:inline-block; width:25px; border-top:3px solid var(--wire) }
+.swatch:is(.kind-permission,.kind-optional) { border-top-style:dashed }
+.click-path { fill:none; stroke:transparent; stroke-width:16; pointer-events:none }
+.diagram .route[role=button] .click-path { pointer-events:stroke }
+.diagram .route[role=button] .wire-label { pointer-events:all }
+.diagram [role=button] { cursor:pointer; outline:none }
+.diagram [data-selected] :is(.node-shape,.panel-shape,.join-dot),
+.diagram [role=button]:focus-visible :is(.node-shape,.panel-shape,.join-dot) { stroke:var(--link); stroke-width:3 }
+.diagram .route:is([data-selected],:focus-visible) .wire { stroke-width:5 }
+.diagram .route:is([data-selected],:focus-visible) .wire-label { text-decoration:underline }
+.inspector { position:fixed; z-index:20; width:min(392px,calc(100vw - 24px)); display:flex; flex-direction:column;
+  padding:15px 16px 17px; background:var(--glass); border:1px solid var(--line); border-radius:11px; box-shadow:0 12px 36px #07162838 }
+@supports(backdrop-filter:blur(16px)) {
+  .inspector { background:color-mix(in srgb,var(--glass) 90%,transparent); backdrop-filter:blur(16px) saturate(115%) }
+}
+.inspector-header { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex:none }
+.inspector-header p { color:var(--link); font-size:.75rem; font-weight:700 }
+.inspector h2 { margin-top:3px; overflow-wrap:anywhere; line-height:1.27 }
+.inspector button { min-width:31px; min-height:31px; padding:4px 8px; font-size:1.05rem }
+.inspector dl { margin:8px -5px 0 0; padding-right:5px; min-height:0; overflow:auto; overscroll-behavior:contain }
+.inspector dl:focus-visible { outline:2px solid var(--link); outline-offset:-2px }
+.inspector dt { margin-top:9px; font-weight:650 }
+.inspector dd { margin:2px 0 0; color:var(--muted); font-size:.9rem; overflow-wrap:anywhere }
+.inspector ul { margin:0; padding-left:19px }
+.player { margin:15px 0; border-top:1px solid var(--soft) }
+.toolbar { padding:9px 0 }
+.toolbar label { display:flex; align-items:center; gap:5px; font-size:.82rem; max-width:100% }
+.toolbar select { min-width:0 }
+#flow-intro { margin:0 0 8px }
+.narration { padding:12px 14px; border:1px solid var(--soft); border-left:3px solid var(--data-wire); border-radius:7px;
+  background:var(--paper); display:grid; grid-template-columns:94px minmax(0,1fr); gap:6px 12px; min-height:90px }
+.narration p { margin-top:5px; color:var(--muted) }
+#step-route { color:var(--link); font-size:.81rem; font-weight:650 }
+#step-route:empty { display:none }
+progress { display:block; width:100%; height:6px; margin:8px 0; accent-color:var(--data-wire) }
+.steps { display:flex; flex-wrap:wrap; gap:6px; list-style:none; padding:0; margin:8px 0 }
+.steps button { min-height:32px; font-size:.77rem }
+.steps button[aria-current="step"] { border-color:var(--link); color:var(--link) }
+[data-view="flow"] .diagram .wire { opacity:.27 }
+[data-view="flow"] .diagram .wire.passed { opacity:.65 }
+[data-view="flow"] .diagram .wire.active,
+[data-view="flow"] .diagram .route:is([data-selected],:focus-visible) .wire { opacity:1 }
+.diagram .node.active .node-shape { stroke:var(--data-wire); stroke-width:3.3 }
+.diagram .join-pulse { display:none; stroke:var(--data-wire); fill:none; stroke-width:3 }
+.diagram .junction.ready .join-pulse { display:block; opacity:.6 }
+.diagram .junction.active .join-pulse { animation:join .42s ease-out both; transform-box:fill-box; transform-origin:center }
+@keyframes join { from { opacity:1; transform:scale(.62) } to { opacity:.24; transform:scale(1.65) } }
+.diagram .track { fill:none; stroke:var(--wire); stroke-width:4.7; stroke-linecap:round; pointer-events:none }
+.diagram .packet .halo { fill:var(--wire); opacity:.21 }
+.diagram .packet .head { stroke:var(--paper); stroke-width:1.3 }
+footer { border-top:1px solid var(--soft); padding:9px 0; font-size:.8rem }
+@media(max-width:680px) {
+  .narration { grid-template-columns:1fr }
+}
+@media(prefers-reduced-transparency:reduce),(forced-colors:active) {
+  .inspector { background:var(--paper); backdrop-filter:none }
+}
+@media(prefers-reduced-motion:reduce) {
+  .diagram .junction.active .join-pulse { animation:none }
+}
+@page { size:A3 landscape; margin:12mm 13mm 10mm }
+@media print {
+  :root,:root[data-theme="night"] {
+    color-scheme:light; --paper:#fff; --page:#fff; --ink:#142c40; --muted:#435f73; --line:#9eb3c3; --soft:#d3dfe7;
+    --source:#f1eef9; --runtime:#eaf6f3; --decision:#f9f2e7; --data:#edf3fb; --external:#f2f5f7;
+    --request-wire:#405e87; --data-wire:#167978; --result-wire:#675099; --permission-wire:#835477; --optional-wire:#855528;
+    print-color-adjust:exact;
+  }
+  main { max-width:none; padding:0 }
+  header { margin-bottom:6mm }
+  .actions,.sheet-links,.player,.scroll-hint,.inspector,.click-path,[data-layer="transport"],footer { display:none!important }
+  .sheet { break-inside:avoid; margin:0 }
+  .sheet+.sheet { break-before:page }
+  .drawing { border:0; padding:0; overflow:visible }
+  .drawing > svg { min-width:0; max-height:218mm; width:100%; height:auto }
+  .legend { break-inside:avoid }
+}
+</style><defs><marker id="overview-request-arrow" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" orient="auto" refX="15" refY="8"><path class="head kind-request" d="M0 1 16 8 0 15Z"/></marker><marker id="overview-data-arrow" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" orient="auto" refX="15" refY="8"><path class="head kind-data" d="M0 1 16 8 0 15Z"/></marker><marker id="overview-result-arrow" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" orient="auto" refX="15" refY="8"><path class="head kind-result" d="M0 1 16 8 0 15Z"/></marker><marker id="overview-permission-arrow" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" orient="auto" refX="15" refY="8"><path class="head kind-permission" d="M0 1 16 8 0 15Z"/></marker><marker id="overview-optional-arrow" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" orient="auto" refX="15" refY="8"><path class="head kind-optional" d="M0 1 16 8 0 15Z"/></marker></defs><rect class="paper" width="1340" height="660"/><text class="figure-title" x="28" y="47">From seat request to review note</text><g class="panel tone-external" data-ref="panel:outside"><title>Outside the service</title><rect class="panel-shape" x="32" y="107" width="250" height="500" rx="10"/><text class="layer-title" x="54" y="140">Outside the service</text><text class="layer-note" x="54" y="164">The person who asks</text></g><g class="panel tone-runtime" data-ref="panel:review"><title>Reservation service</title><rect class="panel-shape" x="319" y="107" width="630" height="500" rx="10"/><text class="layer-title" x="341" y="140">Reservation service</text><text class="layer-note" x="341" y="164">Intake, evidence and decision support</text></g><g class="panel tone-decision" data-ref="panel:handoff"><title>Human handoff</title><rect class="panel-shape" x="985" y="107" width="320" height="500" rx="10"/><text class="layer-title" x="1007" y="140">Human handoff</text><text class="layer-note" x="1007" y="164">A recommendation leaves</text></g><g class="route" data-ref="edge:asks"><title>Seat request</title><path class="wire kind-request" data-edge="asks" data-to="form" d="M247 328 L348 328" marker-end="url(#overview-request-arrow)"/><path class="click-path" d="M247 328 L348 328"/><text class="wire-label" x="297" y="312" text-anchor="middle">Seat request</text></g><g class="route" data-ref="edge:submitted"><title>Checked input</title><path class="wire kind-data" data-edge="submitted" data-to="check" d="M536 328 L674 328" marker-end="url(#overview-data-arrow)"/><path class="click-path" d="M536 328 L674 328"/><text class="wire-label" x="605" y="312" text-anchor="middle">Checked input</text></g><g class="route" data-ref="edge:availability"><title>Calendar evidence</title><path class="wire kind-data" data-edge="availability" data-to="check" d="M796 481 L796 366" marker-end="url(#overview-data-arrow)"/><path class="click-path" d="M796 481 L796 366"/><text class="wire-label" x="875" y="437" text-anchor="middle">Calendar evidence</text></g><g class="route" data-ref="edge:recommendation"><title>Review result</title><path class="wire kind-result" data-edge="recommendation" data-to="note" d="M918 328 L1033 328" marker-end="url(#overview-result-arrow)"/><path class="click-path" d="M918 328 L1033 328"/><text class="wire-label" x="975" y="312" text-anchor="middle">Review result</text></g><g class="node shape-actor" data-node="member" data-ref="node:member"><title>Member</title><rect class="node-shape" x="67" y="290" width="180" height="76" rx="7"/><g class="role-icon" transform="translate(80 315.0) scale(1.08)" aria-hidden="true"><circle cx="12" cy="5" r="3.1"/><path d="M12 8.1v8m-7-5h14m-7 5-6 7m6-7 6 7"/></g><text class="node-title" x="120" y="323.0">Member</text><text class="node-note" x="120" y="343.0">Requests a seat</text></g><g class="node shape-component" data-node="form" data-ref="node:form"><title>Request form</title><rect class="node-shape" x="348" y="290" width="188" height="76" rx="7"/><g class="role-icon" transform="translate(361 315.0) scale(1.08)" aria-hidden="true"><rect x="4" y="3" width="17" height="18" rx="1"/><path d="M2 7h6v4H2zm0 6h6v4H2z"/></g><text class="node-title" x="401" y="323.0">Request form</text><text class="node-note" x="401" y="343.0">Checks input</text></g><g class="node shape-component" data-node="check" data-ref="node:check"><title>Availability check</title><rect class="node-shape" x="674" y="290" width="244" height="76" rx="7"/><g class="role-icon" transform="translate(687 315.0) scale(1.08)" aria-hidden="true"><rect x="4" y="3" width="17" height="18" rx="1"/><path d="M2 7h6v4H2zm0 6h6v4H2z"/></g><text class="node-title" x="727" y="323.0">Availability check</text><text class="node-note" x="727" y="343.0">Compares records</text></g><g class="node shape-store" data-node="calendar" data-ref="node:calendar"><title>Room calendar</title><path class="node-shape" d="M687 488 A109.0 7 0 0 1 905 488 V550 A109.0 7 0 0 1 687 550Z"/><ellipse class="facet" cx="796.0" cy="488" rx="109.0" ry="7"/><g class="role-icon" transform="translate(700 506.0) scale(1.08)" aria-hidden="true"><path d="M3 6v13c0 2 4 4 9 4s9-2 9-4V6"/><ellipse cx="12" cy="6" rx="9" ry="4"/></g><text class="node-title" x="740" y="514.0">Room calendar</text><text class="node-note" x="740" y="534.0">Existing commitments</text></g><g class="node shape-artifact" data-node="note" data-ref="node:note"><title>Review note</title><path class="node-shape" d="M1033 290H1244L1258 304V366H1033Z"/><path class="facet" d="M1244 290V304H1258Z"/><g class="role-icon" transform="translate(1046 315.0) scale(1.08)" aria-hidden="true"><path d="M5 2h10l5 5v15H5z M15 2v5h5 M9 12h7m-7 4h6"/></g><text class="node-title" x="1086" y="323.0">Review note</text><text class="node-note" x="1086" y="343.0">No seat is held</text></g><g data-layer="transport" aria-hidden="true"/></svg>

@@ -6,6 +6,13 @@
     "sha256": "7882e9ee0062217c018f86864caff4d1d3258454271a3df2db56477c97c9dcca"
   },
   {
+    "name": "animated-architecture-diagrams",
+    "source": "C:\\devdesk\\homedesk\\skill-library\\skills\\animated-architecture-diagrams\\SKILL.md",
+    "destination": "skills\\animated-architecture-diagrams\\SKILL.md",
+    "sha256": "5f94d75bb853fb6647a4d8a58a24bf75a5f0c34c7fcfad02d3253d3f6dff33da",
+    "documentationProfile": "runbook"
+  },
+  {
     "name": "career-forensics",
     "source": "C:\\Users\\mishrad\\.copilot\\skills\\career-forensics\\SKILL.md",
     "destination": "skills\\career-forensics\\SKILL.md",
@@ -304,7 +311,7 @@
     "name": "audit-market-tea-stocks",
     "source": "skills\\audit-market-tea-stocks\\SKILL.md",
     "destination": "skills\\audit-market-tea-stocks\\SKILL.md",
-    "sha256": "034cdfa0e59d1252a3d1137e9ed49909a0e9683f7f1bc97dcd323c6c42a24200",
+    "sha256": "98af6e2e65bf1254c1d4ec105c916faa38294f072c0981409adb225d22ce8bd1",
     "documentationProfile": "runbook"
   },
   {

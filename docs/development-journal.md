@@ -5,6 +5,50 @@ Earlier library work remains in its dated development ledger; this entry does
 not claim to reconstruct unseen conversations. Canonical source only: no new
 reviewed journal PDF or offline book edition accompanies this update.
 
+## 2026-12-18 - Let the eye follow what has happened
+
+The owner asked for two different kinds of movement. In the overview, color
+should travel along every arrow so its direction is obvious at a glance,
+but a reader should be able to stop it. In a walkthrough, that same
+always-on movement would compete with the particular packet being explained.
+The two pages now tell those stories separately.
+
+The walkthrough also used to put controls and diagrams in a long vertical
+stack. Fitting the complete drawing into the available viewport lets a
+reader see what is about to happen without chasing the packet down the page.
+Another distinction mattered when dimming the diagram: the destination did
+not become reached just because the animation started. The player keeps it
+dim until arrival, retains earlier arrivals, and leaves skipped branches
+in the background. The retained static exports still represent the design
+at rest, not traffic or a walkthrough result.
+
+## 2026-12-18 - The dot had to mean something
+
+The owner asked for a skill that could turn a busy system into a picture someone
+new could follow. The useful tension was between a short first glance and the
+request for a complete explanation behind every click. Rather than turn each
+service into a card full of prose, the design keeps the drawing intact and gives
+every block, line, junction and boundary a detail panel backed by the same model.
+
+The reading-room example made the contract concrete. Three records can become
+one bundle, but read permission is a separate line. With the calendar missing,
+two packets can arrive and the bundle still must not leave the dot. Making
+that condition visible in the animation mattered more than making every wire
+move. The browser also caught a wrapped title whose two lines overlapped even
+though the model passed. That led to a real label-height rule rather than a
+smaller font.
+
+The skill now renders both views offline and installs from the library without
+touching other skills. The source teaches how to author and review those
+editions; the synthetic examples do not describe an actual service, and the
+offline proof is not the same as a newcomer signing off. No private model or
+Microsoft icon archive was copied into the library.
+
+The final library review exposed a checksum discrepancy in a different skill
+that was already present at HEAD. The new entry passes the same validator in
+isolation. Updating the diagram skill is not a reason to certify changed bytes
+for an unrelated entry, so the existing discrepancy stays visible.
+
 ## 2026-12-12 - A cleanup instruction is not the cleanup engine
 
 The owner asked to put the new seven-day ClipFarm cleanup skill in the library

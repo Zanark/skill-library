@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "id": "reading-room",
+  "title": "The reading room, one seat at a time",
+  "intro": "Follow a seat request from a reader to the librarian's review. Learn why missing information means review, not rejection.",
+  "status": "Independently fictional example",
+  "sheets": [
+    {
+      "id": "overview",
+      "title": "From seat request to review note",
+      "caption": "Start with the member. The calendar informs the check; the resulting note is a recommendation, not a held seat.",
+      "canvas": [1340, 660],
+      "panels": [
+        {"id":"outside","box":[32,107,250,500],"title":"Outside the service","subtitle":"The person who asks","tone":"external","purpose":"The member can request a seat but does not administer the room.",
+         "boundary":"Untrusted request fields enter through the form. Calendar records do not leave through this boundary.",
+         "evidence":"Fictional request and access rules for this example."},
+        {"id":"review","box":[319,107,630,500],"title":"Reservation service","subtitle":"Intake, evidence and decision support","tone":"runtime","purpose":"The service receives the request and compares it with known room availability.",
+         "boundary":"The check can read calendar evidence. Acceptance of a form does not authorize any calendar update.",
+         "evidence":"Fictional logical components on the overview and evidence sheets."},
+        {"id":"handoff","box":[985,107,320,500],"title":"Human handoff","subtitle":"A recommendation leaves","tone":"decision","purpose":"The librarian receives a review note; this is not authority to change the calendar.",
+         "boundary":"The handoff shares only the request and recommendation context. Write approval happens outside this picture.",
+         "evidence":"Fictional handoff policy. No real message is sent."}
+      ],
+      "nodes": [
+        {"id":"member","panel":"outside","shape":"actor","box":[67,290,180,76],"title":"Member","subtitle":"Requests a seat",
+         "purpose":"Ask to use the room at a specific time.","uses":"A reader enters the date, time and room in the request form.",
+         "features":["Submit a request","Describe the preferred time"],"owner":"The reader owns the request.","state":"Input is a draft until forwarded.",
+         "limits":"The member cannot edit the room calendar through this flow.","failure":"If details are incomplete, the form asks the member to correct them.","evidence":"Fictional example contract; no real user or data."},
+        {"id":"form","panel":"review","shape":"component","box":[348,290,188,76],"title":"Request form","subtitle":"Checks input",
+         "purpose":"Collect the minimum fields needed to compare a request with availability.","uses":"A fictional form normalizes dates and checks required fields before forwarding the pending request.",
+         "features":["Collect room, date and time","Return explicit input errors","Pass a pending request to the check"],
+         "owner":"Reservation service team.","state":"This surface holds draft input, not a calendar reservation.",
+         "limits":"Only well-formed requests are forwarded. The form does not judge availability.","failure":"Reject an invalid time without forwarding a partial request.","evidence":"Fictional request flow on this sheet.",
+         "details":{"Example request":["Room: reading room","Window: a seat from 2 to 3 p.m. local time","Validation: room and both ends of the window are present"],"Implementation gaps":"No transport, UI framework, time zone conversion rules or retention period are specified in this model."}},
+        {"id":"check","panel":"review","shape":"component","box":[674,290,244,76],"title":"Availability check","subtitle":"Compares records",
+         "purpose":"Decide whether enough consistent evidence exists to recommend a result.","uses":"The service reads the calendar without making a reservation. The evidence sheet breaks down the comparison.",
+         "features":["Read room availability","Compare the requested window","Return a review recommendation"],
+         "owner":"Reservation service team.","state":"Reads a revision of the calendar; a comparison does not own it.","limits":"Never write a hold. Availability depends on evidence freshness.",
+         "failure":"Do not treat a stale or unavailable calendar as proof of availability.","evidence":"Fictional evidence flow on the next sheet."},
+        {"id":"calendar","panel":"review","shape":"store","box":[687,481,218,76],"title":"Room calendar","subtitle":"Existing commitments",
+         "purpose":"Provide current commitments and their freshness for the room.","uses":"The room team exposes a versioned read to the service.",
+         "features":["List agreed commitments","Report the revision used"],"owner":"Library room team.","state":"Owns the agreed schedule; the shown consumer reads only.",
+         "limits":"This is a logical data store. Database vendor, retention and freshness threshold are unspecified.","failure":"A failed read leaves availability unknown.","evidence":"Fictional logical data store; no database product is claimed."},
+        {"id":"note","panel":"handoff","shape":"artifact","box":[1033,290,225,76],"title":"Review note","subtitle":"No seat is held",
+         "purpose":"Give the librarian the recommendation and the evidence it used.","uses":"A readable report contains the requested time and the reason it can or cannot be recommended.",
+         "features":["Show the outcome","Name the evidence or gap"],"owner":"The check makes the note; the librarian owns any follow-up.",
+         "state":"Read-only output in this picture.","limits":"Reading a note cannot lock a seat.","failure":"Keep an unavailable result visibly marked for follow-up.","evidence":"Fictional report; not a tool invocation or reservation."}
+      ],
+      "edges": [
+        {"id":"asks","from":"member","to":"form","kind":"request","points":[[247,328],[348,328]],"label":"Seat request","tag":[297,312],
+         "meaning":"The member provides the room and desired window.","contract":"One human-initiated submission of draft input; not a booking.","failure":"The form returns a correction prompt.","evidence":"Fictional overview step 1."},
+        {"id":"submitted","from":"form","to":"check","kind":"data","points":[[536,328],[674,328]],"label":"Checked input","tag":[605,312],
+         "meaning":"A complete request is passed to the check.","contract":"Forward only after required fields are valid.","failure":"Invalid requests remain at intake.","evidence":"Fictional overview step 2."},
+        {"id":"availability","from":"calendar","to":"check","kind":"data","points":[[796,481],[796,366]],"label":"Calendar evidence","tag":[875,437],
+         "meaning":"Existing commitments and the calendar revision inform the comparison.","contract":"A revision-tagged read, not a calendar mutation.","failure":"An unavailable snapshot leaves the comparison unknown.","evidence":"Fictional overview step 2."},
+        {"id":"recommendation","from":"check","to":"note","kind":"result","points":[[918,328],[1033,328]],"label":"Review result","tag":[975,312],
+         "meaning":"The note carries an outcome and its evidence, not a calendar write.","contract":"Publish the readable finding to the librarian at the end of the check.","failure":"An incomplete result is marked for follow-up.","evidence":"Fictional overview step 3."}
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Three inputs, one decision",
+      "caption": "The three teal sources stay distinct inside one evidence bundle. Purple identity access is a separate condition, not a fourth source.",
+      "canvas": [1450, 744],
+      "panels": [
+        {"id":"records","box":[32,104,475,590],"title":"Evidence records","subtitle":"Three different questions to answer","tone":"source","purpose":"Keep the planned time, physical layout and request details distinct.",
+         "boundary":"Records provide facts only. None can grant or expand access to a calendar write.","evidence":"Fictional records A, B and C."},
+        {"id":"review","box":[555,104,441,590],"title":"Review boundary","subtitle":"Permission and facts stay separate","tone":"runtime","purpose":"The rule checks the matched evidence using a separate actor permission.",
+         "boundary":"The rule does not acquire permission from evidence and cannot reserve a seat.","evidence":"Fictional rule and separately scoped read role."},
+        {"id":"ready","box":[1035,104,382,590],"title":"Recommendation","subtitle":"Evidence exits without a write","tone":"decision","purpose":"Return only a readable recommendation for the librarian.",
+         "boundary":"A result leaves the rule. Any follow-up that changes a real seat schedule is outside this scope.","evidence":"Fictional human handoff."}
+      ],
+      "nodes": [
+        {"id":"calendar","panel":"records","shape":"store","box":[60,220,210,72],"title":"Calendar copy","subtitle":"When it is busy",
+         "purpose":"Show existing holds at the requested time.","uses":"A read-only versioned calendar snapshot.","features":["List existing time windows","Track the revision"],
+         "owner":"Library room team.","state":"A captured revision of the schedule.","limits":"A snapshot is not the live calendar.","failure":"A stale calendar cannot establish an available seat.","evidence":"Fictional record A in this example."},
+        {"id":"map","panel":"records","shape":"store","box":[60,370,210,72],"title":"Seat map","subtitle":"What seats exist",
+         "purpose":"State which seats exist and are eligible for the room.","uses":"A versioned layout record independent of the calendar.","features":["Describe seat layout","Mark unavailable seats"],
+         "owner":"Library facilities team.","state":"Read-only layout for the version under review.","limits":"Does not list booked time windows.","failure":"An unknown layout goes to review.","evidence":"Fictional record B in this example."},
+        {"id":"request","panel":"records","shape":"artifact","box":[60,520,210,72],"title":"Pending request","subtitle":"Requested time",
+         "purpose":"Carry the room, time and user request being evaluated.","uses":"Validated fields from the form, not a confirmed reservation.","features":["Preserve the requested time","Identify the room being checked"],
+         "owner":"The reservation service carries the member's request.","state":"Pending until a person follows up.","limits":"Confirmation is not encoded by this artifact.","failure":"A missing field must stop the decision.","evidence":"Fictional record C in this example."},
+        {"id":"identity","panel":"review","shape":"identity","box":[677,222,192,72],"title":"Staff role","subtitle":"Allows a read",
+         "purpose":"Keep access evaluation separate from evidence evaluation.","uses":"A fictional staff role authorizes a scoped read only.","features":["Check the reviewer's access","Do not authorize a write"],
+         "owner":"Library administrator.","state":"A separate permission result, not a seat record.","limits":"The role does not control calendar updates in this flow.","failure":"Missing authorization stops the read.","evidence":"Fictional policy in this example."},
+        {"id":"gate","panel":"review","shape":"decision","box":[600,366,346,80],"title":"Enough evidence?",
+         "purpose":"Check the three records describe the same room and requested time.","uses":"One fictional rule compares the calendar, layout and request under its own access check.",
+         "features":["Require all records","Treat stale or mismatched state as unknown","Emit a reason with the outcome"],
+         "owner":"Reservation service team.","state":"A comparison holds evaluation state only. It never writes the schedule.","limits":"A recommendation is not proof of a confirmed reservation.",
+         "failure":"Unknown is sent to review, never converted into rejection or approval.","evidence":"Fictional decision rule in this example.",
+         "details":{"Check order":["Confirm read permission","Wait for a complete bundle","Match the room and time window","Choose the supported or missing-evidence result"],"Not specified":"The example gives no concrete timing, storage engine, retention period or deployment topology."}},
+        {"id":"hold","panel":"review","shape":"component","box":[637,544,272,74],"title":"Needs review","subtitle":"Stop on missing facts",
+         "purpose":"Ask a librarian to resolve a missing or untrusted input.","uses":"A review message includes which evidence was absent. It does not update the calendar.","features":["Expose known gaps","Preserve the pending request"],
+         "owner":"The librarian owns follow-up.","state":"The request remains pending.","limits":"The review cannot supply or invent missing proof.","failure":"If the review cannot be delivered, the request remains pending.","evidence":"Fictional failure path in this example."},
+        {"id":"note","panel":"ready","shape":"artifact","box":[1090,366,275,80],"title":"Evidence-backed note","subtitle":"Read, then decide",
+         "purpose":"Explain the recommendation and why it is supported.","uses":"The librarian receives the outcome with a reference to each contributing record.",
+         "features":["Keep the evidence roles distinct","Show the recommendation","Leave the final decision to the librarian"],
+         "owner":"The rule produces this note for the librarian.","state":"The artifact does not hold a seat.","limits":"Do not consume the note as write authorization.","failure":"An incomplete note cannot confirm a seat.","evidence":"Fictional local example; no message is sent."}
+      ],
+      "junctions": [
+        {"id":"bundle","at":[432,406],"title":"Evidence bundle","purpose":"Carry the three matching records along one route to the gate.",
+         "uses":"The calendar, map and request still have separate fields; the staff role does not travel through this junction.",
+         "ready":"Release one bundle only after all three inputs arrive. The decision still has to check whether they describe the same request.",
+         "failure":"Do not emit a partial bundle. The decision has a separate missing-evidence outcome.",
+         "evidence":"The normal and missing-calendar flows show opposite sides of this fictional rule."}
+      ],
+      "edges": [
+        {"id":"when","from":"calendar","to":"bundle","kind":"data","points":[[270,256],[432,256],[432,406]],"label":"Busy hours","tag":[350,240],
+         "meaning":"Reported commitments and their revision.","contract":"A read fact identified by calendar version.","failure":"No current value means the bundle stays incomplete.","evidence":"Fictional calendar arm of the merge."},
+        {"id":"where","from":"map","to":"bundle","kind":"data","points":[[270,406],[432,406]],"label":"Eligible seats","tag":[350,390],
+         "meaning":"Seat locations and any ineligible seats.","contract":"A layout read for the requested room.","failure":"A missing room or layout prevents the complete bundle.","evidence":"Fictional map arm of the merge."},
+        {"id":"wanted","from":"request","to":"bundle","kind":"data","points":[[270,556],[432,556],[432,406]],"label":"Requested time","tag":[350,540],
+         "meaning":"Requested room and time from the intake form.","contract":"The intake form sends the validated fields.","failure":"An invalid window does not reach the join.","evidence":"Fictional request arm of the merge."},
+        {"id":"combined","from":"bundle","to":"gate","kind":"data","points":[[432,406],[600,406]],"label":"Evidence bundle","tag":[517,382],
+         "meaning":"Transport all three independent inputs together.","contract":"Release after all three distinct records arrive. This route cannot carry read or write permission.","failure":"Do not send on a missing arm.","evidence":"Fictional three-to-one transition."},
+        {"id":"permission","from":"identity","to":"gate","kind":"permission","points":[[773,294],[773,366]],"label":"Read access","tag":[831,327],
+         "meaning":"A staff role permits the scoped read; it is not evidence that a seat exists.","contract":"The rule checks that its reviewer has the scoped read role.","failure":"The rule cannot read with a missing role.","evidence":"Fictional access route; no real role is configured."},
+        {"id":"known","from":"gate","to":"note","kind":"result","points":[[946,406],[1090,406]],"label":"Known result","tag":[1017,390],
+         "meaning":"The review may recommend an outcome with its basis.","contract":"Send only after the rule has complete, consistent inputs and independent read access.","failure":"Do not create a known result from partial evidence.","evidence":"Fictional successful review route."},
+        {"id":"unknown","from":"gate","to":"hold","kind":"result","points":[[773,446],[773,544]],"label":"Missing evidence","tag":[851,504],
+         "meaning":"A missing or mismatched source requires follow-up, not a yes or no.","contract":"The gate can report missing evidence without a completed bundle. No retry timer is specified.","failure":"Keep the pending status when review is unavailable.","evidence":"Fictional stop-on-missing route."}
+      ]
+    }
+  ],
+  "flows": [
+    {"id":"request-journey","sheet":"overview","title":"Follow a seat request","intro":"See the member's request, evidence read, and librarian handoff in order.","steps":[
+      {"title":"Ask for a seat","explain":"A member sends the desired room and time. Nothing is reserved yet.","waves":[["asks"]]},
+      {"title":"Check the request","explain":"The checked fields and existing calendar are different inputs; compare them without changing either.","waves":[["submitted","availability"]]},
+      {"title":"Hand the evidence to a person","explain":"The note provides a recommendation and its reason. A librarian decides what to do next.","waves":[["recommendation"]]}
+    ]},
+    {"id":"records-merge","sheet":"evidence","title":"Watch three records join","intro":"One evidence bundle arrives on one directed line, while permission remains separate.","steps":[
+      {"title":"Check read access separately","explain":"The staff role controls whether the read is allowed; it does not answer whether a seat is free.","waves":[["permission"]]},
+      {"title":"Gather all three pieces","explain":"Time, layout and request details travel to the same visible dot at the same time.","waves":[["when","where","wanted"]]},
+      {"title":"Move as one bundle","explain":"One packet carries three distinct fields into the gate. The approved example can produce a recommendation.","waves":[["combined"],["known"]]}
+    ]},
+    {"id":"stop-on-missing","sheet":"evidence","title":"When the calendar is missing","intro":"A deliberately incomplete case: no false bundle and no automatic reservation.","steps":[
+      {"title":"Read access does not make facts","explain":"The scoped read is permitted. That does not prove a trustworthy calendar will be returned.","waves":[["permission"]]},
+      {"title":"Only two records arrive","explain":"The seat map and request are present. No trustworthy calendar was returned, so the join cannot release.","waves":[["where","wanted"]]},
+      {"title":"Send the missing-evidence result","explain":"The gate reports the gap without a completed bundle. No available seat is claimed.","waves":[["unknown"]]},
+      {"title":"Stop for human review","explain":"The request stays pending. The calendar remains unchanged.","waves":[],"focus":["hold"]}
+    ]}
+  ]
+}

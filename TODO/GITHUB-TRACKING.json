@@ -22,6 +22,14 @@
   "excludedNavigationAndHistory": ["00_INDEX.todo", "02_DEVELOPMENT_LEDGER.todo"],
   "workstreams": [
     {
+      "id": "11-animated-architecture-diagrams",
+      "file": "11_ANIMATED_ARCHITECTURE_DIAGRAMS.todo",
+      "issueNumber": 11,
+      "issueNodeId": "I_kwDOU7Lwn88AAAABp10JhQ",
+      "issueUrl": "https://github.com/Zanark/skill-library/issues/11",
+      "projectItemId": "PVTI_lAHOAe2wCs4BvDMhzhSwcW4"
+    },
+    {
       "id": "10-clipfarm-export-cleanup",
       "file": "10_CLIPFARM_EXPORT_CLEANUP.todo",
       "issueNumber": 10,

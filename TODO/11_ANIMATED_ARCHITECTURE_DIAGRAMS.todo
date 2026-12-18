@@ -1,0 +1,40 @@
+# Add the Animated Architecture Diagrams skill
+
+Status: Complete locally
+Milestone: Reviewed diagram skill, personal discovery, and authorized public library delivery
+Dependencies: Python standard library, a modern browser, and a reviewed Azure V25 archive for the optional Azure example
+Purpose: Teach authors to draw a readable system, animate real directed paths, and explain each diagram element without crowding the drawing.
+Tracking identity: skill-library:workstream:11-animated-architecture-diagrams
+Issue: https://github.com/Zanark/skill-library/issues/11
+
+Tasks:
+- Write the authoring skill, operator runbook, visual design guide and model contract.
+- Provide one offline renderer with explicit routes and two independently fictional examples.
+- Review generated diagrams, the true merge and missing-evidence cases, the full inspector, and offline theme handoff.
+- Add pausable default direction cues and a fitted walkthrough that illuminates reached elements only.
+- Register the library entry and install just this skill in Copilot.
+- Publish only the reviewed library files and verify the exact public main ref.
+
+Acceptance criteria:
+- The overview visually distinguishes entry, action, evidence, boundary and outcome without requiring a dialog.
+- Official Azure artwork is identified and verified for the named products, not vendored in the library.
+- Every semantic element has scope-appropriate details and evidence; unsupported transitions do not animate as success.
+- Direction cues follow the exact arrows and do not run in the walkthrough. The walkthrough fits the scene, narration and controls together and keeps unvisited elements dim until arrival.
+- Exact source and installed entry agree, and Copilot lists the personal entry as enabled.
+- The public payload matches its Git blobs and contains no private project diagrams, browser captures, or credentials.
+
+Completion evidence:
+- Eight focused model and offline Edge tests pass, exercising all 30 inspector targets and real three-to-one arrival and missing-evidence cases. Visual review covered both themes, mobile detail scrolling and the two-page static Reading Room print.
+- Reviewed V25 member bytes match for Application Insights and Log Analytics workspace in the separate Weather Telemetry edition. The library stores only the registry and independently fictional models; its preview uses neutral original symbols.
+- Twelve focused model and offline Edge tests now cover default travel, pause across offline navigation, whole-scene fit, explicit zoom and arrival-only brightness.
+- Copilot lists the updated personal entry as enabled. The installed and canonical instruction SHA-256 is `5f94d75bb853fb6647a4d8a58a24bf75a5f0c34c7fcfad02d3253d3f6dff33da`.
+- The pre-publication gate found catalogue checksums from before already-public commit `43231ec`. Only the checksum records for its three stock-audit files were reconciled against the exact published bytes; the audit skill files were not edited.
+- Canonical teaching source: `skills/animated-architecture-diagrams/docs/DESIGN.md` and `docs/MODEL.md` under that skill. The separately maintained narrative is `docs/development-journal.md`; there is no new full library book/journal edition or claimed human acceptance.
+- Publication applies only to the reviewed library source. It does not authorize upload of private diagrams, a live deployment, or execution against a real system.
+
+Completion log:
+- 2026-12-18 - Workstream commissioned for beginner-readable architecture, purposeful animation and complete explanations.
+- 2026-12-18 - Font measurement caught an overlapping wrapped label. The layout now gives wrapped names more space and gives long explanation bodies independent scrolling with close controls still available.
+- 2026-12-18 - Local renderer and sample editions qualified, library inventory registered and personal skill installed without replacing unrelated skills. Public code was not pushed.
+- 2026-12-18 - Added independently pausable directional highlights, a fitted single-screen walkthrough and retained history for arrived packets. Revised the installed instructions and source; no public code push.
+- 2026-12-18 - Owner requested the library push using the development manual's credential path. Verified the expected account and checked the previous public main ref. Remote release verification follows the source commit.

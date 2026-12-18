@@ -1,0 +1,20 @@
+.arrow-motion-sheen {
+  fill:none; pointer-events:none; visibility:hidden;
+  stroke:var(--arrow-motion-ink);
+  stroke:color-mix(in srgb,var(--arrow-motion-ink) 57%,white);
+  stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round;
+  stroke-dasharray:15 41;
+  animation:arrow-motion-travel 2.45s linear infinite paused;
+}
+:root[data-arrow-motion] .arrow-motion-sheen { visibility:visible }
+:root[data-arrow-motion="playing"] svg[data-arrow-motion-in-view] .arrow-motion-sheen {
+  animation-play-state:running;
+}
+@keyframes arrow-motion-travel { to { stroke-dashoffset:-56 } }
+[data-arrow-motion-toggle][hidden] { display:none!important }
+@media(prefers-reduced-motion:reduce) {
+  :root:not([data-arrow-motion="playing"]) .arrow-motion-sheen { visibility:hidden }
+}
+@media print {
+  .arrow-motion-sheen,[data-arrow-motion-toggle] { display:none!important }
+}

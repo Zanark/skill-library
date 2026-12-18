@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "id": "weather-telemetry",
+  "title": "Where a weather page's timing goes",
+  "intro": "This fictional Azure design traces a single page-timing record from a weather site to a workspace. No resources are provisioned.",
+  "status": "Fictional Azure design, not deployed",
+  "sheets": [{
+    "id": "telemetry",
+    "title": "One timing record, from site to workspace",
+    "caption": "Read down the page. Instrumented code emits a timing; a workspace-based Application Insights resource is linked to a Log Analytics workspace for telemetry storage.",
+    "canvas": [900, 920],
+    "panels": [
+      {"id":"workload","tone":"external","box":[80,102,740,210],"title":"Example workload","subtitle":"Where the event starts",
+       "purpose":"Keep website behavior separate from monitoring and storage.",
+       "boundary":"Send only the example timing fields. User identity and forecast text are not part of this event.","evidence":"Fictional data contract; no actual site is deployed."},
+      {"id":"observability","tone":"runtime","box":[80,350,740,224],"title":"Monitoring","subtitle":"Receives the timing",
+       "purpose":"Connect the app's telemetry with monitoring features.",
+       "boundary":"Telemetry enters via configured instrumentation. The diagram does not imply public access to stored telemetry.","evidence":"Microsoft Learn: workspace-based Application Insights resources."},
+      {"id":"retention","tone":"data","box":[80,612,740,247],"title":"Telemetry storage","subtitle":"Keeps records for later queries",
+       "purpose":"Distinguish the storage and query surface from the app that emitted the signal.",
+       "boundary":"The workspace has its own access and retention settings; exact values are unspecified.",
+       "evidence":"Microsoft Learn: telemetry for a workspace-based resource is stored in its associated Log Analytics workspace."}
+    ],
+    "nodes": [
+      {"id":"site","panel":"workload","shape":"component","box":[305,207,290,72],"title":"Pocket Weather site","subtitle":"Sends a page timing",
+       "purpose":"Give the maintainer a signal about how long an example response took.",
+       "uses":"Instrumented server code emits a duration with an operation name. The hosting product and library are deliberately unspecified.",
+       "features":["Serve the example page","Record the response duration","Emit a named timing with no example customer fields"],
+       "owner":"Fictional website maintainer.","state":"Serves the page; does not store the monitoring record.","limits":"No real endpoint, identifiers or credentials are present.",
+       "failure":"If emission fails, the absence of a record cannot prove the page was fast or slow.","evidence":"Invented workload and event for this example."},
+      {"id":"insights","panel":"observability","shape":"service","box":[298,449,304,74],"title":"App monitoring",
+       "icon":"application-insights","product":"Application Insights",
+       "purpose":"Associate instrumented application timings with a monitored application.",
+       "uses":"The proposed design uses a workspace-based Application Insights resource linked to a single workspace. The exact instrumentation is not specified.",
+       "features":["Receive the timing from the app","Make collected telemetry available for application monitoring","Use the associated workspace for storage in this mode"],
+       "owner":"Fictional monitoring administrator.","state":"The Application Insights resource is configured to use its associated workspace.","limits":"This is a workspace-based example, not every Application Insights deployment or a claim that ingestion is lossless.",
+       "failure":"Uncollected or filtered events are not evidence of zero activity.","evidence":"Microsoft Learn: Create and configure an Application Insights resource; fictional workload, no live resource."},
+      {"id":"workspace","panel":"retention","shape":"service","box":[290,711,320,74],"title":"Timing records",
+       "icon":"log-analytics","product":"Log Analytics workspace",
+       "purpose":"Provide a place to retain and query the recorded timing.",
+       "uses":"The associated workspace stores collected Application Insights telemetry in this workspace-based design.",
+       "features":["Store collected timing telemetry","Support later authorized queries"],
+       "owner":"Fictional workspace administrator.","state":"Owns the retained telemetry subject to the workspace configuration.","limits":"Retention length, sampling, access role and query examples are unspecified.",
+       "failure":"An unavailable result or lack of access does not prove that no record was written.","evidence":"Microsoft Learn: workspace-based Application Insights resources; no live query was made."}
+    ],
+    "edges": [
+      {"id":"emit","from":"site","to":"insights","kind":"data","points":[[450,279],[450,449]],"label":"Page timing","tag":[531,321],
+       "meaning":"The instrumented site reports the operation name and how long it took.",
+       "contract":"One illustrative telemetry event after an instrumented response. No user identity is included.",
+       "failure":"A failed or uncollected event never appears in the example's later lookup.","evidence":"Fictional event from the proposed website."},
+      {"id":"store","from":"insights","to":"workspace","kind":"data","points":[[450,523],[450,711]],"label":"Stored telemetry","tag":[558,603],
+       "meaning":"The associated workspace keeps the collected timing record for later review.",
+       "contract":"This line represents the workspace-based storage relationship, not a separately configured forwarding job.",
+       "failure":"Missing timing evidence remains unknown; this example specifies no retry behavior.",
+       "evidence":"Microsoft Learn: workspace-based Application Insights resources."}
+    ]
+  }],
+  "flows": [{
+    "id":"timing-record","sheet":"telemetry","title":"Follow a single timing","intro":"Start with the unbranded website; its timing travels to two named Azure roles.",
+    "steps":[
+      {"title":"Report a page timing","explain":"The website reports how long its response took. That report is a measurement, not a request from a customer.","waves":[["emit"]]},
+      {"title":"Keep it for a later query","explain":"In this workspace-based design, collected telemetry is stored by the associated workspace.","waves":[["store"]]}
+    ]
+  }]
+}

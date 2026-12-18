@@ -56,6 +56,12 @@
       "prompt": "Document the reviewed media workflow, evidence-backed documentation graph, and local voice output using skills/clipfarm-leetcode/SKILL.md:19, skills/documentation-mesh/SKILL.md:8, and skills/speak/SKILL.md:6.",
       "children": [
         {
+          "title": "animated-architecture-diagrams",
+          "name": "Diagram-first Architecture and Animated Walkthroughs",
+          "prompt": "Use skills/animated-architecture-diagrams/SKILL.md, RUNBOOK.md and docs/DESIGN.md and MODEL.md to render a local editable architecture edition: explicit paths, legible roles, official product-matched SVGs, clear trust boundaries, true merge versus crossing, pausable default arrow-direction color, and a separate one-screen narrated walkthrough that brightens only reached elements. Preserve synchronized themes. Explain every block, boundary, route and junction with details and evidence or gaps. Verify real browser, motion, and beginner readability independently of structural checks; no live discovery, provisioning, or publication authority.",
+          "children": []
+        },
+        {
           "title": "technical-book-authoring",
           "name": "Chaptered Technical Book Authoring",
           "prompt": "Use skills/technical-book-authoring/SKILL.md and its docs/templates to own proper project documentation: prerequisite-aware chapter folders, actual mechanisms and sources, grounded algorithms/design principles, captioned diagrams, worked examples, changed-condition retries and reasoning quizzes with explained reciprocal answers. For full-book work produce reviewed native PDF/offline HTML through the target's supported local pipeline; preserve editions, explicit privacy and separate semantic/mechanical/visual/acceptance/publication boundaries. Do not substitute an outline, page quotas or copied publisher artwork for teaching quality.",
