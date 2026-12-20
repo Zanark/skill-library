@@ -1,12 +1,16 @@
 # Portable wardrobe-onboarding instructions
 
 Status: IN_PROGRESS
+Issue: https://github.com/Zanark/skill-library/issues/12
+Project: https://github.com/users/Zanark/projects/19
+Project item: PVTI_lAHOAe2wCs4BvDMhzhTPUDM
 Milestone: Publish the complete source-bound add-wardrobe-garment skill and support in Zanark/skill-library.
 Dependencies: Reviewed website skill source and explicit owner publication authority.
 Purpose: Make the current Valet workflow reusable without mistaking instruction installation for garment production or website delivery.
 Tasks:
-- [ ] Copy exact reviewed website instruction/runbook/acceptance/receipt bytes into the canonical skill directory.
-- [ ] Register the real source commit/hash and runbook profile; update README/catalogues and maintain source-based support resolution.
+- [x] Copy exact reviewed website instruction/runbook/acceptance/receipt bytes into the canonical skill directory.
+- [x] Register the recovery source commit/hash and runbook profile; update README/catalogues and maintain source-based support resolution.
+- [ ] Renew registration to the final qualified website source, including rounded contours/shadows and correction of the unsupported image-quota claim.
 - [ ] Validate instructions, relative links, installer rebasing and the clean intended portable payload.
 - [ ] Preserve all three unrelated context-mesh implementation changes byte-for-byte.
 - [ ] Review, commit and push intended files as Zanark with actual session trailers; independently verify the remote revision and support bytes.
@@ -19,6 +23,7 @@ Acceptance criteria:
 Completion evidence:
 - Owner explicitly authorized updating and pushing this repository with the existing scoped credential runner.
 - Three unrelated context-mesh implementation files are protected; no new garment images or website runtime belong in this payload.
-- Canonical registration, qualification and remote publication pending.
+- Recovery branch aba7d8e was pushed and remotely verified; it is not the final qualified release.
+- Latest canonical42-skill validation passes and all12 existing portability tests pass. Clean intended payload and final source binding remain pending.
 Completion log:
 - 2026-12-20 - Started the commissioned canonical onboarding-skill publication; retained the separate website/image-review boundary.

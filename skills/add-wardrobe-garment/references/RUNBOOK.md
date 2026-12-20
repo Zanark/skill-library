@@ -124,7 +124,7 @@ An owner dislike guides the authored edit without creating fake private stars.
 | Source | Required route |
 |---|---|
 | `src\garment-art.ts` / `garmentImageName` | Resolve owned items to reviewed realistic garment-only WebPs under `editorial/garments`; historical references keep their old identity. No vector renderer or drawn fallback. |
-| `src\editorial-assets.ts` | Public path and cache revision resolution. Owned cards resolve `garments/transparent/<id>`; register that actual asset's hash prefix without changing old revisions. |
+| `src\editorial-assets.ts` | Public path and cache revision resolution. Owned cards resolve `garments/outlined/<id>`; register that actual asset's hash prefix without changing old revisions. |
 | `src\fashion.ts` | `trouserKind`, `trouserColours`, `halfSleeveColours`, `shirtsFor`, `fashionDirections`, `fashionOutfit`; new colours stay inside existing family/type variants. |
 | `src\main.ts` | `garmentPhoto`, Collection filters/search/selection, style controls, hard-coded outer labels/buttons, current preview, facts/about copy and image failure UI. |
 | `src\collection-builder.ts` | `selectedGarments`, `ownedPieces`, whole-set `matchCollection`, exact-hem export via `combinationRequest`. |
@@ -141,6 +141,16 @@ Henley placket. No humans, hands or visible mannequins in owned garment cards.
 
 `combinationRequest()` exports the public path selected by `garmentImageName()`.
 Verify each exported reference exists and decodes as the intended product image.
+The20December edge correction adds a smoothed white silhouette, not a frame
+border. `scripts/render-garment-outlines.py` creates lossless600x800 derivatives
+from hash-verified transparent originals. Review all products against both dark
+and light backgrounds; preserve fabric detail, framing and original assets.
+Keep `outlined/manifest.json` source/output hashes and exact revision routing
+consistent across Collection, pieces, boards, tools and both exports. Private
+photo overrides bypass the generated edition. A new garment needs opaque,
+transparent and outlined records; never hand-copy the old garment's revision.
+No numerical remaining image-view quota is exposed: try actual tools, use
+contact sheets and record real failures, not an assumed allowance reset.
 A correct-looking Collection card alone does not qualify downloaded URLs.
 Maintain `public\editorial\garments\manifest.json`, source/crop/output hashes,
 600x800 opaque framing and per-asset revisions. A flat SVG or cropped human

@@ -5,6 +5,29 @@ Earlier library work remains in its dated development ledger; this entry does
 not claim to reconstruct unseen conversations. Canonical source only: no new
 reviewed journal PDF or offline book edition accompanies this update.
 
+## 2026-12-20 - A shirt needs more than an inventory row
+
+The owner brings six photographs of one warm-sand oversized half sleeve and
+asks to finish the stalled onboarding skill, not just save another prompt.
+The website's ordered garment identities, grouped hem variants, photographic
+templates, exact-editorial priority, authored versus personal ratings, private
+exports and actual delivery all belong in that workflow.
+
+The first recovery branch preserves the work before a laptop restart. It is
+not a deployment: two product-asset gates still fail. A later real image-view
+attempt succeeds, correcting the unsupported numerical-quota claim. The owner
+then rejects jagged garment edges and the first white outline. The revised
+edition regularises silhouettes, adds a round white contour and a soft object
+shadow, keeping original photographic rasters and local overrides unchanged.
+
+Canonical support is copied exactly from the website source, and the library
+inventory binds its actual commit and hash. The portable catalogue must be
+built from an isolated intended snapshot: three unrelated context-mesh edits
+in the working checkout cannot be smuggled into this release's checksum list.
+Skill qualification and website deployment have separate receipts; neither
+instruction installation nor an attractive product sheet certifies the other.
+This is a maintained story source, not a newly rendered/accepted journal PDF.
+
 ## 2026-12-18 - Check what GitHub actually received
 
 The skill was already installed locally when the owner asked for it on the

@@ -1,5 +1,12 @@
 # Garment onboarding receipt
 
+For the smoothed white-contour edition record opaque/transparent/outlined
+source and output hashes, actual image review, original-byte preservation,
+shared Collection/pieces/boards/tools/export routing and private-photo bypass.
+Record actual image-tool errors only; no numerical platform image-view quota
+is exposed. Prospective editorials use extravagant, surprising distinct poses
+while retaining clothing readability and complete faces/shoes.
+
 Copy this into ignored `.local\garment-onboarding\<stable-id>\receipt.md`.
 Replace fields with evidence; do not publish private reference paths/photos.
 This is a work receipt, not another public technical book or diary.

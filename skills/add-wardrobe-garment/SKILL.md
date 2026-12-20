@@ -26,7 +26,7 @@ Use current source as authority; do not treat a historical runbook count,
 successful earlier deployment or this skill's name as completion evidence.
 The workflow must either finish all required gates or identify the exact
 unfinished deliverables. Never promise unconditional completion despite
-missing tools, exhausted image review, failed checks or absent authority.
+missing tools, unreviewed required output, failed checks or absent authority.
 
 The owner's20 December colour-template correction governs **new outfit
 editorial production** throughout this workflow: require a readable,
@@ -69,10 +69,23 @@ below; garment-only product photographs remain required. Read
 - With no-questions instructions, continue using conservative documented
   unknowns. If ownership, essential construction or required tool permission
   cannot be established, mark the affected work blocked; do not invent facts.
-- Preflight the remaining image-review allowance and required production tools.
-  An exhausted chat budget is a real visual-review blocker: save source paths,
-  hashes and decisions for an actual fresh chat. Compaction or delegation does
-  not silently renew the allowance. Do not publish an unreviewed derivative.
+- Try the required image-inspection tools and record actual success or failure.
+  No numerical remaining image-view quota is exposed. The owner's30-40-view
+  guideline is a review-scope preference, not proof of a platform block; neither
+  compaction nor a fork proves a quota reset. Use contact sheets, retain paths
+  and findings, and report only real tool errors or unreviewed scope as blockers.
+  Do not publish an unreviewed derivative.
+- Product cutouts use the reviewed smoothed white-contour raster edition,
+  resolved through `garmentImageName()`, in Collection, selected pieces, boards
+  and both exports. Run `scripts/render-garment-outlines.py` for new products,
+  review every output and bind its source/output hashes and revision. Preserve
+  original opaque/transparent rasters and local photo overrides; never outline
+  an entire private-photo rectangle or blur fabric to conceal poor extraction.
+- New dedicated model editorials should use extravagant, surprising poses,
+  including playful, funny or wildly theatrical options. Keep each outfit's
+  pose visibly distinct, anatomy plausible, clothes readable and complete
+  faces/shoes visible. This preference does not authorize new unrated imagery
+  or replace intentionally reused style-template poses.
 
 ## 2. Build the coverage plan before changing inventory
 
@@ -285,8 +298,8 @@ Record implementation/metadata, product-asset visual qualification,
 photographic-template validation, eligible-editorial production, private/UI
 regressions, documentation, localhost promotion, website delivery and library
 publication separately. Intentional unrated-editorial ineligibility can be
-complete without new outfit art; a missing required product image, exhausted
-review allowance or failed release gate cannot. Keep actual human acceptance
+complete without new outfit art; a missing required product image, unreviewed
+required output or failed release gate cannot. Keep actual human acceptance
 distinct from technical/visual review.
 
 Finish with the garment ID/name, complete coverage counts, actual evidence

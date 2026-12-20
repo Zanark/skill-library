@@ -1,6 +1,6 @@
 # Portable skills and private migration
 
-The repository defines 41 inventory-listed skills: 21 default bulk
+The repository defines 42 inventory-listed skills: 22 default bulk
 entries and 20 additional current-checkout ClipFarm skills, with operating docs,
 and the implementation projects behind Context Mesh, ClipFarm, Documentation
 Mesh and Speak. It does **not** contain private conversations, recordings, career
@@ -34,9 +34,9 @@ python .\scripts\install_skill_library.py --clipfarm-root "D:\Work\ClipFarm"
 ```
 
 See [the ClipFarm setup and source boundary](CLIPFARM-SKILLS.md).
-Without that flag the 21-entry default is installed and the
+Without that flag the 22-entry default is installed and the
 20 additional definitions are reported as skipped. With a fully compatible
-root, 41 definitions are installed. A checkout without the cleanup CLI
+root, 42 definitions are installed. A checkout without the cleanup CLI
 module or its support files skips only that entry. The external checkout and its dependencies are
 never copied, installed or modified by this option.
 

@@ -17,11 +17,12 @@ compatibility, both exports and actual source-bound delivery.
 Every execution needs its own evidence. An exhausted review allowance, missing
 required product image or failed gate is not end-to-end completion. Skill
 publication and website deployment are separate. The current six-photo
-warm-sand regression remains a local candidate pending asset review and full
-qualification; this recovery checkpoint does not claim it reached Pages.
+warm-sand regression has reviewed product assets, complete local combination
+coverage and separate qualification/delivery receipts in the website project.
+Do not infer a deployment from installation or reuse an earlier pinned release.
 
 Source commit/hash registration lives in
 [the library inventory](../../source-inventory.json). Relative support remains
 in this checkout; the installer rebases the canonical support prefix for its
 installed instruction. Public portable-payload qualification must be refreshed
-before treating this urgent checkpoint as a qualified library release.
+before treating a changed instruction as a qualified library release.

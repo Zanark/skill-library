@@ -14,13 +14,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 11945,
-      "sha256": "b15665649f15fe88d41997eba7f82be3659c9cf311716067fcdb0531ab71ac68"
+      "bytes": 12315,
+      "sha256": "4893fd301fbb78b38bd3318b0dff93a23cdce2cd80e4e7769ecccad1c6144a9c"
     },
     {
       "path": "TODO\\00_INDEX.todo",
-      "bytes": 1670,
-      "sha256": "9a2518cd7b0b05a07d5ed9874d566c427e145305fee8ed837aca383567ab9e73"
+      "bytes": 1823,
+      "sha256": "a66e5602ad14b78dcc7b2bf265dd92b1b8321b45cff28f7aa8fd0692cd8e80a1"
     },
     {
       "path": "TODO\\01_DEVELOPMENT_JOURNAL.todo",
@@ -78,14 +78,19 @@
       "sha256": "6d7d8639c76ebea625733121c3ae51a2b375b1a59f9ccbb433618c35120d5e53"
     },
     {
+      "path": "TODO\\12_VALET_GARMENT_ONBOARDING.todo",
+      "bytes": 2697,
+      "sha256": "ee931e948c2cbba78ed4b4dc54020c92ca1ca5628a8a6fb9dec87a772075f322"
+    },
+    {
       "path": "TODO\\GITHUB-TRACKING.json",
       "bytes": 4615,
       "sha256": "a8bb4e51ff09f4fa7762a34de925f8eb1f4cdeba0b7b1ecfab901c3d933f60fb"
     },
     {
       "path": "docs\\CATALOGUE.md",
-      "bytes": 14411,
-      "sha256": "5087e66d66a2a830ec282a198ec7a2e13c59918de9f974e125ed5f948df9d90d"
+      "bytes": 14981,
+      "sha256": "9c3c940c48f678e55469276aabdefda3c7c916a81fdd7820f6ad1d84374bb853"
     },
     {
       "path": "docs\\CLIPFARM-SKILLS.md",
@@ -115,7 +120,7 @@
     {
       "path": "docs\\PORTABILITY.md",
       "bytes": 18791,
-      "sha256": "0449703b4585b4be3f413bc72f4d0ecb6f8b4358f408b23cae032d0c1ac736af"
+      "sha256": "8094023fb57609b5e863b4a4190b0b28d74c797001f39e98cdf7c5950694f94b"
     },
     {
       "path": "docs\\PROVENANCE.md",
@@ -124,8 +129,8 @@
     },
     {
       "path": "docs\\README.md",
-      "bytes": 2614,
-      "sha256": "6a12b59086757286133ff985f71b8f18d49d305a82af50d59cc953c2e86a81b0"
+      "bytes": 2838,
+      "sha256": "727181432b670669a596d3968136c9fec8463871b75c71111be0a962f49c5014"
     },
     {
       "path": "docs\\SKILL-RELATIONSHIPS.md",
@@ -174,8 +179,8 @@
     },
     {
       "path": "docs\\catalogue.json",
-      "bytes": 21707,
-      "sha256": "e1b80baf5b79d3ef345e690f8c7e06baef379324d11ad235a6c8480968a714e3"
+      "bytes": 22459,
+      "sha256": "35930624e95ce0de2a5336d96f739fe09b6c9cd0293e9096d77dfdb915a39507"
     },
     {
       "path": "docs\\clipfarm-source-manifest.json",
@@ -184,8 +189,8 @@
     },
     {
       "path": "docs\\development-journal.md",
-      "bytes": 10453,
-      "sha256": "f272a1e9acce88c84b45679e5bd3e7e050bf5e1e3c7cfe260604e761cded6659"
+      "bytes": 11901,
+      "sha256": "2727a1d981f116d948000bc48f373f234578f89aee6cb63a7f8da30ef5a188a8"
     },
     {
       "path": "examples\\context-mesh\\CONTEXT-MESH.md",
@@ -296,6 +301,36 @@
       "path": "skills\\_shared\\cinematic-lyric-window.js",
       "bytes": 2445,
       "sha256": "bb4394458c838c3f27f7a58bf6ff6374bbf57536c4e1ad736154e7f1e1cad005"
+    },
+    {
+      "path": "skills\\add-wardrobe-garment\\README.md",
+      "bytes": 1679,
+      "sha256": "c877a8ae8b9f50e1765c575ab20dda7fa4a16b20720d44690547a2e466313cda"
+    },
+    {
+      "path": "skills\\add-wardrobe-garment\\RUNBOOK.md",
+      "bytes": 532,
+      "sha256": "2e1b848d4ffdee9b4562997f125da51a2b699219f8490469b7de25df532f44f8"
+    },
+    {
+      "path": "skills\\add-wardrobe-garment\\SKILL.md",
+      "bytes": 20184,
+      "sha256": "dc598d6245d89b06756eb9a59e32972665c970e247dcbf363babba40d7dcd07c"
+    },
+    {
+      "path": "skills\\add-wardrobe-garment\\references\\ACCEPTANCE.md",
+      "bytes": 6520,
+      "sha256": "8571af1ff6203d64329d54262838ace6711e4e7a57d51ec1f2cb66bf6cf3e237"
+    },
+    {
+      "path": "skills\\add-wardrobe-garment\\references\\RUNBOOK.md",
+      "bytes": 25167,
+      "sha256": "caab2b1725db2e76f48de939f269334f17eca8cdb02530165bf09808426ce0d3"
+    },
+    {
+      "path": "skills\\add-wardrobe-garment\\templates\\RECEIPT.md",
+      "bytes": 6205,
+      "sha256": "41e112319600b60ecdc8dbfdd73b545213f66eeb76e287ab84311de80a55b794"
     },
     {
       "path": "skills\\ado-workplan\\README.md",
@@ -2449,8 +2484,8 @@
     },
     {
       "path": "source-inventory.json",
-      "bytes": 16829,
-      "sha256": "2e24cc485155132f404329ec0b9bcbba31b0078df42ec842878c9e98401b572d"
+      "bytes": 17688,
+      "sha256": "b9547494d086fdf030df08b515c2d0085b1286a886aff54d39cf96e62350e586"
     },
     {
       "path": "support-provenance.json",

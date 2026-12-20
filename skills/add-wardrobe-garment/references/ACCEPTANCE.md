@@ -76,7 +76,7 @@ editorials. Do not manufacture stars or count the model's trousers as owned.
 This is a requested regression, not a completed acceptance receipt. The
 private item receipt must record actual implementation, asset inspection,
 tests, localhost, website delivery and canonical-library publication.
-An exhausted image-review allowance or a failed release gate keeps the
+An actual image-tool failure, unreviewed output or a failed release gate keeps the
 appropriate completion column blocked.
 
 ## A missing generator is a blocked deliverable
