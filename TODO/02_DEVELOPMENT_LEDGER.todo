@@ -9,6 +9,13 @@ Acceptance criteria: Entries distinguish implementation, technical checks, visua
 Completion evidence: See dated records below.
 Completion log:
 
+## 2026-12-20 - Complete the source-bound garment instruction
+
+- Native Copilot discovery found invalid YAML despite successful hash/link validation and a zero listing exit. Folded frontmatter restores the exact enabled project entry; unrelated personal-skill errors remain untouched.
+- Four canonical support blobs match websitef550ae7, rather than a CRLF working-copy mirror. Source binding,42 definitions/12 portability cases and508 intended public files pass; all three unrelated context-mesh implementation edits stay excluded.
+- Discovery-corrected1f9cd5e and completion17a6847 reach main and the recovery branch. Remote support hashes match; issue12 is Closed and its actual Project19 item reads Done. Website Pages delivery and current-host reload are separate claims.
+- No private garment references, website runtime, context stores or credentials enter the payload. Maintained book/runbook and journal sources are not newly frozen PDF editions.
+
 ## 2026-12-18 - Verify the public diagram skill release
 
 - Source release `35302ade840dee5b6253cc7485a74e6ee1e0a92e` reached GitHub `main` in an ordinary fast-forward push using the development manual's scoped credential runner. Independent readback matched the exact ref, reviewed Git tree `15ef0e96fe6bc45c7678667d9fedd1522234a993` and remotely retrieved `SKILL.md` checksum.
