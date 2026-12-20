@@ -1,6 +1,6 @@
 # Portable wardrobe-onboarding instructions
 
-Status: IN_PROGRESS
+Status: DONE
 Issue: https://github.com/Zanark/skill-library/issues/12
 Project: https://github.com/users/Zanark/projects/19
 Project item: PVTI_lAHOAe2wCs4BvDMhzhTPUDM
@@ -13,8 +13,8 @@ Tasks:
 - [x] Renew registration to the final reviewed website skill source, including rounded contours/shadows, real native discovery and correction of the unsupported image-quota claim.
 - [x] Validate instructions, relative links, installer rebasing and the clean intended portable payload.
 - [x] Preserve all three unrelated context-mesh implementation changes byte-for-byte.
-- [ ] Review, commit and push intended files as Zanark with actual session trailers; independently verify the remote revision and support bytes.
-- [ ] Update the development journal, documentation reference and issue/Project backlinks.
+- [x] Review, commit and push intended files as Zanark with actual session trailers; independently verify the remote revision and support bytes.
+- [x] Update the development journal, documentation reference and issue/Project backlinks.
 Acceptance criteria:
 - Current ordered combinations/hems, photographic templates, exact-editorial priority, personal-rating gate, realistic garment assets, automatic tools, private/export compatibility and source-bound delivery are covered.
 - Project-bound instructions execute only in the verified Valet checkout; library installation creates neither inventory nor runtime/AI services.
@@ -26,6 +26,8 @@ Completion evidence:
 - Recovery branch aba7d8e was pushed and remotely verified; it is not the final qualified release.
 - Canonical42-skill validation and12 portability tests pass; clean intended payload has508 files. Four committed source blobs, not CRLF working copies, define the source binding.
 - Native Copilot discovery exposed invalid unquoted YAML despite the hash/link pass. Websitef550ae7 fixes it and the exact enabled project entry is verified; unrelated personal-skill diagnostics are preserved.
-- Earlier e894740 publication is retained as history; final discovery-corrected canonical publication is verified separately.
+- Earlier e894740 publication is retained as history. Discovery-corrected1f9cd5e is independently verified on main and the recovery branch, with all four remote support blobs and source registration matching websitef550ae7.
+- Native project discovery is verified; no restart or automatic reload of the current user host is claimed. The new garment website delivery remains a separate workstream.
 Completion log:
 - 2026-12-20 - Started the commissioned canonical onboarding-skill publication; retained the separate website/image-review boundary.
+- 2026-12-20 - Completed exact canonical publication,42-definition/12-test/508-file qualification and independent four-file remote readback; corrected both CRLF source identity and invalid YAML discovery before closing this workstream.
