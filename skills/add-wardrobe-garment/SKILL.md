@@ -1,6 +1,7 @@
 ---
 name: add-wardrobe-garment
-description: Integrate one explicitly owned garment into Valet de chambre end to end: inventory, all ordered combinations and hem variants, photographic colour templates, garment-only product assets, authored assessments, personal-rating-gated editorials, Styles, Compare, automatic tools, private compatibility, both exports, tests, documentation and source-bound deployment. Use for adding clothing or another colour from supplied garment pictures. Report unmet completion gates explicitly and synchronize the skill-library when requested. Skill maintenance alone never authorizes adding a garment.
+description: >-
+  Integrate one explicitly owned garment into Valet de chambre end to end: inventory, all ordered combinations and hem variants, photographic colour templates, garment-only product assets, authored assessments, personal-rating-gated editorials, Styles, Compare, automatic tools, private compatibility, both exports, tests, documentation and source-bound deployment. Use for adding clothing or another colour from supplied garment pictures. Report unmet completion gates explicitly and synchronize the skill-library when requested. Skill maintenance alone never authorizes adding a garment.
 ---
 
 # Add a wardrobe garment, not just an inventory row
@@ -267,10 +268,11 @@ promotion method without restarting or driving the owner's browser. Merely
 building `dist` does not update a server serving another directory.
 
 Inspect `.github\workflows\pages.yml`, `deploy-qualified.yml` and their
-verifier before choosing delivery. The qualified manual route pins an older
+verifier before choosing delivery. The qualified manual route pins a reviewed
 immutable source and artifact manifest: dispatching it unchanged after adding
-inventory deploys the old site. A changed application needs fresh qualification
-bound to its exact source and artifact. Never reuse old counts/hashes, weaken
+inventory can deploy the old site. Match the workflow checkout, verifier's
+reviewed source contract and receipt to fresh qualification for the actual
+source and complete artifact. Never reuse old counts/hashes, weaken
 the hosted gate, hide failed public optical checks or equate a push with Pages
 delivery. Preserve existing unresolved workstreams independently.
 
@@ -291,6 +293,13 @@ authorized intended changes with the scoped Zanark runner and actual session
 trailers. Verify both remote revisions and the copied support hashes. Library
 publication, website-source publication and deployment are separate receipts;
 completing one never proves the others.
+
+When Copilot CLI is installed, run `copilot skill list --json` in the website
+checkout and assert this exact project skill is present and enabled at its
+expected path. A zero exit code alone does not qualify discovery: malformed
+YAML can be reported on stderr while the listing succeeds without this skill.
+Use valid quoted/folded YAML for descriptions containing colon-space. Hash and
+link validation do not establish frontmatter parsing or current-host reload.
 
 ## 7. Completion is an evidence matrix
 

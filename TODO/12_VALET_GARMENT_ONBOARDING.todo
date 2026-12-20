@@ -10,9 +10,9 @@ Purpose: Make the current Valet workflow reusable without mistaking instruction 
 Tasks:
 - [x] Copy exact reviewed website instruction/runbook/acceptance/receipt bytes into the canonical skill directory.
 - [x] Register the recovery source commit/hash and runbook profile; update README/catalogues and maintain source-based support resolution.
-- [ ] Renew registration to the final qualified website source, including rounded contours/shadows and correction of the unsupported image-quota claim.
-- [ ] Validate instructions, relative links, installer rebasing and the clean intended portable payload.
-- [ ] Preserve all three unrelated context-mesh implementation changes byte-for-byte.
+- [x] Renew registration to the final reviewed website skill source, including rounded contours/shadows, real native discovery and correction of the unsupported image-quota claim.
+- [x] Validate instructions, relative links, installer rebasing and the clean intended portable payload.
+- [x] Preserve all three unrelated context-mesh implementation changes byte-for-byte.
 - [ ] Review, commit and push intended files as Zanark with actual session trailers; independently verify the remote revision and support bytes.
 - [ ] Update the development journal, documentation reference and issue/Project backlinks.
 Acceptance criteria:
@@ -24,6 +24,8 @@ Completion evidence:
 - Owner explicitly authorized updating and pushing this repository with the existing scoped credential runner.
 - Three unrelated context-mesh implementation files are protected; no new garment images or website runtime belong in this payload.
 - Recovery branch aba7d8e was pushed and remotely verified; it is not the final qualified release.
-- Latest canonical42-skill validation passes and all12 existing portability tests pass. Clean intended payload and final source binding remain pending.
+- Canonical42-skill validation and12 portability tests pass; clean intended payload has508 files. Four committed source blobs, not CRLF working copies, define the source binding.
+- Native Copilot discovery exposed invalid unquoted YAML despite the hash/link pass. Websitef550ae7 fixes it and the exact enabled project entry is verified; unrelated personal-skill diagnostics are preserved.
+- Earlier e894740 publication is retained as history; final discovery-corrected canonical publication is verified separately.
 Completion log:
 - 2026-12-20 - Started the commissioned canonical onboarding-skill publication; retained the separate website/image-review boundary.

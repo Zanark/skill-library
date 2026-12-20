@@ -79,8 +79,8 @@
     },
     {
       "path": "TODO\\12_VALET_GARMENT_ONBOARDING.todo",
-      "bytes": 2697,
-      "sha256": "ee931e948c2cbba78ed4b4dc54020c92ca1ca5628a8a6fb9dec87a772075f322"
+      "bytes": 3090,
+      "sha256": "2c2748366e17080ab5467c553a3909ba13dadfeec506fd255eeb59e64183e526"
     },
     {
       "path": "TODO\\GITHUB-TRACKING.json",
@@ -189,8 +189,8 @@
     },
     {
       "path": "docs\\development-journal.md",
-      "bytes": 11901,
-      "sha256": "2727a1d981f116d948000bc48f373f234578f89aee6cb63a7f8da30ef5a188a8"
+      "bytes": 12510,
+      "sha256": "3659e04aa8cd8c4d6050eec28c3cc17ebeaca60bfc0fc30525c398926bc53e7f"
     },
     {
       "path": "examples\\context-mesh\\CONTEXT-MESH.md",
@@ -314,8 +314,8 @@
     },
     {
       "path": "skills\\add-wardrobe-garment\\SKILL.md",
-      "bytes": 19875,
-      "sha256": "4b7d8d7d9ae1d2eb5f2eb38d0c36e7fd58fef50d3136831e9e89c0a15c1551bb"
+      "bytes": 20406,
+      "sha256": "0259bfec90d34f934fb9e66e872ea9bf1137b096d66ba51ce8dc7ed48fcddea5"
     },
     {
       "path": "skills\\add-wardrobe-garment\\references\\ACCEPTANCE.md",
@@ -324,8 +324,8 @@
     },
     {
       "path": "skills\\add-wardrobe-garment\\references\\RUNBOOK.md",
-      "bytes": 24819,
-      "sha256": "5b99b2c42060d98104dd3f95aa03b007f5320c997e709f39910a0879d88693dc"
+      "bytes": 25496,
+      "sha256": "efea8a86b80bc1d69650836ea9fea832c01d9557fd573da2c237f915abd223b5"
     },
     {
       "path": "skills\\add-wardrobe-garment\\templates\\RECEIPT.md",
@@ -2485,7 +2485,7 @@
     {
       "path": "source-inventory.json",
       "bytes": 17688,
-      "sha256": "8be6aa306fdd2edd8bc876f852cca1cc8d893ad64490eeb60fa1babe4cadcd6e"
+      "sha256": "1e05ba79e24334e01d05eae36733c912603f7ed076c7e9805204a5b3b615a76f"
     },
     {
       "path": "support-provenance.json",

@@ -26,6 +26,16 @@ built from an isolated intended snapshot: three unrelated context-mesh edits
 in the working checkout cannot be smuggled into this release's checksum list.
 Skill qualification and website deployment have separate receipts; neither
 instruction installation nor an attractive product sheet certifies the other.
+
+The first committed mirror also exposed a smaller but important mismatch:
+working-copy line endings were not the exact canonical Git bytes. Extracting
+the four source blobs corrected that identity before publication. A real
+Copilot catalogue check then found a more consequential failure: an unquoted
+colon in the description made the skill invisible, although the hash/link
+validator passed and the CLI returned zero. A folded YAML description restores
+the exact enabled project entry. The skill now requires that native discovery
+check; unrelated personal-skill errors stay outside this change.
+
 This is a maintained story source, not a newly rendered/accepted journal PDF.
 
 ## 2026-12-18 - Check what GitHub actually received

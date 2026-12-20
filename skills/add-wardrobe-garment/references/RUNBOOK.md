@@ -328,10 +328,13 @@ authorized, deliver the verified local integration with that boundary explicit.
 
 Read `.github\workflows\pages.yml`, `deploy-qualified.yml`,
 `scripts\verify-qualified-release.py` and the actual qualification manifest.
-The manual qualified workflow currently rebuilds pinned `e125162`, not whatever
-inventory happens to be on main. Its170 cases and666 artifact files belong to
-that historical qualification; a new garment needs a new exact source/artifact
-receipt and required gates, not edited denominators or a reused green run.
+The manual qualified workflow rebuilds its explicit pinned source, not whatever
+inventory happens to be on main. Match that checkout, the verifier's reviewed
+source/case/artifact contract and the receipt. The historical `e125162` receipt
+has170 cases and666 files; those do not qualify a later garment. A new garment
+needs a new exact source/artifact receipt and required gates, not edited
+denominators or a reused green run. Preserve canonical static bytes across
+checkout line endings without changing their substantive content.
 The successful older deployment did not pass all live optical checks.
 Preserve that failure evidence and the open wallpaper workstream.
 
@@ -346,3 +349,10 @@ instruction/support bytes, bind to the real website source commit, and protect
 unrelated dirty files. Check canonical discovery, both repositories' remote
 heads and asset delivery separately. No private garment originals, receipts,
 context stores or credentials belong in the library payload.
+
+Use the installed CLI's `copilot skill list --json` from the actual website
+checkout to verify native discovery: assert `add-wardrobe-garment`, source
+`project`, enabled state and the expected directory. The CLI can report invalid
+YAML yet return zero with that entry omitted. Quoted or folded descriptions
+keep colon-space text valid. Do not confuse catalogue presence with a reload
+of an already-running host, or fix unrelated personal-skill diagnostics.
