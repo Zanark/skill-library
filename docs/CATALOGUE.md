@@ -1,5 +1,17 @@
 # Skill Catalogue
 
+## Wardrobe authoring
+
+### add-wardrobe-garment
+
+Complete project-bound onboarding for an explicitly owned Valet garment:
+ordered combinations and hems, realistic garment-only products, photographic
+templates, exact-editorial priority, authored scores, saved-rating-gated new
+editorials, Styles/Compare, automatic tools, private/export compatibility and
+fresh source-bound delivery. Missing visual review and unfinished execution
+remain explicit; installing instructions does not add inventory.
+See [the workflow and support](../skills/add-wardrobe-garment/README.md).
+
 ## Work planning
 
 ### ado-workplan

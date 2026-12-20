@@ -275,6 +275,19 @@
           "children": []
         }
       ]
+    },
+    {
+      "title": "wardrobe-authoring",
+      "name": "Wardrobe Authoring",
+      "prompt": "Follow the project-bound owned-garment workflow and its separate image, private-state and publication gates.",
+      "children": [
+        {
+          "title": "add-wardrobe-garment",
+          "name": "Valet Garment Onboarding",
+          "prompt": "Use skills/add-wardrobe-garment/SKILL.md and the supporting RUNBOOK, ACCEPTANCE and RECEIPT for exact inventory, grouped hems, product imagery, photographic templates, authored versus personal ratings, existing editorial priority, Styles/Compare, automatic tools, exports and fresh qualified delivery. Missing prerequisites remain visible.",
+          "children": []
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,15 @@
 [
   {
+    "name": "add-wardrobe-garment",
+    "source": "git:Zanark/Valet-de-chambre@e8c2b9a5965a94c87acade2b9b5bfc5f9e0798d5:.github/skills/add-wardrobe-garment/SKILL.md",
+    "destination": "skills\\add-wardrobe-garment\\SKILL.md",
+    "sha256": "d5e83e2da53403a168faab24c8009290feb239b2ac82a76186f2ddb753e1c996",
+    "sourceRepository": "Zanark/Valet-de-chambre",
+    "sourceCommit": "e8c2b9a5965a94c87acade2b9b5bfc5f9e0798d5",
+    "documentationProfile": "runbook",
+    "installation": "bundled"
+  },
+  {
     "name": "ado-workplan",
     "source": "C:\\devdesk\\tools\\copilot\\skills\\ado-workplan\\SKILL.md",
     "destination": "skills\\ado-workplan\\SKILL.md",

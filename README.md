@@ -7,7 +7,7 @@
 Reusable Copilot skills, arranged by the work you want to do.
 Write the book. Keep the story. Make the video. Remember where you left off.
 
-`41 inventory definitions` · `21 default installs` · `6 workbenches`
+`42 inventory definitions` · `22 default installs` · `6 workbenches`
 
 | Knowledge & planning | Creation & discovery |
 |---|---|
@@ -20,9 +20,9 @@ Write the book. Keep the story. Make the video. Remember where you left off.
 **[Full catalogue](docs/CATALOGUE.md)** ·
 **[Source inventory](source-inventory.json)**
 
-The default install contains **21 entries**. Another **20 ClipFarm definitions**
+The default install contains **22 entries**. Another **20 ClipFarm definitions**
 require an explicitly selected compatible checkout. Verona is a separate skill
-copy outside that 41-definition inventory; its application and models are not bundled.
+copy outside that 42-definition inventory; its application and models are not bundled.
 
 ## Documentation
 
@@ -62,6 +62,14 @@ copy outside that 41-definition inventory; its application and models are not bu
 |---|---|
 | [`ado-workplan`](skills/ado-workplan/README.md) | Turn ADO sprint items into a time-blocked workplan |
 | [`dayplan`](skills/dayplan/README.md) | Combine sprint work and livesite duties into one day plan |
+
+## Wardrobe authoring
+
+| Skill | Reach for it when you want to… |
+|---|---|
+| [`add-wardrobe-garment`](skills/add-wardrobe-garment/README.md) | Complete a garment's Valet inventory, combination/template/review/private/export workflow with honest asset and publication gates |
+
+This is a project-bound instruction, not a bundled website or runtime AI service.
 
 ## Video and music
 

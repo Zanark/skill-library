@@ -1,0 +1,24 @@
+# Portable wardrobe-onboarding instructions
+
+Status: IN_PROGRESS
+Milestone: Publish the complete source-bound add-wardrobe-garment skill and support in Zanark/skill-library.
+Dependencies: Reviewed website skill source and explicit owner publication authority.
+Purpose: Make the current Valet workflow reusable without mistaking instruction installation for garment production or website delivery.
+Tasks:
+- [ ] Copy exact reviewed website instruction/runbook/acceptance/receipt bytes into the canonical skill directory.
+- [ ] Register the real source commit/hash and runbook profile; update README/catalogues and maintain source-based support resolution.
+- [ ] Validate instructions, relative links, installer rebasing and the clean intended portable payload.
+- [ ] Preserve all three unrelated context-mesh implementation changes byte-for-byte.
+- [ ] Review, commit and push intended files as Zanark with actual session trailers; independently verify the remote revision and support bytes.
+- [ ] Update the development journal, documentation reference and issue/Project backlinks.
+Acceptance criteria:
+- Current ordered combinations/hems, photographic templates, exact-editorial priority, personal-rating gate, realistic garment assets, automatic tools, private/export compatibility and source-bound delivery are covered.
+- Project-bound instructions execute only in the verified Valet checkout; library installation creates neither inventory nor runtime/AI services.
+- Source hashes and public payload match the actual intended Git snapshot, excluding private assets, context and credentials.
+- Canonical publication is verified separately from the unfinished garment's asset/UI/website gates.
+Completion evidence:
+- Owner explicitly authorized updating and pushing this repository with the existing scoped credential runner.
+- Three unrelated context-mesh implementation files are protected; no new garment images or website runtime belong in this payload.
+- Canonical registration, qualification and remote publication pending.
+Completion log:
+- 2026-12-20 - Started the commissioned canonical onboarding-skill publication; retained the separate website/image-review boundary.
