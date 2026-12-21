@@ -80,7 +80,10 @@ the bulk installer rebases its support prefix. It bundles no website runtime.
    Request-path pushes to trusted `main` start publication automatically.
    Manual dispatch defaults `publish=false`; set `publish=true` only under
    explicit authority. Do not separately dispatch a duplicate publication.
-6. Observe `plan -> prepare -> validate -> publish -> deploy`. Preparation is
+6. Capture the started run's URL/ID and return to queued garment work; do not
+   wait on or watch each run. The owner explicitly defers outcome checks to a
+   later batch. Hosted stages remain `plan -> prepare -> validate -> publish ->
+   deploy`. Preparation is
    a Windows matrix (maximum four parallel requests). Validation integrates
    once, tests package/workflow/preparation guards and qualifies the exact
    scope through **npm**, not bare Node:
@@ -105,6 +108,13 @@ the bulk installer rebases its support prefix. It bundles no website runtime.
    The owner's routine priority is validated integration plus authorized
    commit/push/deploy initiation. Public readback is follow-up, not a blocking
    full-site wallpaper audit and never an invented success.
+
+Nonblocking work does not remove publication serialization. Prepare subsequent
+assets and requests while a run proceeds, but do not advance trusted `main`
+under an in-flight publisher's planned-source check. At a later publication
+boundary, use the actual updated inventory for cross-layer coverage and batch
+compatible pending requests. Never weaken the stale-main guard to claim that
+several conflicting publishers completed.
 
 ## Image, rating and failure boundaries
 

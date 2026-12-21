@@ -246,6 +246,18 @@ publication authority, `-f publish=true` enables source publication and Pages.
 Do not dispatch again if the request-path push has already initiated the
 intended run. Do not claim initiation without an actual run URL/ID.
 
+Capture the started run's URL/ID, then return to queued garment work: the
+owner explicitly requests no waiting or watching each run. Review outcomes
+together in a later batch; an initiated run is not a successful one. Stopping
+a local watcher does not cancel the remote run.
+
+Nonblocking work does not remove publication serialization. Prepare queued
+assets and requests without advancing trusted `main` under an in-flight
+publisher's planned-source check. At safe publication boundaries, derive and
+review cross-layer recipes against the actual updated inventory and batch only
+compatible pending requests. Preserve separate long/short runs and the
+stale-main guard; never race publishers or weaken their checks.
+
 ## 6. Hosted state machine
 
 - **plan**: trusted repository plus `refs/heads/main`, exact event SHA checkout,
