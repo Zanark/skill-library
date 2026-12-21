@@ -7,7 +7,7 @@
 Reusable Copilot skills, arranged by the work you want to do.
 Write the book. Keep the story. Make the video. Remember where you left off.
 
-`42 inventory definitions` · `22 default installs` · `6 workbenches`
+`43 inventory definitions` · `23 default installs` · `6 workbenches`
 
 | Knowledge & planning | Creation & discovery |
 |---|---|
@@ -20,9 +20,9 @@ Write the book. Keep the story. Make the video. Remember where you left off.
 **[Full catalogue](docs/CATALOGUE.md)** ·
 **[Source inventory](source-inventory.json)**
 
-The default install contains **22 entries**. Another **20 ClipFarm definitions**
+The default install contains **23 entries**. Another **20 ClipFarm definitions**
 require an explicitly selected compatible checkout. Verona is a separate skill
-copy outside that 42-definition inventory; its application and models are not bundled.
+copy outside that 43-definition inventory; its application and models are not bundled.
 
 ## Documentation
 
@@ -68,6 +68,7 @@ copy outside that 42-definition inventory; its application and models are not bu
 | Skill | Reach for it when you want to… |
 |---|---|
 | [`add-wardrobe-garment`](skills/add-wardrobe-garment/README.md) | Batch Valet garment integration, exact local validation and authorized push/deployment initiation; public readback stays follow-up |
+| [`onboard-garment-action`](skills/onboard-garment-action/README.md) | Explicitly selected, separate Actions experiment: reviewed public-safe packages, scoped qualification, frozen-source publication and direct Pages deployment |
 
 This is a project-bound instruction, not a bundled website or runtime AI service.
 

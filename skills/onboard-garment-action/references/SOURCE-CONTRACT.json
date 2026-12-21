@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "authorship": "New owner-commissioned skill authored canonically in Zanark/skill-library; separate project-discoverable mirror in Valet-de-chambre. No existing add-wardrobe-garment file is changed.",
+  "observedDate": "2026-12-21",
+  "sourceRepository": "Zanark/Valet-de-chambre",
+  "baselineCommit": "8ebdf239294fba441c6b15cb0c99beaf0ecf3da2",
+  "sourceState": "Working-tree implementation inspected, including then-uncommitted files. Baseline is not a committed-source pin for these implementation bytes or a hosted success claim.",
+  "files": [
+    {
+      "path": "scripts/onboard-garment.mjs",
+      "sha256": "56a9d51e12f24631627b69859935775086ca5ee5d0ea641a36c22ac0a8d935a2"
+    },
+    {
+      "path": "scripts/prepare-garment-package.py",
+      "sha256": "b45ab321f4ae46d100ff32ebb036c2f6e114c779269ddfec83ae44e3ee676d71"
+    },
+    {
+      "path": "scripts/check-garment-onboarding.mjs",
+      "sha256": "ba56988dbde586c1397c33475711c442dc4efababb15a0102f215ab835706243"
+    },
+    {
+      "path": ".github/workflows/onboard-garment.yml",
+      "sha256": "5839146592e1f066c94cb1578ca5c74f46323b378e83cefe17626eb3dac8ca46"
+    },
+    {
+      "path": "scripts/requirements-onboarding.txt",
+      "sha256": "c207703f0790ab345df7484746669e7e74c5a363be63ff3622609d1cfb33a2e0"
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "9f594352711612448c4c4ff446eeda33f2420e36aff2b8462ea0037162a27543"
+    }
+  ],
+  "workedRequest": {
+    "id": "deep-black-oversized-tee",
+    "compositions": 65,
+    "newDedicatedEditorials": 0,
+    "hostedRunOutcome": "Not established by skill publication."
+  },
+  "payloadBoundary": "Instructions and public-safe support/provenance only. No website runtime, product/reference images, private records, credentials, generated previews or workflow artifacts copied."
+}

@@ -1,6 +1,6 @@
 # Portable skills and private migration
 
-The repository defines 42 inventory-listed skills: 22 default bulk
+The repository defines 43 inventory-listed skills: 23 default bulk
 entries and 20 additional current-checkout ClipFarm skills, with operating docs,
 and the implementation projects behind Context Mesh, ClipFarm, Documentation
 Mesh and Speak. It does **not** contain private conversations, recordings, career
@@ -34,9 +34,9 @@ python .\scripts\install_skill_library.py --clipfarm-root "D:\Work\ClipFarm"
 ```
 
 See [the ClipFarm setup and source boundary](CLIPFARM-SKILLS.md).
-Without that flag the 22-entry default is installed and the
+Without that flag the 23-entry default is installed and the
 20 additional definitions are reported as skipped. With a fully compatible
-root, 42 definitions are installed. A checkout without the cleanup CLI
+root, 43 definitions are installed. A checkout without the cleanup CLI
 module or its support files skips only that entry. The external checkout and its dependencies are
 never copied, installed or modified by this option.
 
@@ -84,6 +84,7 @@ unrelated existing skill. An already-running Copilot session may need
 
 | Skill | Public support | Separate prerequisite/state |
 |---|---|---|
+| onboard-garment-action | Separate authored Actions skill, runbook and implementation fingerprints; no website code or images | Prepared compatible Valet checkout, reviewed public-safe request and exact assessments, real visual review, scoped credentials and explicit publication authority; installation does not execute Actions |
 | ado-workplan | Skill, examples and operating docs | Authenticated ADO/WorkIQ services and private reports |
 | career-forensics | Complete recovery/report instructions | Private CareerKB, source documents and protocols |
 | clipfarm-leetcode | Python engine, static UI, tests, workflow docs, launch/install scripts, exact observed dependency versions | Original media, artwork rights, models, production ledgers and frozen producers |

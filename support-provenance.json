@@ -52,6 +52,7 @@
     }
   ],
   "maintainedInRepository": [
+    "skills\\onboard-garment-action",
     "skills\\context-mesh\\implementation",
     "skills\\clipfarm-leetcode\\implementation\\README.md",
     "skills\\clipfarm-leetcode\\implementation\\AGENTS.md",
@@ -60,6 +61,15 @@
     "skills\\clipfarm-leetcode\\implementation\\TODO",
     "examples\\context-mesh"
   ],
+  "onboardGarmentAction": {
+    "source": "Repository-authored separate owner-commissioned skill",
+    "implementationEvidence": "skills\\onboard-garment-action\\references\\SOURCE-CONTRACT.json",
+    "projectMirror": "Zanark/Valet-de-chambre:.github/skills/onboard-garment-action/SKILL.md",
+    "websiteRuntimeCopied": false,
+    "privateStateOrMediaCopied": false,
+    "existingAddWardrobeGarmentChanged": false,
+    "hostedRunOutcomeClaimed": false
+  },
   "clipfarmSkillSnapshots": {
     "sourceRepository": "Zanark/ClipFarm",
     "sourceCommit": "80abfbbd20cf50b86f02cba4e8069dda73fbb19a",

@@ -212,6 +212,17 @@ activating the other or changing another session's runtime.
 - Career Forensics distinguishes artifact evidence, inference, and user recall.
 - NSE Advisor requires current market data to support current-price recommendations and must identify stale data.
 
+### Separate Valet Actions experiment
+
+`onboard-garment-action` is an explicitly selected alternative execution route,
+not a revision of `add-wardrobe-garment`. It consumes reviewed public-safe
+requests in the website's existing Actions implementation and relies on the
+website's fashion-scoring/contributor contracts. It does not import the runtime
+or authorize editing the old skill. Changes to package schema, recipe
+construction, qualification, frozen-source publisher or direct Pages workflow
+require reviewing the new skill/runbook and source-contract fingerprints.
+Instruction publication and website deployment remain separate.
+
 ## Change-impact matrix
 
 | Change | Review these skills |

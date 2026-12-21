@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12316,
-      "sha256": "98afdbf40c015239dfbbbaf688a40395148dc020e71c8738b5851e4902415a76"
+      "bytes": 12548,
+      "sha256": "1254a0fd74d5a511ad6d584ae23911713ec9b511ea0d889a8e6d32557423d11d"
     },
     {
       "path": "TODO\\00_INDEX.todo",
@@ -89,8 +89,8 @@
     },
     {
       "path": "docs\\CATALOGUE.md",
-      "bytes": 15239,
-      "sha256": "3d8fc6335f355d1d16511e9c88203ef6039a1913ca2f3a1869216db9cd2cbceb"
+      "bytes": 15951,
+      "sha256": "af4d83cf7c1a66872e0a8b406cf9d34dfaa7d61094dc20e424e38478672e84a5"
     },
     {
       "path": "docs\\CLIPFARM-SKILLS.md",
@@ -109,8 +109,8 @@
     },
     {
       "path": "docs\\GLOSSARY.md",
-      "bytes": 4322,
-      "sha256": "34ba9fcb0cd3376e7725550f446686eabf6de76a9f0f4838c0b5634588aa7a4d"
+      "bytes": 4548,
+      "sha256": "3f048182ee8061ebe7f79e201916a6c8e3cfe7925d71ca6ad40fc71bda4d5268"
     },
     {
       "path": "docs\\MAINTENANCE-PLAYBOOK.md",
@@ -119,23 +119,23 @@
     },
     {
       "path": "docs\\PORTABILITY.md",
-      "bytes": 18791,
-      "sha256": "8094023fb57609b5e863b4a4190b0b28d74c797001f39e98cdf7c5950694f94b"
+      "bytes": 19124,
+      "sha256": "8f305d914190b40fd37b1bdff1ca7f42928e0031540570c64e7317e204dd78ad"
     },
     {
       "path": "docs\\PROVENANCE.md",
-      "bytes": 10103,
-      "sha256": "4dab9a82440be80452dd8e8df1bcbd0f57e01ccc256b93aef61f5387cd81f50d"
+      "bytes": 10450,
+      "sha256": "bd33c13e9b19bfb04b8148cbe5f480ee7163f23c0d8a7a884716474a0dbaa5d1"
     },
     {
       "path": "docs\\README.md",
-      "bytes": 2838,
-      "sha256": "727181432b670669a596d3968136c9fec8463871b75c71111be0a962f49c5014"
+      "bytes": 3062,
+      "sha256": "cf5cb88be4a4da923ece8d4542b7a11ceaea7019cdb75393827c2b0fb069cc4d"
     },
     {
       "path": "docs\\SKILL-RELATIONSHIPS.md",
-      "bytes": 11528,
-      "sha256": "e235c77c48ac06c2cbd8c8da4e3edb990d17414e3db880ca63469f2fa8c7b639"
+      "bytes": 12176,
+      "sha256": "c7b14bf3cf02847782dbb1375061e7919c3fdf72c9d07c64f4f88755bb36b924"
     },
     {
       "path": "docs\\assets\\category-context.svg",
@@ -179,8 +179,8 @@
     },
     {
       "path": "docs\\catalogue.json",
-      "bytes": 22459,
-      "sha256": "35930624e95ce0de2a5336d96f739fe09b6c9cd0293e9096d77dfdb915a39507"
+      "bytes": 23230,
+      "sha256": "618ebcf57ed9c512c40a5f1ef5f3c16298925060e000886cf0afd859275403ca"
     },
     {
       "path": "docs\\clipfarm-source-manifest.json",
@@ -2203,6 +2203,26 @@
       "sha256": "fff575c98e0484ca62a437c3b2597e08676816d1dd90d084bcc12599a0801c49"
     },
     {
+      "path": "skills\\onboard-garment-action\\README.md",
+      "bytes": 1383,
+      "sha256": "4d55370fc55f585297febcc815c8526f421e00e7f1c8dea1c6bda4a67737e04e"
+    },
+    {
+      "path": "skills\\onboard-garment-action\\RUNBOOK.md",
+      "bytes": 17757,
+      "sha256": "1e5b5fa7385ed2dd8f7836ceca75158bd6ebb3c5b2973bfee6ef029b1c3f5c9e"
+    },
+    {
+      "path": "skills\\onboard-garment-action\\SKILL.md",
+      "bytes": 9219,
+      "sha256": "8a0fb8eb86a349096470d136283a74e50893a37c55b0772cfba48688b4b3d067"
+    },
+    {
+      "path": "skills\\onboard-garment-action\\references\\SOURCE-CONTRACT.json",
+      "bytes": 1875,
+      "sha256": "74bcfec259bf8efdd8f292c05806145d80417341bbe0e5995e902b7eb0f728e0"
+    },
+    {
       "path": "skills\\open-market-tea\\README.md",
       "bytes": 1929,
       "sha256": "8677c076f99278742a0f1ef1693bd0ed15fda478a4b9fd8a47ea750739a639d8"
@@ -2484,13 +2504,13 @@
     },
     {
       "path": "source-inventory.json",
-      "bytes": 17688,
-      "sha256": "c16f262f3dad7866667e83966c3900cdf3e4da8bdfcebaa7b9c16f798bf2dd16"
+      "bytes": 18015,
+      "sha256": "6bbbc3f37df62554cc0ce9f4b929fc9b37497f405eb87875e251673346e3e91c"
     },
     {
       "path": "support-provenance.json",
-      "bytes": 2379,
-      "sha256": "bb86719aaab4ff12b87d1756b64414821386e13d3a99497c6c1ad271568e60a5"
+      "bytes": 2884,
+      "sha256": "4c6dcb7efd148f3f1496a971d82becd50fa0f3b69c3ec1e00bb02915314c1ee6"
     },
     {
       "path": "tests\\portable_documentation_smoke.py",

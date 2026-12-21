@@ -2,6 +2,18 @@
 
 ## Wardrobe authoring
 
+### onboard-garment-action
+
+Separate owner-requested GitHub Actions experiment, not a replacement for
+`add-wardrobe-garment`. Known long/short tops use public-safe product packages,
+exact authored assessments, actual draft/visual/hash review, parallel Windows
+preparation, one scoped qualification, frozen-source publication and direct
+Pages deployment. New mixed long/short batches and unsupported construction
+are rejected; no private references or new unrated dedicated editorials.
+Authorized commit/push/deploy initiation comes before separate public readback,
+without unrelated wallpaper gates. Installation is not hosted execution.
+See [the skill and runbook](../skills/onboard-garment-action/README.md).
+
 ### add-wardrobe-garment
 
 Complete project-bound onboarding for an explicitly owned Valet garment:

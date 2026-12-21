@@ -17,6 +17,7 @@
 | Development journal | Source-backed causal project story in newest-first diary form, with a clickable date/time timeline rather than a conventional index |
 | Evidence | Persisted support for a claim, decision, relationship, score, or output |
 | Folder heatmap | Offline directory-size treemap and sortable metadata tables; a review tool, not a deletion tool |
+| Garment Actions experiment | Explicitly selected Valet public-safe package pipeline, separate from ordinary wardrobe onboarding; frozen-source publication and Pages deployment do not establish independent public readback |
 | IcM | Incident Management system used by the livesite planning skills |
 | Immutable draft | A rendered ClipFarm candidate that is revised by creating a new draft rather than overwriting history |
 | IST | India Standard Time, UTC+05:30 |

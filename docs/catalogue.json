@@ -282,6 +282,12 @@
       "prompt": "Follow the project-bound owned-garment workflow and its separate image, private-state and publication gates.",
       "children": [
         {
+          "title": "onboard-garment-action",
+          "name": "Separate Valet Garment Actions Experiment",
+          "prompt": "Use skills/onboard-garment-action/SKILL.md and RUNBOOK.md only for explicitly selected Actions onboarding. Known tops need reviewed public-safe product packages and exact authored composition assessments. Draft, visually review and bind hashes before parallel Windows preparation and one scoped npm qualification. Preserve frozen-source publisher and direct Pages deploy; reject unsupported construction and new mixed long/short batches. No private references, new unrated editorials, unrelated wallpaper gates or invented hosted success. Existing add-wardrobe-garment remains unchanged.",
+          "children": []
+        },
+        {
           "title": "add-wardrobe-garment",
           "name": "Valet Garment Onboarding",
           "prompt": "Use skills/add-wardrobe-garment/SKILL.md and the supporting RUNBOOK, ACCEPTANCE and RECEIPT for exact inventory, grouped hems, product imagery, photographic templates, authored versus personal ratings, existing editorial priority, Styles/Compare, automatic tools, exports and fresh qualified delivery. Missing prerequisites remain visible.",

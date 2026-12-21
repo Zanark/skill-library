@@ -1,0 +1,147 @@
+---
+name: onboard-garment-action
+description: >-
+  Prepare and publish a reviewed public-safe owned-garment request through Valet
+  de chambre's experimental GitHub Actions pipeline. Use only for explicit
+  garment Actions onboarding or its rehearsal: known long/short top constructions,
+  exact authored composition assessments, draft visual review and hashes,
+  parallel Windows packages, one scoped qualification, frozen-source publication
+  and direct Pages deployment. Separate from add-wardrobe-garment; no arbitrary
+  new construction, mixed new long/short batch, private references or new unrated
+  dedicated editorials.
+---
+
+# Onboard a garment through GitHub Actions
+
+This is the owner's **separate experiment**, not a replacement for, extension
+of, or permission to edit `add-wardrobe-garment`. Use it when the owner explicitly
+requests the Actions route. Ordinary wardrobe integration remains with the
+existing skill. Skill maintenance alone never adds a garment or starts a run.
+
+Read the complete runbook at
+`C:\devdesk\homedesk\skill-library\skills\onboard-garment-action\RUNBOOK.md`.
+In the website checkout, also read `AGENTS.md`, `docs\GARMENT-ACTIONS.md`,
+`scripts\onboard-garment.mjs`, `scripts\prepare-garment-package.py`,
+`scripts\check-garment-onboarding.mjs` and
+`.github\workflows\onboard-garment.yml`. The actual source contract wins over
+these instructions if implementation changes; stop and report drift.
+The installed instruction depends on this library checkout for support;
+the bulk installer rebases its support prefix. It bundles no website runtime.
+
+## Authority and inputs
+
+- Operate only in the verified `Zanark/Valet-de-chambre` checkout and only on
+  explicitly owned garments. Preserve stable IDs, private records, local photos,
+  exact existing editorials, ordered layers and both hems.
+- The pipeline handles `category: top`, known `long-sleeve`/`short-sleeve`
+  models, optional `waffle`/`vertical-rib` texture and `crew`/`henley` neckline
+  (no short-sleeve henley). These enum checks are not proof that arbitrary
+  construction is supported: registered templates must represent it honestly.
+  New bottoms, jackets, dresses, geometry, masks or constructions need separate
+  implementation authority. Never relabel them to pass the validator.
+- New long- and short-sleeve additions **must use separate runs**. After the
+  first run updates inventory, derive and review the second against that
+  inventory so cross-layer combinations are included. Same-construction pending
+  requests may share a run, subject to complete exact reviews.
+- Each request is `onboarding\requests\<id>\manifest.json` plus the exact
+  public-safe `product.png`: 600x800 RGBA, transparent margins/corners and opaque
+  fabric. No people, private supplied references, remote URLs, credentials or
+  original private captures enter Git or Actions artifacts.
+- Manifest v1 requires explicit ownership, public-safe declaration, actual
+  preparing-session UUID, garment metadata with size unknown unless confirmed,
+  product SHA-256/provenance, actual visual-review evidence, four reviewed
+  output hashes and every exact composition's authored assessment and separate
+  recommendation. Derive recipe keys from the entrypoint, never from a guessed
+  count. Use the website's `fashion-scoring` skill for assessments.
+
+## Execute the experiment
+
+1. Establish authorized request scope and publication intent. Inspect clean/
+   dirty state; never absorb another session's changes. Measure from the real
+   owner request, retaining failed attempts. Read the source before promising
+   supported construction or batching.
+2. Author the public-safe request. Use `describe`/the exported `recipes`
+   function to derive all ordered combinations and hems against current
+   inventory. Supply all five rubric components, specific evidence and honest
+   limitations for each; recommendation rank/status is not an AI total or a
+   personal rating.
+3. Generate an explicitly unreviewed **draft**, inspect its actual product
+   editions and complete photographic previews, then save actual reviewer/date/
+   findings and output hashes. Bootstrap hash placeholders only as described
+   in the runbook; placeholders never establish review or publication readiness.
+   Run non-draft preparation again to reproduce reviewed bytes. A contact sheet
+   is an index, not proof of unseen native detail. Never invent visual approval.
+4. Validate the selected plan. `verify-existing` is a nonpublishing rehearsal
+   matching an existing garment exactly; never mix it with `add`.
+5. Commit/push the reviewed public request and required pipeline implementation
+   only when authorized, using the manual's scoped credential runner as
+   `Zanark`. Verify that user first. Use per-command Git identity and the actual
+   session trailers; do not alter global credentials/identity or force push.
+   Request-path pushes to trusted `main` start publication automatically.
+   Manual dispatch defaults `publish=false`; set `publish=true` only under
+   explicit authority. Do not separately dispatch a duplicate publication.
+6. Observe `plan -> prepare -> validate -> publish -> deploy`. Preparation is
+   a Windows matrix (maximum four parallel requests). Validation integrates
+   once, tests package/workflow/preparation guards and qualifies the exact
+   scope through **npm**, not bare Node:
+
+   ```powershell
+   npm run onboarding:action -- check --prepared .local\prepared
+   ```
+
+   This needs npm's `npm_execpath`. It runs one build/domain pass plus scoped
+   environment, exact garment desktop/phone and isolated automatic-tools E2E
+   cases. Qualification sets `VALET_ONBOARDING_IDS` to the prepared IDs so
+   golden-image tests do not require unrelated historical `.local` previews.
+   Keep hash-bound onboarding/template JSON LF-normalized. Do not bolt on
+   unrelated wallpaper/native/full-audit gates.
+7. Let the publisher restore the frozen validated source, verify tree/diff/
+   asset hashes and unchanged remote `main`, commit only allowed integration
+   paths, push normally and read back its SHA. It never rebuilds. The separate
+   Pages job deploys the already-qualified artifact directly: an Actions-token
+   source push is not relied on to trigger another workflow.
+8. Report local qualification, request/source commit, push, run URL, deployment
+   initiation/completion and independent public readback as **separate states**.
+   The owner's routine priority is validated integration plus authorized
+   commit/push/deploy initiation. Public readback is follow-up, not a blocking
+   full-site wallpaper audit and never an invented success.
+
+## Image, rating and failure boundaries
+
+Product references may be generated with appropriate separate image authority;
+label them approximations, not actual owned-garment photographs. Photographic
+quick-look templates preserve shading and all unmasked pixels, reuse each
+style/hem base and retain fabric/cut limitations. They are not dedicated
+editorials or evidence of wear, fit, likeness or new distinct poses.
+Grid cards remain garment boards, not a new raster per combination; model
+previews appear only after opening. Existing exact editorials always win and
+their failures stay visible without silent template substitution.
+
+**No new unrated dedicated editorials.** New dedicated production requires that
+exact ordered outfit's readable, durably saved personal rating >=3/5 and
+separate production authority. AI rubric points, visit-only/unavailable ratings
+and template coverage cannot satisfy this. This pipeline does not produce them.
+
+On missing input, unsupported construction, incomplete keys, stale main,
+changed hashes, missing exact E2E cases, failed preparation or qualification:
+stop publication, preserve diagnostics and state the actual failed/not-run
+stages. Never edit reviewed hashes to disguise differing output. Rebase/
+reprepare/review against current inventory after main advances; never force.
+No browser runtime AI, server, accounts or daily questionnaires are introduced.
+
+## Current worked request and maintenance
+
+As observed on 2026-12-21, `deep-black-oversized-tee` has **65 compositions**:
+five bottoms x (standalone untucked + tucked + eleven owned long-sleeve inners).
+It is the owner's black oversized waffle short-sleeve crew top; size remains
+unknown. Reused bases approximate its oversized cut. This is a source-backed
+example, **not a claim that its workflow or deployment succeeded**. The first
+hosted run is pending at this documentation checkpoint.
+
+Synchronizing this new skill publishes only instructions/support and registries,
+not website inventory or workflow outcomes. Keep `add-wardrobe-garment` files
+byte-for-byte unchanged. Reconcile this skill's source-contract hashes,
+catalogues, provenance and portable payload after reviewed changes. Validate
+an isolated intended library snapshot, excluding unrelated dirty files, and
+verify native project discovery with `copilot skill list --json`. A restarted/
+reloaded host may be needed for new discovery; never restart the owner's host.
