@@ -1,5 +1,12 @@
 # Garment onboarding receipt
 
+For palette corrections, record the owner's wording, retained saved IDs,
+previous and replacement swatches, locally derived versus generated product
+provenance, changed cache revisions and the superseding scoped fashion
+review. List **actual rendered exact-recipe previews** inspected, separately
+from unrecoloured construction bases. Preserve superseded qualification
+attempts; a changed palette requires a fresh final-source qualification.
+
 For the smoothed white-contour edition record opaque/transparent/outlined
 source and output hashes, actual image review, original-byte preservation,
 shared Collection/pieces/boards/tools/export routing and private-photo bypass.

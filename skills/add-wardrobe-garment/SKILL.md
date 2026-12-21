@@ -238,6 +238,18 @@ or generate unrated dedicated editorials to hide it. Record any material-
 fidelity acceptance that remains unresolved rather than claiming exact
 smooth-fabric reproduction from a template.
 
+Review colour on the **actual rendered exact-garment previews**, not only
+the original base photographs or a swatch. Label unrecoloured base sheets
+as construction references, never final previews. The owner's later
+21 December correction identifies this smooth item as **dusky blue**, not
+bright royal blue; retain its `navy-half-sleeve`/`navy-blue` saved identities.
+Keep product rasters, inventory/outer swatches, visible names and both
+revisioned exports consistent. A changed palette requires a new scoped
+fashion review, not silently retained dark-navy explanations. Check both
+hems, both trouser families and crew/Henley layers, including muted colour,
+preserved shading and unchanged unmasked pixels. Keep generated originals
+and accurately identify local colour corrections in provenance.
+
 An unreviewed output or placeholder is not a finished catalogue asset.
 Code recolouring of an existing realistic product raster, if appropriate to
 the new construction, must retain its real source/provenance and undergo new

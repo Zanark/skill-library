@@ -21,6 +21,11 @@ and four-view smooth-navy regressions have separate evidence in the website
 project. Navy specifically tests uniform non-waffle construction, independent
 hem/layer identities, all selectable inners, retained-template material limits,
 Today versus inventory-insight eligibility, and revisioned product exports.
+Its subsequent owner correction to **dusky blue** also tests actual
+rendered-preview colour rather than unrecoloured construction bases,
+retained saved identities/master, honest local palette derivation and a
+superseding scoped assessment. Muted pixels and unchanged unmasked areas
+must be checked, not inferred from a palette label.
 Consult each actual receipt for its qualification and delivery state; do not
 infer a deployment from installation or reuse an earlier pinned release.
 

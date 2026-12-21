@@ -62,6 +62,16 @@ finite `GalleryOuter` selector, initial/restored gallery state, button guard,
 outer mapping and score palette labels together. Every selected skater
 inner must survive switching to either unrestricted outer.
 
+The owner subsequently corrects this item's visible colour to **dusky
+blue**. Keep the saved IDs and internal family stable while updating its
+visible name, both swatches, product derivatives, revisioned references and
+affected assessment edition. Original bright-blue bases are construction
+references, not reviewed output: inspect actual `renderOutfitTemplates`
+canvases for both hems, both trouser types and crew/Henley skater routes.
+Check the garment's rendered chroma as well as exact preservation of
+unmasked pixels. Retain the generated product master and attribute any
+local colour-only derivative honestly.
+
 Do not equate smooth with size L: only the five original smooth long sleeves
 are confirmed L. The smooth navy short sleeve remains unknown size. Audit
 copy and tests for assumptions such as "every half sleeve is waffle",

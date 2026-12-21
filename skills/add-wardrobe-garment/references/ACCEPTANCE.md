@@ -112,6 +112,18 @@ the sand regression and add navy, both themes, both hems and an exact unrated
 export. These are executable acceptance criteria, not a claim that every
 current visual/publication gate has passed. Consult the private navy receipt.
 
+The owner's later colour correction is **dusky blue**, not bright royal
+blue. `navy-half-sleeve` and `navy-blue` remain stable saved identities;
+visible names and swatches describe muted dusky blue. Validate actual
+rendered canvases, not the unrecoloured construction-reference photographs:
+both hems, both trouser types and crew/Henley layers must show the muted
+palette with retained shading and unchanged unmasked pixels. Product
+derivatives and both export revisions must agree. Local product recolouring
+retains the original generated master and records a derived source, not a
+fictitious new generation. The affected 45 assessments use the explicitly
+superseding v12 colour review; other reviews and all personal stars remain
+unchanged.
+
 ## A missing generator is a blocked deliverable
 
 Hypothetical input: garment facts can be established but required generation
