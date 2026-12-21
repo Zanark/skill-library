@@ -129,14 +129,36 @@ stages. Never edit reviewed hashes to disguise differing output. Rebase/
 reprepare/review against current inventory after main advances; never force.
 No browser runtime AI, server, accounts or daily questionnaires are introduced.
 
+## Partial-publication recovery
+
+A publisher failure can occur **after source was pushed**. Check the actual
+remote commit/trailer and originating job results before repeating anything.
+Qualification now captures distribution hashes while `dist` exists; the
+publisher consumes that manifest without rebuilding or reading missing `dist`.
+
+For already-published source with successful original validation, use the
+explicit trusted-main recovery dispatch only: `publish=true`, both
+`recover_run_id` and full40-character `published_sha`, and no new `request`.
+The workflow must verify the original same-repository/main onboarding run,
+successful validation, failed publication, frozen source tree equal to the
+published commit, planned parent and exact `Onboarding-Run` trailer. Current
+main must be a safe descendant with the built application/assets unchanged,
+and must not drift before deployment. Reuse that original run's frozen
+qualification and Pages artifact; no new image generation/review, UI rerun,
+integration, source commit or rebuild is needed. Missing/expired artifacts or
+failed trust/tree/drift checks block recovery, not justify silently rebuilding.
+Recovery initiation, deployment result and public readback stay separate.
+
 ## Current worked request and maintenance
 
 As observed on 2026-12-21, `deep-black-oversized-tee` has **65 compositions**:
 five bottoms x (standalone untucked + tucked + eleven owned long-sleeve inners).
 It is the owner's black oversized waffle short-sleeve crew top; size remains
-unknown. Reused bases approximate its oversized cut. This is a source-backed
-example, **not a claim that its workflow or deployment succeeded**. The first
-hosted run is pending at this documentation checkpoint.
+unknown. Reused bases approximate its oversized cut. Hosted run50850602903
+passed preparation and scoped validation and pushed garment source2643dcb;
+its publisher then failed reading absent `dist` for the receipt, so deployment
+was skipped. The overall run failed despite source publication. Artifact
+recovery remains pending at this documentation checkpoint.
 
 Synchronizing this new skill publishes only instructions/support and registries,
 not website inventory or workflow outcomes. Keep `add-wardrobe-garment` files

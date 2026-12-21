@@ -68,7 +68,8 @@
     "websiteRuntimeCopied": false,
     "privateStateOrMediaCopied": false,
     "existingAddWardrobeGarmentChanged": false,
-    "hostedRunOutcomeClaimed": false
+    "hostedDeploymentSuccessClaimed": false,
+    "partialPublicationEvidence": "Origin run50850602903 qualified and pushed2643dcb, then failed before deployment; explicit artifact recovery pending"
   },
   "clipfarmSkillSnapshots": {
     "sourceRepository": "Zanark/ClipFarm",

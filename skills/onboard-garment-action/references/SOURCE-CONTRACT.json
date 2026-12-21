@@ -3,12 +3,12 @@
   "authorship": "New owner-commissioned skill authored canonically in Zanark/skill-library; separate project-discoverable mirror in Valet-de-chambre. No existing add-wardrobe-garment file is changed.",
   "observedDate": "2026-12-21",
   "sourceRepository": "Zanark/Valet-de-chambre",
-  "baselineCommit": "8ebdf239294fba441c6b15cb0c99beaf0ecf3da2",
-  "sourceState": "Working-tree implementation inspected, including then-uncommitted files. Baseline is not a committed-source pin for these implementation bytes or a hosted success claim.",
+  "baselineCommit": "2643dcbec16d723cba9b82e847e75bac8eede6db",
+  "sourceState": "Recovery-capable working-tree implementation inspected after partial source publication, including then-uncommitted recovery/controller fixes. Baseline is not a committed-source pin for these new implementation bytes or a deployment success claim.",
   "files": [
     {
       "path": "scripts/onboard-garment.mjs",
-      "sha256": "56a9d51e12f24631627b69859935775086ca5ee5d0ea641a36c22ac0a8d935a2"
+      "sha256": "871786ddc8b3a085fa886ab9521c6ac9a2b3c51f5b22bb49a1583c7ec067b2ce"
     },
     {
       "path": "scripts/prepare-garment-package.py",
@@ -20,7 +20,7 @@
     },
     {
       "path": ".github/workflows/onboard-garment.yml",
-      "sha256": "5839146592e1f066c94cb1578ca5c74f46323b378e83cefe17626eb3dac8ca46"
+      "sha256": "d585167ef1b65d8486cd70bf2aaae09dd46e6c0ce4ba7d5fac1f0ede9932609c"
     },
     {
       "path": "scripts/requirements-onboarding.txt",
@@ -35,7 +35,12 @@
     "id": "deep-black-oversized-tee",
     "compositions": 65,
     "newDedicatedEditorials": 0,
-    "hostedRunOutcome": "Not established by skill publication."
+    "originRunId": 50850602903,
+    "originRunUrl": "https://github.com/Zanark/Valet-de-chambre/actions/runs/50850602903",
+    "originPlannedSha": "b838bde6b57c1e8461f1349f636daaa198f2108d",
+    "publishedSha": "2643dcbec16d723cba9b82e847e75bac8eede6db",
+    "publishedTree": "66c2c2d192681ac7915bbc28c0fc284e3c73e011",
+    "hostedRunOutcome": "GitHub API readback: preparation and validate succeeded; publish failed after actual source push; deploy skipped. Parent reports missing-dist receipt enumeration failure. Artifact recovery pending; no deployment or public-readback success claimed."
   },
   "payloadBoundary": "Instructions and public-safe support/provenance only. No website runtime, product/reference images, private records, credentials, generated previews or workflow artifacts copied."
 }

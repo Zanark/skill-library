@@ -239,6 +239,8 @@ intended run. Do not claim initiation without an actual run URL/ID.
   equal base SHA, with no unexpected changed path. It commits only integration
   paths under the owner identity/session trailers, pushes without force,
   verifies remote source SHA and writes a publication receipt.
+  Distribution hashes are captured during qualification while `dist` exists;
+  the isolated publisher reads that manifest, not an absent local distribution.
 - **deploy**: separate Ubuntu Pages job needs source publication, uses
   `actions/deploy-pages@v4` directly with Pages/OIDC environment permissions.
   This avoids expecting the Actions-token commit to trigger another Pages
@@ -257,7 +259,56 @@ Artifacts retain seven days. They are public-safe by construction, not a safe
 place for private reference images. Website source receipts live in `.local`
 and are not deployed.
 
-## 7. Failure and delivery ledger
+## 7. Partial publication: reuse the qualified artifact
+
+The first hosted run
+[50850602903](https://github.com/Zanark/Valet-de-chambre/actions/runs/50850602903)
+completed preparation and scoped validation successfully, then pushed source
+`2643dcbec16d723cba9b82e847e75bac8eede6db`. Publication subsequently failed
+enumerating absent `dist` for its receipt, and deployment was skipped.
+GitHub job results and the exact commit/parent/run trailer were read back on
+2026-12-21. The run's overall failure must not erase the actual source push or
+be called deployment success.
+
+Do not regenerate images, repeat visual/UI qualification, reintegrate or
+republish the garment merely to finish deployment. The corrected normal path
+captures distribution hashes before source publication. For this already-pushed
+source, the explicit artifact-recovery path is separate from pending requests:
+
+```powershell
+python $runner -- gh workflow run onboard-garment.yml --repo Zanark/Valet-de-chambre --ref main -f publish=true -f recover_run_id=50850602903 -f published_sha=2643dcbec16d723cba9b82e847e75bac8eede6db
+```
+
+This command is a procedure, not evidence that recovery has been dispatched.
+Use it only with deployment authority and the published recovery-capable
+workflow. Leave `request` empty; both recovery inputs are required.
+
+Recovery verifies:
+
+- Trusted same repository, workflow ID/path, main branch and supported original
+  event; completed failed original run, successful `validate`, failed `publish`.
+- Exact full published SHA is an ancestor of dispatch main. Its sole parent
+  equals the original planned SHA; frozen `sourceTree` equals that commit's
+  Git tree, and its `Onboarding-Run` trailer names the original run exactly.
+- Original integration is qualified, not a rehearsal, with matching planned
+  SHA and IDs. Current main still matches the remote and differs only in the
+  recovery workflow's explicit safe maintenance allowlist. Runtime, assets,
+  package inputs and the already-built application remain unchanged.
+- Only the originating run's `onboarding-publication-inputs` and `github-pages`
+  artifacts are downloaded. The original static tar is safely extracted with
+  bounded count/size, no path escape or links, and a required `index.html`;
+  no package code, npm build, image generator or UI test is executed.
+- The original qualified Pages files are reuploaded for this recovery run,
+  then deployed directly. Remote main is checked again before deployment;
+  any intervening drift blocks it.
+
+Missing/expired artifacts, failed provenance/tree checks or changed application
+bytes block this recovery. Do not silently substitute a new build or widen the
+allowlist. Record partial-publication evidence and obtain a separately scoped
+plan if original evidence is unavailable. Actual recovery/deployment and public
+readback remain pending at this checkpoint.
+
+## 8. Failure and delivery ledger
 
 Stop publication for unsupported construction, mixed new sleeve models,
 missing/extra composition keys, malformed/unknown fields, duplicate additions,
@@ -290,7 +341,7 @@ deployment success and independent public readback are distinct claims. Do not
 block initiation on an unrelated whole-site/wallpaper audit, and do not call
 an initiated/queued job a successful deployment.
 
-## 8. Worked example, counterexamples and maintenance
+## 9. Worked example, counterexamples and maintenance
 
 `deep-black-oversized-tee` (2026-12-21): explicitly owned black oversized
 waffle short-sleeve crew T-shirt, size unknown. Its then-current inventory
@@ -300,8 +351,8 @@ approximate on reused photographs. The manifest's reviewed values are evidence
 of a recorded agent review, not independent human approval or a hosted result.
 No private supplied references are copied and no new dedicated editorial is
 authorized by those authored scores.
-The first hosted Actions run is pending at this documentation checkpoint;
-locally reported test results are not a hosted success receipt.
+The first hosted run qualified and published source but failed before deploy;
+see section7. Recovery success/public readback are not established here.
 
 Counterexamples:
 
