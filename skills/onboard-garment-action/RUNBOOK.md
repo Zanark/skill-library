@@ -200,6 +200,23 @@ must remain unchanged.
 Do not add `--full`, unrelated native wallpaper exports or full-catalogue
 optical gates to routine publication. Keep the existing assertions intact.
 
+When extending pipeline/palette coverage, preflight domain tests against an
+**actual isolated integration**, not baseline-only `npm test`: generated
+long-sleeve counts and curated statuses must participate. Derive counts from
+the full inventory; baseline-filter only historical review assertions.
+Preserve curated eligibility unless explicitly changing it: unpictured new
+rows stay `held` with recommendation rank `0`, independently of rubric points.
+This cheap extension preflight does not mandate repeated local build/browser/
+full-site suites for normal requests. Hosted scoped qualification remains
+authoritative; avoid duplicated or unrelated gates.
+
+Blue request run [50861938464](https://github.com/Zanark/Valet-de-chambre/actions/runs/50861938464)
+failed domain tests (85 passed, 16 failed): hardcoded legacy counts/review
+scopes and accidentally recommended unpictured rows expanded the curated edit.
+The owner reports all 101 domains pass after isolated integration of the
+correction. Keep the original run failed; this is not a hosted retry pass.
+Retain garment, assessment points, images and reviewed image hashes unchanged.
+
 ## 5. Initiate the authorized run promptly
 
 Use the development manual's scoped credential runner:
