@@ -13,7 +13,11 @@ Supports reviewed public-safe product packages and exact authored composition
 assessments for known tops and the explicitly implemented navy corduroy
 shacket. Its new outerwear identity, eight-inner/five-bottom scope and two
 navy-retaining photo bases are a bounded exception, not generic jacket
-support. Windows prepares product derivatives and reused
+support. The closed four-hoodie/four-cargo-jogger exception adds sixteen
+untucked pairs, exact shared assessments and complete missing
+partner selection, not arbitrary bottoms or mixed constructions. The standing
+Hoodie Fever base retains the owner's final2+1 cargo-pocket direction.
+Windows prepares product derivatives and reused
 photographic previews in parallel; one qualification freezes source for a
 guarded publisher and direct Pages deployment. Mixed new long/short batches,
 arbitrary construction, private references and new unrated editorials are not

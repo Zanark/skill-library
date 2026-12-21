@@ -2204,23 +2204,23 @@
     },
     {
       "path": "skills\\onboard-garment-action\\README.md",
-      "bytes": 1593,
-      "sha256": "7b1f704d41cc533ea66ea9896b030ff1272c917b925c3c14488c9f00b171135d"
+      "bytes": 1872,
+      "sha256": "13c4cb7ff4f0f6277c07c1704c143396fd7178e409f8fb61cf7f5f5635a77153"
     },
     {
       "path": "skills\\onboard-garment-action\\RUNBOOK.md",
-      "bytes": 24754,
-      "sha256": "910a684bc7cb4e8eaa00e00f092c99a93608081c2f7360387d34a850e126f909"
+      "bytes": 26241,
+      "sha256": "dad2b5b6a58063a6967dbd8948ea7edb98f718099e28c268cac7f96c57a4f4e6"
     },
     {
       "path": "skills\\onboard-garment-action\\SKILL.md",
-      "bytes": 11809,
-      "sha256": "a64c952cc345995b94196295ae99d37687e50ca6544c053c66fa45c578ec8de6"
+      "bytes": 12458,
+      "sha256": "d8d8319b7b54edf5b50a6cded55b92371cd8b2e291338533cfbd1596f470be97"
     },
     {
       "path": "skills\\onboard-garment-action\\references\\SOURCE-CONTRACT.json",
-      "bytes": 4014,
-      "sha256": "e803fa0c345ee1287b34b153169539bdd4da90c387cf7a4708183bcce20e26be"
+      "bytes": 5602,
+      "sha256": "2a04c6d6eb26d0bdaa73478c51a1f7065e692f6f038dcdf79656f3722d8702be"
     },
     {
       "path": "skills\\open-market-tea\\README.md",
@@ -2505,7 +2505,7 @@
     {
       "path": "source-inventory.json",
       "bytes": 18015,
-      "sha256": "e5d84a01cd0913e77d4ed278d1f5ffb51cd44d40b0b2bd5d4067eb2f71f21a7e"
+      "sha256": "8385bd1f71defefe2573490d26ea41ec06b14004f125dbaab557ef8b40a46258"
     },
     {
       "path": "support-provenance.json",

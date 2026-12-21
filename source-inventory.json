@@ -351,7 +351,7 @@
     "name": "onboard-garment-action",
     "source": "skills\\onboard-garment-action\\SKILL.md",
     "destination": "skills\\onboard-garment-action\\SKILL.md",
-    "sha256": "a64c952cc345995b94196295ae99d37687e50ca6544c053c66fa45c578ec8de6",
+    "sha256": "d8d8319b7b54edf5b50a6cded55b92371cd8b2e291338533cfbd1596f470be97",
     "documentationProfile": "runbook",
     "installation": "bundled"
   },

@@ -5,6 +5,7 @@ description: >-
   de chambre's experimental GitHub Actions pipeline. Use only for explicit
   garment Actions onboarding or its rehearsal: known long/short tops and the
   explicitly qualified navy corduroy shacket construction,
+  or the closed four-hoodie/four-cargo-jogger Hoodie Fever batch,
   exact authored composition assessments, draft visual review and hashes,
   parallel Windows packages, one scoped qualification, frozen-source publication
   and direct Pages deployment. Separate from add-wardrobe-garment; no arbitrary
@@ -51,6 +52,14 @@ the bulk installer rebases its support prefix. It bundles no website runtime.
   first run updates inventory, derive and review the second against that
   inventory so cross-layer combinations are included. Same-construction pending
   requests may share a run, subject to complete exact reviews.
+- The deliberately implemented Hoodie Fever exception reads
+  `src/hoodie-style.json`: four exact plain oversized hoodies and four exact
+  heavy-duty baggy cargo joggers. Strict fixed colour/family/construction checks
+  admit only those IDs. All missing partners must be selected together;
+  pending facts are not installed inventory. Each request has four untucked
+  standalone recipes and shared endpoint assessments must agree, yielding
+  sixteen unique pairs. No straight-fit jeans, tucks or layers. Other
+  constructions still require deliberate implementation, not enum reuse.
 - Each request is `onboarding\requests\<id>\manifest.json` plus the exact
   public-safe `product.png`: 600x800 RGBA, transparent margins/corners and opaque
   fabric. No people, private supplied references, remote URLs, credentials or

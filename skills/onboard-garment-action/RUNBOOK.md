@@ -31,6 +31,28 @@ textures `waffle`/`vertical-rib` or omitted, neckline `crew`/`henley` or omitted
 Unsupported new garment type/cut/neckline needs separate design and
 implementation work, not a misleading enum.
 
+The22 December Hoodie Fever extension is a second bounded exception.
+`src/hoodie-style.json` lists exactly four plain oversized hoodies (black,
+pink, green, light blue) and four heavy-duty baggy cargo joggers (black, grey,
+beige, brown). The controller fixes each ID's colour, family and construction:
+`top`/`hoodie`/`hooded` or `bottom`/`cargo-jogger` without a neckline/texture.
+Sizes remain unknown. The final cargo pockets are two stacked on one leg and
+one on the other; ordinary hip pockets remain separate. The owner selected a
+normal standing light-blue-hoodie/black-jogger photograph after rejecting the
+breakdance directions. Reused recoloured poses are previews, not sixteen
+dedicated editorials or new personal ratings.
+
+Each endpoint request owns four exact standalone untucked recipes, forming
+sixteen unique pairs. Keys are `top--bottom`, with `--untucked` on preview
+identities and template `hoodie-untucked-cargo-jogger`. No straight-fit jeans,
+old straight cargos, layers or tucked hoodies enter that style. Other112
+new-item standalone pairs are outside this first edit, not a universal fashion
+ban. Pending partner facts permit preparation but do not install garments:
+validation requires every missing partner in the same selected batch, or
+already registered. Both endpoint manifests must agree on each shared exact
+assessment. Ordinary new long/short mixtures still require separate runs;
+legacy recipes keep their actual denim/cargo scope.
+
 The22 December shacket extension is a deliberately bounded exception:
 `category: outerwear`, exact ID `navy-corduroy-shacket`, colour `#161827`,
 `model: shacket`, `texture: corduroy`, `neckline: spread`. It adds40 open

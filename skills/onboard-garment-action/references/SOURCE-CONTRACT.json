@@ -3,12 +3,12 @@
   "authorship": "New owner-commissioned skill authored canonically in Zanark/skill-library; separate project-discoverable mirror in Valet-de-chambre. No existing add-wardrobe-garment file is changed.",
   "observedDate": "2026-12-22",
   "sourceRepository": "Zanark/Valet-de-chambre",
-  "baselineCommit": "a846480a2b53732fdc48a02edc1ca2f36ab7f049",
-  "sourceState": "Committed website source and exact Git blob hashes. Adds the explicitly qualified navy corduroy shacket construction, actual outer identity and shared eight-inner/five-bottom scope. Local integration qualification and request push are separate evidence; no hosted or public result is inferred. Historical first-request recovery remains unchanged.",
+  "baselineCommit": "0b2db4428ae87d1d9dd76876b20868b286eab1de",
+  "sourceState": "Committed website source and exact Git blob hashes. Adds the closed four-hoodie/four-cargo-jogger batch and sixteen exact untucked shared assessments, preserving the earlier shacket boundary. Website releases exclude only three explicit local visual audits. Actual isolated37-garment build117 domains/27 scoped browser cases and24 package/publication guards pass locally. Request push and captured run initiation are separate evidence, not hosted deployment or public results. Historical first-request recovery remains unchanged.",
   "files": [
     {
       "path": "scripts/onboard-garment.mjs",
-      "sha256": "7b1767374ef763871a994f0db7ea8d92c579e8b407df6efe54ce67c4264b4da0"
+      "sha256": "b6ecbc8afc1c4dcab42614cdf70bc7579a38dd29615b448a9c10c2bf3bab94d6"
     },
     {
       "path": "scripts/prepare-garment-package.py",
@@ -32,11 +32,11 @@
     },
     {
       "path": "src/wardrobe.ts",
-      "sha256": "627be947b2c57066f580d6be501a7ed12d84f41dcf46f032c8f11bbf4f6d44d3"
+      "sha256": "9fb1b22b2db3d5793da454127a65d3b2798b7def89ed17c1fe27689def93243a"
     },
     {
       "path": "tests/onboard-package.test.mjs",
-      "sha256": "5f980d72b4666c79ad2dedd8ea875bd5872b476eca410713c02fd97fbccae324"
+      "sha256": "a83c0565ad501229d50c6c7196d96482c69d5b59f5b64d2c845c935dcfca2f16"
     },
     {
       "path": "src/shacket-style.json",
@@ -44,11 +44,11 @@
     },
     {
       "path": "src/outfit-template.ts",
-      "sha256": "5a5c8cfeae2acca9319730c5a9047bd29c5ff3fe70ca916423e713e39c17fdb4"
+      "sha256": "0dcc35cd07b290157f6b218e23eee0c7f249006a6305ea78966708c36aa32c22"
     },
     {
       "path": "src/fashion.ts",
-      "sha256": "76515f874b3718478b0b9e064ceb842ab57fa3b6678709e54459efc9387ccf4f"
+      "sha256": "1c888b36e474514975c5070f93157af96c182d1aee6f216bcbe0d922293634ac"
     },
     {
       "path": "tests/shacket-wardrobe.test.ts",
@@ -56,7 +56,27 @@
     },
     {
       "path": "tests/browser/shacket-onboarding.spec.ts",
-      "sha256": "303e656a159f68397fa7d76e9ccc7e765dcf2d8f8fea5c3113f14b04283ffef3"
+      "sha256": "39cdfaf7675f1d931089fca81b3565ec47a0dd8f014b357f9503d179a75f555e"
+    },
+    {
+      "path": "src/hoodie-style.json",
+      "sha256": "301e14d926b5c80ba0550372bb471f4f8a17072c88fb46547a00d7ee51cb8dc7"
+    },
+    {
+      "path": "tests/hoodie-wardrobe.test.ts",
+      "sha256": "61037951b378cec5765b05a57c08bc46b74c2b3b4b3aabffdbbcb01dfeebc3f2"
+    },
+    {
+      "path": "tests/browser/hoodie-fever.spec.ts",
+      "sha256": "c27c817c303edd93d197c92a2b77961acc36e69a054319d7e8c80a4099b61942"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "sha256": "53d3350b6d2beecc4bbd525f1700d9447f522ef47d52b350fe9769d7f60c5a8a"
+    },
+    {
+      "path": "tests/browser/glass.spec.ts",
+      "sha256": "9fd9155a2b349e9b40200eb4782acbd4592cbb876a6c5762210c1523ceae2c5d"
     }
   ],
   "workedRequest": {
@@ -72,6 +92,17 @@
     "currentDeliveryEvidence": "https://github.com/Zanark/Valet-de-chambre/blob/main/docs/releases/actions-deep-black-oversized-tee.json"
   },
   "payloadBoundary": "Instructions and public-safe support/provenance only. No website runtime, product/reference images, private records, credentials, generated previews or workflow artifacts copied.",
+  "hoodieBatch": {
+    "garments": 8,
+    "uniqueCompositions": 16,
+    "scope": "Four exact owned oversized hoodies and four exact owned heavy-duty baggy cargo joggers, untucked only. Normal standing photographic preview and final2+1 cargo pockets; no new personal ratings or dedicated editorials.",
+    "localQualificationCompletedAt": "2026-12-22T03:10:51.431+05:30",
+    "originRunId": 50906422639,
+    "originRunUrl": "https://github.com/Zanark/Valet-de-chambre/actions/runs/50906422639",
+    "websiteUpdatesRunId": 50906422543,
+    "runCaptureAt": "2026-12-22T03:14:59.5232276+05:30",
+    "hostedAndPublicOutcome": "Deferred; captured pending/in-progress initiation only, not watched."
+  },
   "shacketRequest": {
     "id": "navy-corduroy-shacket",
     "compositions": 40,
