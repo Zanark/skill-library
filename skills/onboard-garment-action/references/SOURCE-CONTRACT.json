@@ -40,7 +40,8 @@
     "originPlannedSha": "b838bde6b57c1e8461f1349f636daaa198f2108d",
     "publishedSha": "2643dcbec16d723cba9b82e847e75bac8eede6db",
     "publishedTree": "66c2c2d192681ac7915bbc28c0fc284e3c73e011",
-    "hostedRunOutcome": "GitHub API readback: preparation and validate succeeded; publish failed after actual source push; deploy skipped. Parent reports missing-dist receipt enumeration failure. Artifact recovery pending; no deployment or public-readback success claimed."
+    "hostedRunOutcome": "Historical first-attempt status on2026-12-21: GitHub API readback showed preparation and validate succeeded, publish failed after actual source push, deploy skipped. Parent reported missing-dist receipt enumeration failure. This does not describe subsequent recovery or current delivery.",
+    "currentDeliveryEvidence": "https://github.com/Zanark/Valet-de-chambre/blob/main/docs/releases/actions-deep-black-oversized-tee.json"
   },
   "payloadBoundary": "Instructions and public-safe support/provenance only. No website runtime, product/reference images, private records, credentials, generated previews or workflow artifacts copied."
 }

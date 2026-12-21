@@ -157,8 +157,10 @@ It is the owner's black oversized waffle short-sleeve crew top; size remains
 unknown. Reused bases approximate its oversized cut. Hosted run50850602903
 passed preparation and scoped validation and pushed garment source2643dcb;
 its publisher then failed reading absent `dist` for the receipt, so deployment
-was skipped. The overall run failed despite source publication. Artifact
-recovery remains pending at this documentation checkpoint.
+was skipped. This is the dated first-attempt result from 2026-12-21, not the
+current delivery state. Consult the repository's
+[delivery evidence](https://github.com/Zanark/Valet-de-chambre/blob/main/docs/releases/actions-deep-black-oversized-tee.json)
+for subsequent recovery, deployment and public-readback status.
 
 Synchronizing this new skill publishes only instructions/support and registries,
 not website inventory or workflow outcomes. Keep `add-wardrobe-garment` files

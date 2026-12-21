@@ -305,8 +305,10 @@ Recovery verifies:
 Missing/expired artifacts, failed provenance/tree checks or changed application
 bytes block this recovery. Do not silently substitute a new build or widen the
 allowlist. Record partial-publication evidence and obtain a separately scoped
-plan if original evidence is unavailable. Actual recovery/deployment and public
-readback remain pending at this checkpoint.
+plan if original evidence is unavailable. The skipped deployment above is
+first-attempt history from2026-12-21, not the current delivery state. Consult the
+[repository delivery evidence](https://github.com/Zanark/Valet-de-chambre/blob/main/docs/releases/actions-deep-black-oversized-tee.json)
+for subsequent recovery/deployment and independent public-readback status.
 
 ## 8. Failure and delivery ledger
 
@@ -352,7 +354,7 @@ of a recorded agent review, not independent human approval or a hosted result.
 No private supplied references are copied and no new dedicated editorial is
 authorized by those authored scores.
 The first hosted run qualified and published source but failed before deploy;
-see section7. Recovery success/public readback are not established here.
+see section7 for that dated result and the link to subsequent delivery evidence.
 
 Counterexamples:
 

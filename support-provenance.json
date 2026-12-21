@@ -69,7 +69,7 @@
     "privateStateOrMediaCopied": false,
     "existingAddWardrobeGarmentChanged": false,
     "hostedDeploymentSuccessClaimed": false,
-    "partialPublicationEvidence": "Origin run50850602903 qualified and pushed2643dcb, then failed before deployment; explicit artifact recovery pending"
+    "partialPublicationEvidence": "Historical first-attempt run50850602903 qualified and pushed2643dcb, then failed before deployment on2026-12-21; subsequent recovery/current delivery is recorded in the website docs/releases/actions-deep-black-oversized-tee.json"
   },
   "clipfarmSkillSnapshots": {
     "sourceRepository": "Zanark/ClipFarm",
