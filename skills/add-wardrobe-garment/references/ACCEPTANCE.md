@@ -8,7 +8,8 @@ real-item regression executes integration and records its separate gates.
 ## A slow onboarding is not a fast run with its failures omitted
 
 For the owner's explicit21 December performance request, record the original
-garment request through actual verified delivery. The first175-case attempt
+garment request through local completion and publication/trigger, with public
+verification timed separately if performed. The first175-case attempt
 took1217.050s with five stale-count failures; the next complete attempt was
 stopped for the owner's dusky-blue correction. Neither disappears when the
 corrected invocation starts. Keep wall time separate from overlapping
@@ -16,20 +17,35 @@ background work and incomplete qualification. Retain the single-sample
 boundary; do not invent CPU time, prices or a measured future speedup.
 
 The prevention case is to finish rendered product/template colour review
-and inventory-sensitive focused assertions before freezing the complete
+and inventory-sensitive focused assertions before freezing the scoped
 run's source. Documentation-only performance work must not mutate the running
 application/test inputs. See `docs/GARMENT-ONBOARDING-PERFORMANCE.md`.
 
 The implemented prevention case now uses `npm run onboarding:check --
---garment <stable-id>`: build/domain, native environment and exact-ID plus
+--garment <stable-id>`: build/domain, relevant missing-raster/blocked-storage and exact-ID plus
 inventory-sensitive browser checks. A failed stage leaves later stages
 `not-run`, records the failure/duration and exits nonzero. A typo or an ID
 with no focused onboarding case cannot pass on unrelated inventory cases.
 Skipped, expected-failed, retried and empty browser results are rejected.
-`--full` retains a final **unfiltered** invocation; default preflight is
-explicitly not release evidence. `npm run test:onboarding` covers these
+Repeat `--garment` for one batch; black, maroon, green and white Henleys require
+four independently matched actual exact-ID cases, not one matching inventory
+test. The runner invokes `npm run test:e2e -- --grep ...` for each scoped browser
+stage, without rerunning the build or the same stage for every colour.
+`--full` retains an optional final **unfiltered** invocation. Routine local
+integration is complete without this broad audit, unrelated wallpaper/native
+optical checks or public verification. Keep those assertions and past failures
+unchanged. Authorized commit/push and deployment trigger follow local
+qualification; actual public verification is separate follow-up, never implied
+by the local pass or trigger. `npm run test:onboarding` covers these
 guards. Successful inputs are fingerprinted again; no cached old pass or
 changed-source run can be relabelled as current qualification.
+
+Machine receipts use schema version2: all requested `garments`, compatibility
+`garment` (null for a batch), scope `garment-integration`, mode `local` or
+`full-audit`, source fingerprint and unique run directory. Publication, trigger,
+public verification and optional full-suite success remain distinct false
+claims until independently established; this local runner never asserts remote
+success. A failed stage retains its error/duration and later `not-run` stages.
 
 ## Another picture is not another owned garment
 
@@ -104,7 +120,7 @@ The current source implements this regression; that observation is not a
 fresh asset, delivery or human-acceptance receipt. The private item receipt
 records implementation, asset inspection, tests, localhost, website delivery
 and canonical-library publication independently.
-An actual image-tool failure, unreviewed output or a failed release gate keeps the
+An actual image-tool failure, unreviewed output or a failed scoped local gate keeps the
 appropriate completion column blocked.
 
 ## The smooth navy regression must not inherit waffle construction

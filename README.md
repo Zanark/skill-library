@@ -67,7 +67,7 @@ copy outside that 42-definition inventory; its application and models are not bu
 
 | Skill | Reach for it when you want to… |
 |---|---|
-| [`add-wardrobe-garment`](skills/add-wardrobe-garment/README.md) | Complete a garment's Valet inventory, combination/template/review/private/export workflow with honest asset and publication gates |
+| [`add-wardrobe-garment`](skills/add-wardrobe-garment/README.md) | Batch Valet garment integration, exact local validation and authorized push/deployment initiation; public readback stays follow-up |
 
 This is a project-bound instruction, not a bundled website or runtime AI service.
 

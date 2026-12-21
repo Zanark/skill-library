@@ -262,14 +262,18 @@ because its source was previously approved.
 
 ## 5. Verify, document and deliver
 
-Run focused regression tests for the actual new behavior, then the required
-application gates in the checkout:
+The owner's corrected routine completion boundary is validated end-to-end
+**local garment integration**, then authorized commit/push and deployment
+trigger. Actual public-site verification is a separate follow-up, not a
+prerequisite for adding the garment. Preserve previous failed public/native
+wallpaper checks and their workstream; do not change unrelated assertions.
 
-```powershell
-npm run build
-npm test
-npm run test:e2e
-```
+Use `npm run onboarding:check -- --garment <stable-id>`. This runs
+`npm run build`, `npm test` and scoped `npm run test:e2e -- --grep ...`
+invocations once per stage. Keep the missing-raster/blocked-storage case,
+inventory-sensitive checks and each exact-ID journey. An unfiltered suite,
+unrelated wallpaper optical checks and native wallpaper captures are optional
+broader audits (`--full`), not routine garment-addition gates.
 
 Use installed Edge locally/Chromium in CI and disposable browser contexts.
 Do not restart or drive the owner's browser. Exercise the exact new garment
@@ -285,10 +289,10 @@ real isolated captures. Do not call older frozen PDFs newly rendered/reviewed.
 
 Review the intended diff and private-file exclusion. Commit/push/deploy only
 when authorized, using the scoped Zanark runner and required actual-session
-trailers. For authorized release, identify the exact source and Actions run,
-watch checks/deployment, verify the live Pages path `/Valet-de-chambre/`, fetch
-new default asset URLs and compare bytes/hashes with the actual deployed
-artifact. Local success or an old green run is not deployment verification.
+trailers. Bind publication and the deployment trigger to the exact reviewed
+source and record the Actions run. Track deployment completion and live
+`/Valet-de-chambre/` asset/hash verification separately as follow-up. Neither a
+trigger nor an old green run proves public delivery.
 
 Protect localhost's actual process, start time and served directory. Prepare
 and qualify a complete isolated candidate, then use the project's authorized
@@ -333,17 +337,20 @@ link validation do not establish frontmatter parsing or current-host reload.
 
 Record implementation/metadata, product-asset visual qualification,
 photographic-template validation, eligible-editorial production, private/UI
-regressions, documentation, localhost promotion, website delivery and library
-publication separately. Intentional unrated-editorial ineligibility can be
+regressions, documentation, localhost promotion, source publication, deployment
+trigger, public-site follow-up and library publication separately. Intentional
+unrated-editorial ineligibility can be
 complete without new outfit art; a missing required product image, unreviewed
-required output or failed release gate cannot. Keep actual human acceptance
+required output or failed scoped local gate cannot. Keep actual human acceptance
 distinct from technical/visual review.
 
 Finish with the garment ID/name, complete coverage counts, actual evidence
 receipt path, meaningful exclusions and actual publication state. Give full
 absolute artifact paths. Distinguish verified implementation, visual review,
 human acceptance and publication. Claim "end to end complete" only when every
-required supported row is complete and the authorized delivery is verified.
+required supported local row is complete. Qualify this as "local integration
+complete"; report authorized publication/trigger separately and never imply
+public-site verification before that follow-up actually passes.
 
 ## 8. Measure latency and avoid unnecessary repeat work
 
@@ -353,21 +360,26 @@ Use the executable short loop in the verified website checkout:
 npm run onboarding:check -- --garment <stable-id>
 ```
 
-It builds once, runs domain tests, then checks the unchanged native-capture/
-storage environment and the inventory-sensitive plus exact new-item browser
+It builds once, runs domain tests, then checks relevant missing-raster/blocked
+storage behavior and the inventory-sensitive plus exact new-item browser
 cases against that compiled build. Add focused regression titles beginning
 `<stable-id> onboarding ` for the actual new construction; the runner refuses
 to qualify an ID without its own case. Keep the existing inventory/environment
 tags on their full-suite cases. Failed stages stop later work, retain separate
 JSON reports/timings and exit unsuccessfully. Evidence is written automatically
 under `.local\garment-onboarding\<stable-id>\checks\<run>\receipt.json`.
+Repeat `--garment` to batch colours with one build/domain/check sequence, e.g.
+`--garment black-henley --garment maroon-henley --garment green-henley --garment white-henley`.
+Every requested ID must have its own actually passed exact-ID case; similar
+names or inventory-tagged cases cannot substitute. Batch receipts use
+`.local\garment-onboarding\batch-<ids>\checks\<unique-run>\receipt.json`.
 No external LIVE_URL, shared server, cached browser pass or manual report
 stitching substitutes for this disposable production lane.
 
-Use the short loop during corrections. Once scope and actual visual review
-are stable, run the same command with `--full` for one complete, unfiltered
-browser invocation after its preflight. Preflight alone is not release
-qualification; full success still does not establish promotion or deployment.
+Use this lane for routine local qualification and corrections. Optionally add
+`--full` for a complete, unfiltered browser audit after the scoped stages.
+Local success qualifies only the recorded garment integration; neither local
+nor full success establishes promotion, publication or deployment.
 The default `npm run test:e2e` also stops at the first failure without reducing
 the successful suite's coverage or changing assertions, retries or thresholds.
 Do not counteract a failure by rerunning the whole suite unchanged. Run
@@ -375,7 +387,8 @@ Do not counteract a failure by rerunning the whole suite unchanged. Run
 The orchestrator fingerprints application/assets/tests/build inputs before
 and after a successful run and rejects changed-input evidence.
 
-Persist actual request-to-verified-delivery wall time and separately measured
+Persist actual request-to-local-completion, publication/trigger and optional
+public-verification wall times separately, alongside measured
 phase/run durations in the private receipt. Include failure/rework, superseded
 runs, owner scope corrections, publication and performance-recording overhead.
 An unfinished run has an elapsed lower bound, not a completion time. Identify
@@ -384,7 +397,7 @@ overlapping tool or test durations into a fabricated wall-time total. One
 garment is one measured sample, not a general throughput benchmark. Do not
 infer CPU time or monetary cost from request latency.
 
-Before the expensive full browser run, finish actual rendered-colour/material
+Before any optional expensive full browser run, finish actual rendered-colour/material
 review and run focused new-item **and inventory-count-sensitive** regressions.
 Check native skill discovery before packaging the canonical payload. Freeze
 application/test inputs for the full qualification; use its wait time for
@@ -396,6 +409,7 @@ without changed inputs, a failure or a concrete unresolved concern.
 
 Record a reproducible bottleneck diagnosis and the changes intended to reduce
 it. Distinguish measured improvements from proposals: the latter need another
-comparable completed sample. Never obtain a faster number by dropping gates,
+comparable completed sample. Never obtain a faster number by misrepresenting
+the owner's corrected scope,
 weakening assertions, hiding failures, driving the owner's browser or running
 competing resource-heavy captures.

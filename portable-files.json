@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12315,
-      "sha256": "4893fd301fbb78b38bd3318b0dff93a23cdce2cd80e4e7769ecccad1c6144a9c"
+      "bytes": 12316,
+      "sha256": "98afdbf40c015239dfbbbaf688a40395148dc020e71c8738b5851e4902415a76"
     },
     {
       "path": "TODO\\00_INDEX.todo",
@@ -89,8 +89,8 @@
     },
     {
       "path": "docs\\CATALOGUE.md",
-      "bytes": 14981,
-      "sha256": "9c3c940c48f678e55469276aabdefda3c7c916a81fdd7820f6ad1d84374bb853"
+      "bytes": 15239,
+      "sha256": "3d8fc6335f355d1d16511e9c88203ef6039a1913ca2f3a1869216db9cd2cbceb"
     },
     {
       "path": "docs\\CLIPFARM-SKILLS.md",
@@ -304,8 +304,8 @@
     },
     {
       "path": "skills\\add-wardrobe-garment\\README.md",
-      "bytes": 2555,
-      "sha256": "a49522b0bb927b379ec195a82f16b6bed15a1956ce8ea0effac70d2608061c8b"
+      "bytes": 3158,
+      "sha256": "5317b115826723f3eafc40c9a0fc5625dbcc00654868d24e060da627b9cf16af"
     },
     {
       "path": "skills\\add-wardrobe-garment\\RUNBOOK.md",
@@ -314,23 +314,23 @@
     },
     {
       "path": "skills\\add-wardrobe-garment\\SKILL.md",
-      "bytes": 25609,
-      "sha256": "a6a92b4c986e86be615fef47ef2d794f1a39dc887f674ffeeb2fac4eae797941"
+      "bytes": 26896,
+      "sha256": "37937a80f923f03ec1ba1c1e61c6a70f9d6bb293254880c31fc3f4781bf9161a"
     },
     {
       "path": "skills\\add-wardrobe-garment\\references\\ACCEPTANCE.md",
-      "bytes": 10829,
-      "sha256": "dc396f6275e45e89fd0e470a3ed3d08d466aa5dbcbf793beaa8166ee2173ccbb"
+      "bytes": 12008,
+      "sha256": "9bf035acc6caf0e98a352ac91a1ce6442dcda07ec97c8b4fdc629cf94a534368"
     },
     {
       "path": "skills\\add-wardrobe-garment\\references\\RUNBOOK.md",
-      "bytes": 29406,
-      "sha256": "8bdf26305882f3e7e2aeaa91d537d60ba1c8734893c19e09bf8292cfe14e9222"
+      "bytes": 30127,
+      "sha256": "f57c0e754cc1a73dbe6157263bdcdf311bb4a6485c0fc026fbeee95a73a32ec9"
     },
     {
       "path": "skills\\add-wardrobe-garment\\templates\\RECEIPT.md",
-      "bytes": 8536,
-      "sha256": "0c68a84730704b9313e3b78a3615372153ea11c1c5949fc5c1be477b6819c605"
+      "bytes": 9433,
+      "sha256": "da21d96e1104766f1d3324f519d1ea78b83b4f908c1b56ee266de2a13b2e6921"
     },
     {
       "path": "skills\\ado-workplan\\README.md",
@@ -2485,7 +2485,7 @@
     {
       "path": "source-inventory.json",
       "bytes": 17688,
-      "sha256": "0f7cd5e3ca60e022c84a757ab9dcc79eeef2e25cd6f868c15aad4627f1f6eade"
+      "sha256": "c16f262f3dad7866667e83966c3900cdf3e4da8bdfcebaa7b9c16f798bf2dd16"
     },
     {
       "path": "support-provenance.json",

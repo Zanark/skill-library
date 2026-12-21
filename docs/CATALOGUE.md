@@ -8,7 +8,11 @@ Complete project-bound onboarding for an explicitly owned Valet garment:
 ordered combinations and hems, realistic garment-only products, photographic
 templates, exact-editorial priority, authored scores, saved-rating-gated new
 editorials, Styles/Compare, automatic tools, private/export compatibility and
-fresh source-bound delivery. Missing visual review and unfinished execution
+validated local garment integration, authorized push and exact-source
+deployment initiation. Public readback is follow-up; unrelated full/native
+wallpaper audits are optional, not routine garment gates. Repeated garment
+IDs share one build while retaining each exact responsive journey.
+Missing visual review and unfinished execution
 remain explicit; installing instructions does not add inventory.
 See [the workflow and support](../skills/add-wardrobe-garment/README.md).
 

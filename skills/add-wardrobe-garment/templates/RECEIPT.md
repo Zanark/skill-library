@@ -101,7 +101,9 @@ Excluded rows need a real incompatibility/scope reason, not missing time/tools.
   rotation and small-wardrobe inclusion; no changed gate to force acceptance:
 - Both exports' product URL revision equals the actual outlined-image hash:
 - Focused cases and actual results:
-- Build / domain / full browser results, source and environment:
+- Build / domain / relevant storage-raster / inventory / every exact-ID browser result:
+- Optional `--full` audit: not requested / not run / passed / failed, with evidence:
+- Unrelated wallpaper/native/public failures retained separately, not local gates:
 - Existing failed local/hosted/public checks retained, not overwritten or hidden:
 - Desktop/mobile/keyboard/reduced-motion/failure-path results:
 - Visual inspection versus unverified human acceptance:
@@ -111,7 +113,8 @@ Excluded rows need a real incompatibility/scope reason, not missing time/tools.
 
 ## Performance
 
-- Actual original request / measurement cutoff / verified completion time:
+- Actual original request / measurement cutoff / local integration completion time:
+- Source publication / deployment trigger / optional public-verification timestamps:
 - End-to-end wall seconds, or explicit unfinished elapsed lower bound:
 - Scope and sample size; distinguish owner corrections from defect rework:
 - Per-phase start/end/source: imagery, implementation, focused/full tests,
@@ -125,8 +128,14 @@ Excluded rows need a real incompatibility/scope reason, not missing time/tools.
 - Reproducible bottlenecks, prevention changes and still-unmeasured improvement:
 - Instrumentation/reporting overhead; no invented CPU, cost or throughput:
 - Full absolute machine-readable timing receipt and evidence paths:
-- Executable `onboarding:check` command/mode, automatic per-stage receipt,
-  actual input fingerprint, focused case count and unfiltered full result:
+- Executable `onboarding:check` command and repeated `--garment` batch IDs;
+  one build/domain batch, scoped `npm run test:e2e` invocations, per-ID case counts:
+- Schema2 automatic receipt: `garments`, singleton `garment` or null, scope
+  `garment-integration`, mode `local`/`full-audit`, `inputSha256`, unique run path,
+  stage status/duration/report/artifacts and `localIntegrationPassed`:
+- Optional `fullSuitePassed` (not run is not passed); runner leaves
+  `sourcePublished`, `deploymentTriggered`, `publicSiteVerified` and
+  `deliveryVerified` false; record independent remote evidence separately:
 - Early failure and later `not-run` stages; missing exact-ID coverage and
   skipped/retried reports must remain failures, not a short successful run:
 - Measured focused-feedback time versus full-suite duration; do not describe
@@ -137,7 +146,9 @@ Excluded rows need a real incompatibility/scope reason, not missing time/tools.
 - Supported rows / complete rows / blocked rows / meaningful exclusions:
 - Garment-only assets / clean photos / covers / exact assessments:
 - Local-only, committed, pushed or deployed; do not conflate these:
-- If authorized: commit, exact run, live URL and actual artifact/readback hashes:
+- If authorized: reviewed commit/push and exact-source deployment trigger/run:
+- Separate follow-up: deployment completion, live URL and actual readback hashes;
+  pending public verification does not block routine local garment completion:
 - Actual localhost PID/start time/served directory and promoted-candidate hashes:
 - Fresh release source/artifact binding; old pinned qualification not reused:
 - Canonical skill-library checkout/source commit/support-byte hashes, registration,

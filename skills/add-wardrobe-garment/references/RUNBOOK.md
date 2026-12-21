@@ -12,7 +12,7 @@ not permanent enum values, counts or a garment-completion receipt.
 From the verified website checkout, use
 `npm run onboarding:check -- --garment <stable-id>` while integrating or
 correcting an item. The runner owns a strict-port disposable compiled preview:
-build/domain -> native optical/storage checks -> inventory-sensitive and
+build/domain -> missing-raster/blocked-storage check -> inventory-sensitive and
 exact-ID browser journeys. It fails on missing target coverage, skipped/
 retried/incomplete browser results or changing qualification inputs. Per-run
 JSON and timing receipts remain private; an earlier failure is not overwritten.
@@ -20,14 +20,19 @@ Add focused cases with titles beginning `<stable-id> onboarding `; their
 assertions must reflect the actual construction and legal set, not blindly
 reuse the current oversized tee's40/45 counts.
 
-After visual/material/colour approval within the authorized agent-review
-scope, add `--full` to run all browser cases in one invocation. Agent review
-is not human acceptance. The full invocation is unfiltered and stops on its
-first failure; it cannot convert a partial run into qualification. This
-optimizes failed iterations, not the inherent duration of a clean complete
-suite. Do documentation/library work while that frozen full run is pending,
-not another native capture. See `scripts\check-garment-onboarding.mjs` and
-`docs\GARMENT-ONBOARDING-PERFORMANCE.md`.
+Repeat `--garment` for a batch: `--garment black-henley --garment maroon-henley
+--garment green-henley --garment white-henley`. One build/domain sequence and
+two scoped `npm run test:e2e -- --grep ...` stages cover all requested IDs.
+Each ID needs its own actually passed `<stable-id> onboarding ` case.
+
+The owner's corrected routine boundary is validated local integration, then
+authorized commit/push and an exact-source deployment trigger. Public-site
+verification is separate follow-up. Unrelated wallpaper optical/native checks
+and an unfiltered suite do not block adding a garment. Preserve their existing
+assertions and all failed/stopped evidence. Optional `--full` appends one
+unfiltered fail-fast browser audit; it is not mandatory release qualification.
+Agent visual review is not human acceptance; local success is not public
+delivery. See `scripts\check-garment-onboarding.mjs`.
 
 ## Current production gate
 
@@ -384,8 +389,9 @@ review separately. Remote full-catalogue network audits may be scoped
 separately from ordinary interactive deadlines; do not loosen all tests.
 For authorized publication use the current development manual's credential
 runner as Zanark, intended reviewed changes only and actual-session trailers.
-Verify issue/Project/backlinks, source SHA, exact Actions checks, deployment and
-new default public assets against the real artifact. If release is not
+Verify issue/Project/backlinks, source SHA and exact deployment trigger.
+Record deployment completion and new public assets against the real artifact
+as separate follow-up, not a local integration blocker. If publication is not
 authorized, deliver the verified local integration with that boundary explicit.
 
 ## Source-bound delivery and library synchronization
@@ -396,11 +402,15 @@ The manual qualified workflow rebuilds its explicit pinned source, not whatever
 inventory happens to be on main. Match that checkout, the verifier's reviewed
 source/case/artifact contract and the receipt. The historical `e125162` receipt
 has170 cases and666 files; those do not qualify a later garment. A new garment
-needs a new exact source/artifact receipt and required gates, not edited
+needs a new exact source/artifact receipt and scoped integration gates, not edited
 denominators or a reused green run. Preserve canonical static bytes across
 checkout line endings without changing their substantive content.
 The successful older deployment did not pass all live optical checks.
 Preserve that failure evidence and the open wallpaper workstream.
+Do not silently reimpose the historical broad/native/public gate as a routine
+garment-addition prerequisite, and do not weaken unrelated optical assertions.
+Report a workflow that still binds an obsolete source as a publication blocker;
+do not dispatch it and claim that the new garment was deployed.
 
 Record the protected localhost PID/start time/served directory and complete
 candidate hashes. Qualify in a disposable test lane. Do not restart the user
