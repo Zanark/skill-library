@@ -125,6 +125,12 @@ Excluded rows need a real incompatibility/scope reason, not missing time/tools.
 - Reproducible bottlenecks, prevention changes and still-unmeasured improvement:
 - Instrumentation/reporting overhead; no invented CPU, cost or throughput:
 - Full absolute machine-readable timing receipt and evidence paths:
+- Executable `onboarding:check` command/mode, automatic per-stage receipt,
+  actual input fingerprint, focused case count and unfiltered full result:
+- Early failure and later `not-run` stages; missing exact-ID coverage and
+  skipped/retried reports must remain failures, not a short successful run:
+- Measured focused-feedback time versus full-suite duration; do not describe
+  different coverage or an unfinished sample as an end-to-end speedup:
 
 ## Delivery
 

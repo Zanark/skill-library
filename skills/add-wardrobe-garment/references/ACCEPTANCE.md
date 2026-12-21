@@ -20,6 +20,17 @@ and inventory-sensitive focused assertions before freezing the complete
 run's source. Documentation-only performance work must not mutate the running
 application/test inputs. See `docs/GARMENT-ONBOARDING-PERFORMANCE.md`.
 
+The implemented prevention case now uses `npm run onboarding:check --
+--garment <stable-id>`: build/domain, native environment and exact-ID plus
+inventory-sensitive browser checks. A failed stage leaves later stages
+`not-run`, records the failure/duration and exits nonzero. A typo or an ID
+with no focused onboarding case cannot pass on unrelated inventory cases.
+Skipped, expected-failed, retried and empty browser results are rejected.
+`--full` retains a final **unfiltered** invocation; default preflight is
+explicitly not release evidence. `npm run test:onboarding` covers these
+guards. Successful inputs are fingerprinted again; no cached old pass or
+changed-source run can be relabelled as current qualification.
+
 ## Another picture is not another owned garment
 
 Input scenario: the owner supplies more pictures of the existing white

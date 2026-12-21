@@ -347,6 +347,34 @@ required supported row is complete and the authorized delivery is verified.
 
 ## 8. Measure latency and avoid unnecessary repeat work
 
+Use the executable short loop in the verified website checkout:
+
+```powershell
+npm run onboarding:check -- --garment <stable-id>
+```
+
+It builds once, runs domain tests, then checks the unchanged native-capture/
+storage environment and the inventory-sensitive plus exact new-item browser
+cases against that compiled build. Add focused regression titles beginning
+`<stable-id> onboarding ` for the actual new construction; the runner refuses
+to qualify an ID without its own case. Keep the existing inventory/environment
+tags on their full-suite cases. Failed stages stop later work, retain separate
+JSON reports/timings and exit unsuccessfully. Evidence is written automatically
+under `.local\garment-onboarding\<stable-id>\checks\<run>\receipt.json`.
+No external LIVE_URL, shared server, cached browser pass or manual report
+stitching substitutes for this disposable production lane.
+
+Use the short loop during corrections. Once scope and actual visual review
+are stable, run the same command with `--full` for one complete, unfiltered
+browser invocation after its preflight. Preflight alone is not release
+qualification; full success still does not establish promotion or deployment.
+The default `npm run test:e2e` also stops at the first failure without reducing
+the successful suite's coverage or changing assertions, retries or thresholds.
+Do not counteract a failure by rerunning the whole suite unchanged. Run
+`npm run test:onboarding` when changing the runner; CI runs these guard tests.
+The orchestrator fingerprints application/assets/tests/build inputs before
+and after a successful run and rejects changed-input evidence.
+
 Persist actual request-to-verified-delivery wall time and separately measured
 phase/run durations in the private receipt. Include failure/rework, superseded
 runs, owner scope corrections, publication and performance-recording overhead.

@@ -7,6 +7,28 @@ dispatch, grouped catalogue and photographic templates. The former
 Recheck the actual source before every integration; these are extension traps,
 not permanent enum values, counts or a garment-completion receipt.
 
+## Executable iteration lane
+
+From the verified website checkout, use
+`npm run onboarding:check -- --garment <stable-id>` while integrating or
+correcting an item. The runner owns a strict-port disposable compiled preview:
+build/domain -> native optical/storage checks -> inventory-sensitive and
+exact-ID browser journeys. It fails on missing target coverage, skipped/
+retried/incomplete browser results or changing qualification inputs. Per-run
+JSON and timing receipts remain private; an earlier failure is not overwritten.
+Add focused cases with titles beginning `<stable-id> onboarding `; their
+assertions must reflect the actual construction and legal set, not blindly
+reuse the current oversized tee's40/45 counts.
+
+After visual/material/colour approval within the authorized agent-review
+scope, add `--full` to run all browser cases in one invocation. Agent review
+is not human acceptance. The full invocation is unfiltered and stops on its
+first failure; it cannot convert a partial run into qualification. This
+optimizes failed iterations, not the inherent duration of a clean complete
+suite. Do documentation/library work while that frozen full run is pending,
+not another native capture. See `scripts\check-garment-onboarding.mjs` and
+`docs\GARMENT-ONBOARDING-PERFORMANCE.md`.
+
 ## Current production gate
 
 The20 December template contract supersedes this historical map's
