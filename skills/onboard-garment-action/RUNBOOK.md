@@ -26,10 +26,20 @@ Required website inputs:
 The implementation permits only top models `long-sleeve` and `short-sleeve`,
 textures `waffle`/`vertical-rib` or omitted, neckline `crew`/`henley` or omitted
 (not short-sleeve henley). Palette families are `charcoal`, `white`, `sand`,
-`lilac`, `red`, `brown`, `olive`, `grey`, `navy`, `denim`, `black`, `maroon`,
+`lilac`, `red`, `brown`, `olive`, `grey`, `navy`, `blue`, `denim`, `black`, `maroon`,
 `green`. These values do not promise faithful geometry for every possible top.
 Unsupported new garment type/cut/neckline needs separate design and
 implementation work, not a misleading enum.
+
+Website commit `8af053ad9b4a43b40ede28ba0e24c332e0b39751` adds `blue` to
+both the wardrobe family type and controller allowlist. Its focused package
+guard accepts `blue` with `#9bc6dc` and still rejects `unregistered-colour`.
+The owned `light-blue-long-sleeve` request is a smooth long-sleeve crew top:
+omit `texture` (do not label it waffle or vertical-rib), keep `size: null`,
+and retain family `blue` rather than relabelling it `navy` or `denim`.
+Its recorded request has 35 exact compositions against that commit's inventory;
+derive keys again for later inventory. This source/request observation does not
+establish hosted qualification, garment integration or deployment.
 
 `validateBatch` rejects new long- and short-sleeve additions in one run.
 Publish one construction first, then regenerate the next request's full

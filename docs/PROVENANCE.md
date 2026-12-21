@@ -26,7 +26,7 @@ README and source inventory rather than inferred from this historical table.
 
 | Skill | Canonical source at inventory time | Basis |
 |---|---|---|
-| `onboard-garment-action` | `skills\onboard-garment-action\SKILL.md` in this repository | December21 explicit commission for a separate Valet Actions experiment; original instruction/runbook, measured working-tree implementation fingerprints and website project mirror; no old-skill edits, website runtime, private reference or outcome claims |
+| `onboard-garment-action` | `skills\onboard-garment-action\SKILL.md` in this repository | December21 explicit commission for a separate Valet Actions experiment; original instruction/runbook, committed Git-blob implementation fingerprints and website project mirror; no old-skill edits, website runtime, private reference or outcome claims |
 | `ado-workplan` | `C:\devdesk\tools\copilot\skills\ado-workplan\SKILL.md` | Personal WorkDesk planning workflow |
 | `career-forensics` | `C:\Users\mishrad\.copilot\skills\career-forensics\SKILL.md` | Personal persistent career operating system |
 | `clipfarm-leetcode` | `C:\Users\mishrad\.copilot\skills\clipfarm-leetcode\SKILL.md` | Personal ClipFarm editorial workflow |

@@ -6,8 +6,8 @@ An independent, owner-requested GitHub Actions experiment for the prepared
 
 Read [SKILL.md](SKILL.md) and the [operating runbook](RUNBOOK.md). The
 [source contract](references/SOURCE-CONTRACT.json) records exactly which
-implementation bytes were inspected; its website baseline is not a claim that
-the then-uncommitted pipeline was already published or executed.
+committed implementation bytes were inspected; its website baseline is not a
+claim that a hosted run qualified, integrated the garment or deployed it.
 
 Supports reviewed public-safe product packages and exact authored composition
 assessments for known tops. Windows prepares product derivatives and reused
