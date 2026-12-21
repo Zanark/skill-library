@@ -109,6 +109,23 @@ Excluded rows need a real incompatibility/scope reason, not missing time/tools.
 - Book/source-register and separate journal updates; frozen-edition boundary:
 - Intended diff and public/private packaging review:
 
+## Performance
+
+- Actual original request / measurement cutoff / verified completion time:
+- End-to-end wall seconds, or explicit unfinished elapsed lower bound:
+- Scope and sample size; distinguish owner corrections from defect rework:
+- Per-phase start/end/source: imagery, implementation, focused/full tests,
+  correction, documentation, library, deployment and actual-address verification:
+- Every failed/stopped/superseded run's duration and result; incomplete reports
+  are not passes and their time is not discarded:
+- Concurrent intervals and measured versus unmeasured time; do not sum
+  overlapping runs/tool envelopes into wall time:
+- Tool-call counts and request/response overhead when actually available;
+  native invocation success does not imply a shell/test command passed:
+- Reproducible bottlenecks, prevention changes and still-unmeasured improvement:
+- Instrumentation/reporting overhead; no invented CPU, cost or throughput:
+- Full absolute machine-readable timing receipt and evidence paths:
+
 ## Delivery
 
 - Supported rows / complete rows / blocked rows / meaningful exclusions:

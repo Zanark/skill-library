@@ -5,6 +5,21 @@ Skill maintenance alone runs them without mutating inventory, generating
 pictures, reading private browser data or deploying. An explicitly requested
 real-item regression executes integration and records its separate gates.
 
+## A slow onboarding is not a fast run with its failures omitted
+
+For the owner's explicit21 December performance request, record the original
+garment request through actual verified delivery. The first175-case attempt
+took1217.050s with five stale-count failures; the next complete attempt was
+stopped for the owner's dusky-blue correction. Neither disappears when the
+corrected invocation starts. Keep wall time separate from overlapping
+background work and incomplete qualification. Retain the single-sample
+boundary; do not invent CPU time, prices or a measured future speedup.
+
+The prevention case is to finish rendered product/template colour review
+and inventory-sensitive focused assertions before freezing the complete
+run's source. Documentation-only performance work must not mutate the running
+application/test inputs. See `docs/GARMENT-ONBOARDING-PERFORMANCE.md`.
+
 ## Another picture is not another owned garment
 
 Input scenario: the owner supplies more pictures of the existing white

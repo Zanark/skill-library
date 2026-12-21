@@ -26,6 +26,10 @@ rendered-preview colour rather than unrecoloured construction bases,
 retained saved identities/master, honest local palette derivation and a
 superseding scoped assessment. Muted pixels and unchanged unmasked areas
 must be checked, not inferred from a palette label.
+The owner's explicit onboarding-performance request adds original-request
+wall-time measurement, retained failed/stopped attempts, concurrency limits,
+and focused inventory-count/rendered-colour checks before a stable full run.
+The initial87m13s sample is unfinished, not a throughput or speedup claim.
 Consult each actual receipt for its qualification and delivery state; do not
 infer a deployment from installation or reuse an earlier pinned release.
 

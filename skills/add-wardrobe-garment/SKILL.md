@@ -59,6 +59,9 @@ below; garment-only product photographs remain required. Read
 - Establish explicit ownership and whether this is a genuinely new item,
   another colour, a correction, or another picture of an existing item.
   Never double-add a duplicate or count a model's shoes/accessories as owned.
+- Record the request's actual start time and maintain the performance receipt
+  described below. Keep failed, stopped and superseded attempts in the timing;
+  starting a corrected run does not restart the owner's elapsed clock.
 - Record observed colour, sleeve length, cut, neckline, seam/gusset, texture,
   buttons, pockets, waistband, wash and front/back differences. Distinguish
   owner statements, visible details, approximations and unknowns. Do not infer
@@ -341,3 +344,30 @@ receipt path, meaningful exclusions and actual publication state. Give full
 absolute artifact paths. Distinguish verified implementation, visual review,
 human acceptance and publication. Claim "end to end complete" only when every
 required supported row is complete and the authorized delivery is verified.
+
+## 8. Measure latency and avoid unnecessary repeat work
+
+Persist actual request-to-verified-delivery wall time and separately measured
+phase/run durations in the private receipt. Include failure/rework, superseded
+runs, owner scope corrections, publication and performance-recording overhead.
+An unfinished run has an elapsed lower bound, not a completion time. Identify
+measurement cutoffs, sources, concurrency and unmeasured intervals; never add
+overlapping tool or test durations into a fabricated wall-time total. One
+garment is one measured sample, not a general throughput benchmark. Do not
+infer CPU time or monetary cost from request latency.
+
+Before the expensive full browser run, finish actual rendered-colour/material
+review and run focused new-item **and inventory-count-sensitive** regressions.
+Check native skill discovery before packaging the canonical payload. Freeze
+application/test inputs for the full qualification; use its wait time for
+independent documentation and library work, without changing those inputs.
+Batch known file reads and derive related coverage joins in one bounded
+program rather than repeated per-identity lookups. Reuse unchanged evidence,
+not a superseded qualification. Do not repeat a passed complete invocation
+without changed inputs, a failure or a concrete unresolved concern.
+
+Record a reproducible bottleneck diagnosis and the changes intended to reduce
+it. Distinguish measured improvements from proposals: the latter need another
+comparable completed sample. Never obtain a faster number by dropping gates,
+weakening assertions, hiding failures, driving the owner's browser or running
+competing resource-heavy captures.
