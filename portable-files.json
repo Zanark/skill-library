@@ -304,8 +304,8 @@
     },
     {
       "path": "skills\\add-wardrobe-garment\\README.md",
-      "bytes": 1679,
-      "sha256": "c877a8ae8b9f50e1765c575ab20dda7fa4a16b20720d44690547a2e466313cda"
+      "bytes": 1909,
+      "sha256": "0f3569f3a4c07b83cd4015d7a480ef2af81aab4e8b98738aecdfa607ab3a98f0"
     },
     {
       "path": "skills\\add-wardrobe-garment\\RUNBOOK.md",
@@ -314,23 +314,23 @@
     },
     {
       "path": "skills\\add-wardrobe-garment\\SKILL.md",
-      "bytes": 20406,
-      "sha256": "0259bfec90d34f934fb9e66e872ea9bf1137b096d66ba51ce8dc7ed48fcddea5"
+      "bytes": 21273,
+      "sha256": "4ee8797902c135f043941d61fe98fa3b476a749399422b7ec9dd018a00bf9bd5"
     },
     {
       "path": "skills\\add-wardrobe-garment\\references\\ACCEPTANCE.md",
-      "bytes": 6407,
-      "sha256": "eb7488e2bbfa95704ea0a2679028a9db9aa12f9d01406f91936e23370a883767"
+      "bytes": 8486,
+      "sha256": "50339972ebab83f9467506189f4782f6b89203b44c325201de50ec299a3fd339"
     },
     {
       "path": "skills\\add-wardrobe-garment\\references\\RUNBOOK.md",
-      "bytes": 25496,
-      "sha256": "efea8a86b80bc1d69650836ea9fea832c01d9557fd573da2c237f915abd223b5"
+      "bytes": 27500,
+      "sha256": "025f7199e92a176ad07c3460b6f5332825c30d87076f9bef1e65d4bed504aab8"
     },
     {
       "path": "skills\\add-wardrobe-garment\\templates\\RECEIPT.md",
-      "bytes": 6095,
-      "sha256": "808ad6b8713fd6fdae3355b2d88224f3c1627457c6a25954d720b8af564cacbe"
+      "bytes": 6629,
+      "sha256": "579ba45a3fb1e6777027a0356761ad08a6ccc928028b786a96919381f9cb1ff6"
     },
     {
       "path": "skills\\ado-workplan\\README.md",
@@ -2485,7 +2485,7 @@
     {
       "path": "source-inventory.json",
       "bytes": 17688,
-      "sha256": "1e05ba79e24334e01d05eae36733c912603f7ed076c7e9805204a5b3b615a76f"
+      "sha256": "3d30240b31cf0ffb4e32dc9c693bedc29d7945442d694ba94835bd584285c0d0"
     },
     {
       "path": "support-provenance.json",

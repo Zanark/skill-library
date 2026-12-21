@@ -69,6 +69,10 @@ Excluded rows need a real incompatibility/scope reason, not missing time/tools.
 
 - Generation authorization/tool, actual prompts and public-safe references:
 - New AI generation versus code-derived existing raster; retained source method:
+- Per-item smooth/waffle/rib and collar evidence; no blanket half-sleeve or
+  size inference; actual product construction versus retained template fabric:
+- Both hem/trouser and crew/Henley layered base identities, actual inspected
+  material fidelity, visible mismatch disclosure and unresolved acceptance:
 - Family casting and distinct-model reference:
 - Source/retained paths, input/retained SHA256, dimensions and editions:
 - Source-specific reviewed rectangles and actual output content bounds:
@@ -86,6 +90,9 @@ Excluded rows need a real incompatibility/scope reason, not missing time/tools.
   no SVG/cartoon default or fallback, people or cropped worn torsos:
 - Old/new private fixture round trips and independent exact-key ratings:
 - Capacity and actual capsule computation/growth evidence:
+- Today existing-editorial eligibility versus inventory/rating insight,
+  rotation and small-wardrobe inclusion; no changed gate to force acceptance:
+- Both exports' product URL revision equals the actual outlined-image hash:
 - Focused cases and actual results:
 - Build / domain / full browser results, source and environment:
 - Existing failed local/hosted/public checks retained, not overwritten or hidden:

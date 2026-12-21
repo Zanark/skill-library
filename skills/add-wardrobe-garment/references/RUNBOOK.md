@@ -1,7 +1,7 @@
 # Integration runbook
 
 Read this alongside the skill, not instead of current source. This map was
-refreshed against the20 December checkout, including the current score-row
+refreshed against the21 December smooth-navy integration candidate, including the current score-row
 dispatch, grouped catalogue and photographic templates. The former
 `a1bf7c63080ecbd79f8e7e8c99fbf9495815b7f5` map is historical, not current evidence.
 Recheck the actual source before every integration; these are extension traps,
@@ -54,6 +54,19 @@ If another owned outer cannot fit the old colour-based representation,
 introduce explicit identity support with backward decoding and old-key
 regressions instead of silently aliasing it.
 
+The smooth navy item uses `navy-half-sleeve`, family `navy` and owned outer
+token `navy-blue`; its absent `texture` represents smooth fabric. Both
+`warm-sand` and `navy-blue` permit all owned long-sleeve inners but neither
+belongs in historical reference loops or `HistoricalColor`. Extend the
+finite `GalleryOuter` selector, initial/restored gallery state, button guard,
+outer mapping and score palette labels together. Every selected skater
+inner must survive switching to either unrestricted outer.
+
+Do not equate smooth with size L: only the five original smooth long sleeves
+are confirmed L. The smooth navy short sleeve remains unknown size. Audit
+copy and tests for assumptions such as "every half sleeve is waffle",
+"choose waffle colour" or `!texture => L`; none is a valid future invariant.
+
 ## Coverage is a join, not an inventory count
 
 Record a baseline of owned IDs, supported exact keys, art paths, assessed keys,
@@ -94,6 +107,25 @@ must not be promoted by a global switch.
 | `src\fashion-score.ts` / `fashionReview`, `scoreBadge`, `scoreBreakdown` | Exact review lookup, pending/error behavior and owned/reference provenance, including all new hems and layers. |
 | `src\wardrobe.ts` / `pairings`, `describeOutfit`, `recommendations`, `randomRecommendation` | Authored eligibility, mood, reason and small recommendation rank. This rank is not the 100-point fashion assessment. |
 | `src\life.ts` / `todayPickCandidates`, packing | Daily-pick eligibility differs from the original curated standalone recommendation list. Trace both before claiming the item is recommended everywhere. |
+
+In the current implementation, Today additionally requires an existing exact
+editorial; a five-star navy row without art still is not a Today candidate.
+Inventory/rating insights, rotation and the automatic small wardrobe can
+include its supported compositions without art. Preserve those distinctions
+and test them explicitly rather than weakening a gate to satisfy a guessed
+test. Measure the legacy exhaustive `buildCapsule` separately; the automatic
+small-wardrobe helper is not the same search.
+
+Product request URLs must include the same `editorialRevision()` as the UI,
+not only an unversioned path. Verify all exported product references against
+their actual outlined bytes, including old garments; a type-safe card and a
+correct repository path do not establish cache-correct download URLs.
+
+For private candidate preparation, `render-garment-outlines.py --source
+<staging-transparent-directory> --output <staging-outline-directory>` can
+process a staged manifest without rewriting the existing reviewed catalogue.
+The default source remains the public transparent manifest. Compare all old
+product bytes before promotion and retain the new source/output hash chain.
 
 **Current score dispatch:** `fashionReview()` uses `currentReviewRows` and
 `reviewBottomOrder`, covering all five owned bottoms. Row keys are

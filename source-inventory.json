@@ -1,11 +1,11 @@
 [
   {
     "name": "add-wardrobe-garment",
-    "source": "git:Zanark/Valet-de-chambre@f550ae74460965b6041649a7fb5dc59885eb4d11:.github/skills/add-wardrobe-garment/SKILL.md",
+    "source": "git:Zanark/Valet-de-chambre@d542bdd5e135682d0206d775e7bc64785116631f:.github/skills/add-wardrobe-garment/SKILL.md",
     "destination": "skills\\add-wardrobe-garment\\SKILL.md",
-    "sha256": "0259bfec90d34f934fb9e66e872ea9bf1137b096d66ba51ce8dc7ed48fcddea5",
+    "sha256": "4ee8797902c135f043941d61fe98fa3b476a749399422b7ec9dd018a00bf9bd5",
     "sourceRepository": "Zanark/Valet-de-chambre",
-    "sourceCommit": "f550ae74460965b6041649a7fb5dc59885eb4d11",
+    "sourceCommit": "d542bdd5e135682d0206d775e7bc64785116631f",
     "documentationProfile": "runbook",
     "installation": "bundled"
   },

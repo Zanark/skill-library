@@ -184,9 +184,13 @@ blocker. An intentionally unrated/below-threshold template is not that failure.
   Clean/cover editions of the same outfit may share a pose. Record and inspect
   pose evidence rather than treating unique labels or hashes as proof.
 - Preserve the selected pieces, texture, colour approximation, construction,
-  hem and layer order. All half sleeves supplied so far are waffle; that does
-  not establish the texture of a future ambiguous picture. A stitched crossed
-  V below a crew collar is not a V-neck opening.
+  hem and layer order. Half sleeves are not all waffle: the owned navy
+  oversized tee has smooth uniform fabric and an ordinary crew collar,
+  unlike the charcoal/olive/white/warm-sand waffle group. Establish material
+  and seam details for each item; never recolour waffle into a supposedly
+  smooth product or invent crossed-V stitching. Smooth fabric currently uses
+  an absent `texture`, not an invented `'smooth'` enum value. A stitched
+  crossed V below a crew collar is not a V-neck opening.
 - Prefer light tops and white-waffle-over-lilac for blue-denim lead imagery,
   respecting the owner's dislike of dark tops over blue denim. Do not erase
   historical images or invent a personal rating from that preference.
@@ -224,6 +228,15 @@ blocker. An intentionally unrated/below-threshold template is not that failure.
   failures. Record exactly what was seen. Stay below the user's 30-40 image
   views per chat; save paths/decisions and hand off to a fresh session before
   further heavy inspection, rather than silently skipping review.
+
+The material claim of an owned product and the retained fabric of a reused
+model template are separate. Check the actual photographic bases for both
+hems and both trouser types, plus crew/Henley skater routes. Recolouring cannot
+remove waffle, collar seams or change cut. State a retained-base mismatch
+visibly next to the affected preview; never blur fabric, alter unmasked pixels
+or generate unrated dedicated editorials to hide it. Record any material-
+fidelity acceptance that remains unresolved rather than claiming exact
+smooth-fabric reproduction from a template.
 
 An unreviewed output or placeholder is not a finished catalogue asset.
 Code recolouring of an existing realistic product raster, if appropriate to

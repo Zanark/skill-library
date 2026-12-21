@@ -16,10 +16,13 @@ compatibility, both exports and actual source-bound delivery.
 
 Every execution needs its own evidence. An exhausted review allowance, missing
 required product image or failed gate is not end-to-end completion. Skill
-publication and website deployment are separate. The current six-photo
-warm-sand regression has reviewed product assets, complete local combination
-coverage and separate qualification/delivery receipts in the website project.
-Do not infer a deployment from installation or reuse an earlier pinned release.
+publication and website deployment are separate. The six-photo warm-sand
+and four-view smooth-navy regressions have separate evidence in the website
+project. Navy specifically tests uniform non-waffle construction, independent
+hem/layer identities, all selectable inners, retained-template material limits,
+Today versus inventory-insight eligibility, and revisioned product exports.
+Consult each actual receipt for its qualification and delivery state; do not
+infer a deployment from installation or reuse an earlier pinned release.
 
 Source commit/hash registration lives in
 [the library inventory](../../source-inventory.json). Relative support remains

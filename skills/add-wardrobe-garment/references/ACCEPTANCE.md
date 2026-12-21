@@ -1,8 +1,9 @@
 # Worked acceptance cases for the workflow
 
 These are source-backed walkthroughs, not permission to insert test garments.
-Skill creation runs them without mutating inventory, generating pictures,
-reading private browser data or deploying the application.
+Skill maintenance alone runs them without mutating inventory, generating
+pictures, reading private browser data or deploying. An explicitly requested
+real-item regression executes integration and records its separate gates.
 
 ## Another picture is not another owned garment
 
@@ -35,7 +36,7 @@ Evidence: `reviewedTrouser()`, `hasOutfitArtwork()`, `describeOutfit()` in
 `src\wardrobe.ts`; current-row guard in `src\fashion-score.ts`; independent
 deep-charcoal private-key regression in `tests\wardrobe.test.ts`.
 
-## A fourth owned half sleeve must not become charcoal
+## An additional owned half sleeve must not become charcoal
 
 Hypothetical input: an explicitly owned additional half sleeve, with enough
 reference evidence. This item is not inserted by the acceptance walkthrough.
@@ -73,11 +74,43 @@ example's counts as permanent. New unrated combinations require product
 references, photographic templates and rating/export routes, not new AI
 editorials. Do not manufacture stars or count the model's trousers as owned.
 
-This is a requested regression, not a completed acceptance receipt. The
-private item receipt must record actual implementation, asset inspection,
-tests, localhost, website delivery and canonical-library publication.
+The current source implements this regression; that observation is not a
+fresh asset, delivery or human-acceptance receipt. The private item receipt
+records implementation, asset inspection, tests, localhost, website delivery
+and canonical-library publication independently.
 An actual image-tool failure, unreviewed output or a failed release gate keeps the
 appropriate completion column blocked.
+
+## The smooth navy regression must not inherit waffle construction
+
+The21 December request supplies four views of one owned oversized crew-neck
+tee and explicitly states uniform fabric, no waffle. Requested styles are
+oversized tucked/untucked and skater. `navy-half-sleeve` is a new item, not an
+alias of charcoal; `navy-blue` is its owned layering token. Size, fibre, dye
+calibration and actual fit remain unknown. No reference-model accessory is
+inventory and no rating is manufactured.
+
+Expected exact addition: all five bottoms with two standalone hems, plus all
+seven owned long-sleeve inners with five bottoms:40 ordered sets/45 variants
+in this source edition. Compare actual missing/unexpected keys, not just
+counts. Both hems need separate photographic bases. All skater inner colours
+must remain selected when changing to navy. Keep the four style families,
+existing white/olive restrictions, all old keys and assessment values.
+
+The product must actually depict smooth plain fabric without waffle or an
+invented crossed-V collar. A new garment-only generation is distinct from a
+recoloured waffle asset. Inspect opaque, transparent and outlined outputs;
+hashes/decode/alpha do not qualify their appearance. Reused model templates
+retain their base fabric, so disclose that limit visibly and do not claim
+exact smooth construction. New unrated outfit editorials remain ineligible.
+
+Evidence: the smooth-navy domain cases in `tests\wardrobe.test.ts` check the
+exact sets, assessment edition, template families, style inner retention,
+private hems/layer/reference round trips and both exports. Parameterized
+desktop/mobile journeys in `tests\browser\garment-onboarding.spec.ts` retain
+the sand regression and add navy, both themes, both hems and an exact unrated
+export. These are executable acceptance criteria, not a claim that every
+current visual/publication gate has passed. Consult the private navy receipt.
 
 ## A missing generator is a blocked deliverable
 
