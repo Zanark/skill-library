@@ -1,7 +1,7 @@
 # Garment Actions operating runbook
 
 Normative routing and safety rules are in [SKILL.md](SKILL.md). This runbook
-documents the source observed on 2026-12-21, not a completed hosted run.
+documents the source observed through 2026-12-22, not a completed hosted run.
 Implementation fingerprints and the baseline commit are recorded in
 [SOURCE-CONTRACT.json](references/SOURCE-CONTRACT.json). Source paths below
 are relative to the **website**, not bundled library scripts.
@@ -26,10 +26,24 @@ Required website inputs:
 The implementation permits only top models `long-sleeve` and `short-sleeve`,
 textures `waffle`/`vertical-rib` or omitted, neckline `crew`/`henley` or omitted
 (not short-sleeve henley). Palette families are `charcoal`, `white`, `sand`,
-`lilac`, `red`, `brown`, `olive`, `grey`, `navy`, `blue`, `denim`, `black`, `maroon`,
+`lilac`, `red`, `pink`, `brown`, `olive`, `grey`, `navy`, `blue`, `denim`, `black`, `maroon`,
 `green`. These values do not promise faithful geometry for every possible top.
 Unsupported new garment type/cut/neckline needs separate design and
 implementation work, not a misleading enum.
+
+The22 December shacket extension is a deliberately bounded exception:
+`category: outerwear`, exact ID `navy-corduroy-shacket`, colour `#161827`,
+`model: shacket`, `texture: corduroy`, `neckline: spread`. It adds40 open
+arrangements from the shared eight smooth crew inners and five denim/cargo
+bottom IDs in `src/shacket-style.json`. The inner is tucked; outer open and
+untucked. Keys use `--outer-<actual outerId>` and ordered pieces are
+`[inner, actual outer, bottom]`, never historical skater colour aliases.
+Joggers are owner-excluded for that style. Other inners are outside its first
+edit, not universally incompatible. New registered `shacket-jeans` and
+`shacket-cargo` photographs keep the navy corduroy unmasked and recolour only
+the smooth inner centre and trousers. Do not admit another colour/cut while
+silently retaining the navy photo; implement and qualify its photographic
+support separately. The existing original onboarding skill remains unchanged.
 
 Website commit `8af053ad9b4a43b40ede28ba0e24c332e0b39751` adds `blue` to
 both the wardrobe family type and controller allowlist. Its focused package
@@ -69,7 +83,8 @@ For add, the ID must not exist; verify-existing must match the existing garment
 object exactly. The request-folder ID must match garment ID.
 
 - `garment`: `id`, `name`, `category`, `color`, `family`, `detail`, `size`,
-  `model`, optional `texture` and `neckline`. Category is `top`.
+  `model`, optional `texture` and `neckline`. Category is `top`, except for
+  the exact supported `outerwear` shacket described above.
 - `ownership`: `confirmed: true`, concise public-safe `evidence`.
 - `publicSafe: true`; `sessionId`: actual preparing session UUID, not a
   guessed identity or the example's session reused by another operator.

@@ -3,7 +3,8 @@ name: onboard-garment-action
 description: >-
   Prepare and publish a reviewed public-safe owned-garment request through Valet
   de chambre's experimental GitHub Actions pipeline. Use only for explicit
-  garment Actions onboarding or its rehearsal: known long/short top constructions,
+  garment Actions onboarding or its rehearsal: known long/short tops and the
+  explicitly qualified navy corduroy shacket construction,
   exact authored composition assessments, draft visual review and hashes,
   parallel Windows packages, one scoped qualification, frozen-source publication
   and direct Pages deployment. Separate from add-wardrobe-garment; no arbitrary
@@ -39,6 +40,13 @@ the bulk installer rebases its support prefix. It bundles no website runtime.
   construction is supported: registered templates must represent it honestly.
   New bottoms, jackets, dresses, geometry, masks or constructions need separate
   implementation authority. Never relabel them to pass the validator.
+- One deliberately implemented outerwear exception is
+  `navy-corduroy-shacket`, navy `#161827`, `model: shacket`,
+  `texture: corduroy`, `neckline: spread`. Shared `src/shacket-style.json`
+  scopes eight smooth crews and five denim/cargo bottoms. Recipes use
+  `[inner, actual outer, bottom]` and `--outer-<outerId>`; the inner is tucked,
+  outer open/untucked. Registered shacket bases keep the navy outer unmasked.
+  Other colours/cuts require new qualified photo/mask support, not enum reuse.
 - New long- and short-sleeve additions **must use separate runs**. After the
   first run updates inventory, derive and review the second against that
   inventory so cross-layer combinations are included. Same-construction pending

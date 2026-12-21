@@ -10,7 +10,10 @@ committed implementation bytes were inspected; its website baseline is not a
 claim that a hosted run qualified, integrated the garment or deployed it.
 
 Supports reviewed public-safe product packages and exact authored composition
-assessments for known tops. Windows prepares product derivatives and reused
+assessments for known tops and the explicitly implemented navy corduroy
+shacket. Its new outerwear identity, eight-inner/five-bottom scope and two
+navy-retaining photo bases are a bounded exception, not generic jacket
+support. Windows prepares product derivatives and reused
 photographic previews in parallel; one qualification freezes source for a
 guarded publisher and direct Pages deployment. Mixed new long/short batches,
 arbitrary construction, private references and new unrated editorials are not

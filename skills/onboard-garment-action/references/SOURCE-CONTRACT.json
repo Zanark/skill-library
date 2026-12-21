@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "authorship": "New owner-commissioned skill authored canonically in Zanark/skill-library; separate project-discoverable mirror in Valet-de-chambre. No existing add-wardrobe-garment file is changed.",
-  "observedDate": "2026-12-21",
+  "observedDate": "2026-12-22",
   "sourceRepository": "Zanark/Valet-de-chambre",
-  "baselineCommit": "8af053ad9b4a43b40ede28ba0e24c332e0b39751",
-  "sourceState": "Committed website source inspected at baselineCommit. SHA-256 values hash exact Git blob bytes, not checkout-dependent CRLF files. Includes blue family support in wardrobe/controller and the focused package guard; no hosted qualification, garment integration or deployment outcome is claimed.",
+  "baselineCommit": "a846480a2b53732fdc48a02edc1ca2f36ab7f049",
+  "sourceState": "Committed website source and exact Git blob hashes. Adds the explicitly qualified navy corduroy shacket construction, actual outer identity and shared eight-inner/five-bottom scope. Local integration qualification and request push are separate evidence; no hosted or public result is inferred. Historical first-request recovery remains unchanged.",
   "files": [
     {
       "path": "scripts/onboard-garment.mjs",
-      "sha256": "c758c4592a0c63eaf7eb49ca83445a9c93f110e9585b8c6d0a95f496852de71c"
+      "sha256": "7b1767374ef763871a994f0db7ea8d92c579e8b407df6efe54ce67c4264b4da0"
     },
     {
       "path": "scripts/prepare-garment-package.py",
@@ -32,11 +32,31 @@
     },
     {
       "path": "src/wardrobe.ts",
-      "sha256": "b8de913c4078889335127b6a03c0c26796c985e9f91588e916c57d6945551f53"
+      "sha256": "627be947b2c57066f580d6be501a7ed12d84f41dcf46f032c8f11bbf4f6d44d3"
     },
     {
       "path": "tests/onboard-package.test.mjs",
-      "sha256": "474594ed9f5aad3a3333cd7c89a5a5bba294ff59ef297783049e2a9ef3c6e910"
+      "sha256": "5f980d72b4666c79ad2dedd8ea875bd5872b476eca410713c02fd97fbccae324"
+    },
+    {
+      "path": "src/shacket-style.json",
+      "sha256": "fa28d5d98be1646f8bd68111f02ad17e80d4c719ac8309594ef7665bcd0d576d"
+    },
+    {
+      "path": "src/outfit-template.ts",
+      "sha256": "5a5c8cfeae2acca9319730c5a9047bd29c5ff3fe70ca916423e713e39c17fdb4"
+    },
+    {
+      "path": "src/fashion.ts",
+      "sha256": "76515f874b3718478b0b9e064ceb842ab57fa3b6678709e54459efc9387ccf4f"
+    },
+    {
+      "path": "tests/shacket-wardrobe.test.ts",
+      "sha256": "a6338b6a1ac6d2be3949042c38cb824b0ed6a5186d3bc7295ee292109359e754"
+    },
+    {
+      "path": "tests/browser/shacket-onboarding.spec.ts",
+      "sha256": "303e656a159f68397fa7d76e9ccc7e765dcf2d8f8fea5c3113f14b04283ffef3"
     }
   ],
   "workedRequest": {
@@ -51,5 +71,11 @@
     "hostedRunOutcome": "Historical first-attempt status on2026-12-21: GitHub API readback showed preparation and validate succeeded, publish failed after actual source push, deploy skipped. Parent reported missing-dist receipt enumeration failure. This does not describe subsequent recovery or current delivery.",
     "currentDeliveryEvidence": "https://github.com/Zanark/Valet-de-chambre/blob/main/docs/releases/actions-deep-black-oversized-tee.json"
   },
-  "payloadBoundary": "Instructions and public-safe support/provenance only. No website runtime, product/reference images, private records, credentials, generated previews or workflow artifacts copied."
+  "payloadBoundary": "Instructions and public-safe support/provenance only. No website runtime, product/reference images, private records, credentials, generated previews or workflow artifacts copied.",
+  "shacketRequest": {
+    "id": "navy-corduroy-shacket",
+    "compositions": 40,
+    "scope": "Eight explicitly selected smooth crew inners, five owned denim/cargo bottoms; open untucked actual navy outer and tucked inner. No joggers, arbitrary new colours or dedicated editorials.",
+    "sourceObservationOnly": true
+  }
 }
