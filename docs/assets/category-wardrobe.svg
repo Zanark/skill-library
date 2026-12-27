@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace">
+  <title id="title">Build the wardrobe</title>
+  <desc id="desc">Original conceptual illustration of a garment preview, distinct outfit combinations and a vertical source, check and publish workflow. Not a product screenshot or an automatic deployment.</desc>
+  <rect x="1" y="1" width="1198" height="238" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="32" y="32" width="4" height="176" rx="2" fill="#e8bb78"/>
+  <text x="56" y="53" fill="#e8bb78" font-size="14" letter-spacing="2">04 / WARDROBE</text>
+  <text x="56" y="110" fill="#f0f6fc" font-size="42" font-weight="700">Build the wardrobe</text>
+  <text x="58" y="148" fill="#a5b1c2" font-size="20">One garment. Complete combinations.</text>
+  <text x="58" y="177" fill="#a5b1c2" font-size="20">Local integration or selected Actions.</text>
+  <text x="58" y="210" fill="#e8bb78" font-size="12" letter-spacing="1">PREVIEW / ASSESS / CHECK / AUTHORIZE</text>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="710" y="34" width="158" height="174" rx="10" fill="#231f1b" stroke="#896e4e" stroke-width="2"/>
+    <text x="728" y="58" fill="#e8bb78" font-size="12">GARMENT</text>
+    <path d="m757 80 18-9q14 18 28 0l18 9 21 34-19 13-13-18v72h-43v-72l-13 18-19-13Z" fill="#43627b" stroke="#88a5bc" stroke-width="2"/>
+    <path d="M789 84v97m-22-56h15m14 0h14" fill="none" stroke="#b0c2cf" stroke-width="2"/>
+    <circle cx="795" cy="104" r="2" fill="#d9e1e7"/>
+    <circle cx="795" cy="144" r="2" fill="#d9e1e7"/>
+    <rect x="888" y="34" width="142" height="174" rx="10" fill="#191e26" stroke="#896e4e" stroke-width="2"/>
+    <text x="901" y="58" fill="#e8bb78" font-size="12">OUTFIT SETS</text>
+    <g fill="#283b4b" stroke="#6e8ba1">
+      <rect x="902" y="76" width="49" height="47" rx="5"/>
+      <rect x="967" y="76" width="49" height="47" rx="5"/>
+      <rect x="902" y="139" width="49" height="47" rx="5"/>
+      <rect x="967" y="139" width="49" height="47" rx="5"/>
+    </g>
+    <path d="M914 88h25v12h-25Zm2 20h9v8h-9m14-8h9v8h-9M979 88h25v12h-25Zm2 20h9v8h-9m14-8h9v8h-9M914 151h25v12h-25Zm2 20h9v8h-9m14-8h9v8h-9M979 151h25v12h-25Zm2 20h9v8h-9m14-8h9v8h-9" fill="#b99b77"/>
+    <rect x="1053" y="39" width="113" height="37" rx="7" fill="#272322" stroke="#896e4e"/>
+    <text x="1068" y="62" fill="#efd7b1" font-size="13">SOURCE</text>
+    <path d="M1110 80v15m-5-5 5 5 5-5" fill="none" stroke="#e8bb78" stroke-width="2"/>
+    <rect x="1053" y="100" width="113" height="37" rx="7" fill="#21332b" stroke="#638e75"/>
+    <text x="1068" y="123" fill="#b8dfc5" font-size="13">CHECK</text>
+    <path d="M1110 141v15m-5-5 5 5 5-5" fill="none" stroke="#e8bb78" stroke-width="2"/>
+    <rect x="1053" y="161" width="113" height="37" rx="7" fill="#272322" stroke="#896e4e"/>
+    <text x="1068" y="184" fill="#efd7b1" font-size="13">PUBLISH*</text>
+    <text x="1056" y="220" fill="#a5b1c2" font-size="10">*explicit opt-in</text>
+  </g>
+</svg>

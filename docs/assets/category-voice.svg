@@ -4,7 +4,7 @@
   <rect x="1" y="1" width="1198" height="238" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
   <path d="M705 121h442" stroke="#52383a" stroke-dasharray="3 8"/>
   <rect x="32" y="32" width="4" height="176" rx="2" fill="#f3a292"/>
-  <text x="56" y="53" fill="#f3a292" font-size="14" letter-spacing="2">06 / PRESENCE</text>
+  <text x="56" y="53" fill="#f3a292" font-size="14" letter-spacing="2">07 / PRESENCE</text>
   <text x="56" y="110" fill="#f0f6fc" font-size="42" font-weight="700">Give text a voice</text>
   <text x="58" y="148" fill="#a5b1c2" font-size="20">A useful update, spoken locally.</text>
   <text x="58" y="177" fill="#a5b1c2" font-size="20">A shared face when you opt in.</text>

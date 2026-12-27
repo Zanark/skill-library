@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12548,
-      "sha256": "1254a0fd74d5a511ad6d584ae23911713ec9b511ea0d889a8e6d32557423d11d"
+      "bytes": 13154,
+      "sha256": "f992f7be2a6103318dfaa9bb739725465bb7faf69ecb2d5de79330364c2ab770"
     },
     {
       "path": "TODO\\00_INDEX.todo",
@@ -144,18 +144,18 @@
     },
     {
       "path": "docs\\assets\\category-documentation.svg",
-      "bytes": 2460,
-      "sha256": "aab4cc4025e737ebcef056cd1f95323b0b4f417fa9dcf2e5be16961105834a3c"
+      "bytes": 2771,
+      "sha256": "749ee1a29d6e1e7888ea91aa23a772568e87fa6748e72d3a5805bc5a963b59a8"
     },
     {
       "path": "docs\\assets\\category-markets.svg",
-      "bytes": 2736,
-      "sha256": "fc6c2aa1eec4ab0ef8fa2a66ac8806caff5bb28477870d1fd2f8e62392117da4"
+      "bytes": 3097,
+      "sha256": "b0ada8745b399735a4c98a5aa0c60e8090d41f7003b9df4913c9dcf320f7a3d9"
     },
     {
       "path": "docs\\assets\\category-media.svg",
-      "bytes": 2952,
-      "sha256": "454415eb230591dd1da9446d96926a0f62c47ab0b5d0b492338e28741c3e9602"
+      "bytes": 3175,
+      "sha256": "93489ad23a0bbbe51b9a850da40c25617a9c84a3ea2fe4bb16161a567d842b63"
     },
     {
       "path": "docs\\assets\\category-planning.svg",
@@ -165,7 +165,12 @@
     {
       "path": "docs\\assets\\category-voice.svg",
       "bytes": 2290,
-      "sha256": "70492bad1507ca9e4937cbcc6f4b9cef0d8db68010834a3c43382c4066b4e27a"
+      "sha256": "6cc0c25ddb757d18998ec78bf8723925aa49e5186d627ddbeb9a2512e1f50ba5"
+    },
+    {
+      "path": "docs\\assets\\category-wardrobe.svg",
+      "bytes": 3148,
+      "sha256": "f5777de96250681b09d7154cc9afdd87f42e6e63522d4a0cc5910f4e21d4f685"
     },
     {
       "path": "docs\\assets\\project-workflow.svg",
@@ -174,8 +179,8 @@
     },
     {
       "path": "docs\\assets\\skill-library-hero.svg",
-      "bytes": 4523,
-      "sha256": "1e097f65cd34062ab1f29e940c7adb8c68b71e13f25902bc82ebe741beb4af87"
+      "bytes": 4614,
+      "sha256": "6113ab728215f58201ab9af6793f3406329c014c82bb710be4448861ce3611cd"
     },
     {
       "path": "docs\\catalogue.json",

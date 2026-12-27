@@ -5,15 +5,17 @@
 # `skill-library`
 
 Reusable Copilot skills, arranged by the work you want to do.
-Write the book. Keep the story. Make the video. Remember where you left off.
+Write the book. Keep the story. Build the wardrobe. Make the video.
+Remember where you left off.
 
-`43 inventory definitions` · `23 default installs` · `6 workbenches`
+`43 inventory definitions` · `23 default installs` · `7 workbenches`
 
 | Knowledge & planning | Creation & discovery |
 |---|---|
-| `01` [Documentation](#documentation) | `04` [Video and music](#video-and-music) |
-| `02` [Context and workspace](#context-and-workspace) | `05` [Market research](#market-research) |
-| `03` [Planning](#planning) | `06` [Voice and presence](#voice-and-presence) |
+| `01` [Documentation](#documentation) | `04` [Wardrobe authoring](#wardrobe-authoring) |
+| `02` [Context and workspace](#context-and-workspace) | `05` [Video and music](#video-and-music) |
+| `03` [Planning](#planning) | `06` [Market research](#market-research) |
+| | `07` [Voice and presence](#voice-and-presence) |
 
 **[Start installing](#install-on-another-windows-machine)** ·
 **[Operating docs](docs/README.md)** ·
@@ -26,9 +28,9 @@ copy outside that 43-definition inventory; its application and models are not bu
 
 ## Documentation
 
-![An open technical book beside a dated development notebook](docs/assets/category-documentation.svg)
+![An open technical book with a directional architecture flow beside a dated development notebook](docs/assets/category-documentation.svg)
 
-*The system explained on one side; the story of building it on the other.*
+*Teach the system with chapters and readable architecture flows; keep its development story separately.*
 
 | Skill | Reach for it when you want to… |
 |---|---|
@@ -65,18 +67,24 @@ copy outside that 43-definition inventory; its application and models are not bu
 
 ## Wardrobe authoring
 
+![An original garment preview beside an outfit combination grid and a source-bound qualification workflow](docs/assets/category-wardrobe.svg)
+
+*Integrate a garment and its combinations; qualify the exact source before an explicitly authorized publication.*
+
 | Skill | Reach for it when you want to… |
 |---|---|
 | [`add-wardrobe-garment`](skills/add-wardrobe-garment/README.md) | Batch Valet garment integration, exact local validation and authorized push/deployment initiation; public readback stays follow-up |
 | [`onboard-garment-action`](skills/onboard-garment-action/README.md) | Explicitly selected, separate Actions experiment: reviewed public-safe packages, scoped qualification, frozen-source publication and direct Pages deployment |
 
-This is a project-bound instruction, not a bundled website or runtime AI service.
+These are two separate, project-bound workflows for Valet: local integration and
+an explicitly selected Actions experiment. Neither bundles a website, image
+generator, credentials or a successful deployment.
 
 ## Video and music
 
 ![An editing monitor, picture disc and multitrack timeline](docs/assets/category-media.svg)
 
-*One production family: source footage and songs become deliberately reviewed edits.*
+*Turn footage and songs into reviewed edits, manage export retention, and stage or explicitly publish delivery packages.*
 
 ### Start with the workflow
 
@@ -125,9 +133,9 @@ See [the complete 21-skill ClipFarm family](skills/CLIPFARM.md) and
 
 ## Market research
 
-![An illustrative candlestick chart beside a layered research report](docs/assets/category-markets.svg)
+![An illustrative candlestick chart beside a layered research report and prepared story cards](docs/assets/category-markets.svg)
 
-*Research the evidence, then explain the holding at the right depth. Illustration, not market data.*
+*Research holdings, audit the news reader, and prepare reviewed story cards. Illustration, not live market data.*
 
 | Skill | Reach for it when you want to… |
 |---|---|
